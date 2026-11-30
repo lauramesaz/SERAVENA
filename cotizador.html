@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261130-154052"; // VERSION-COTIZADOR
+  var V = "20261130-155157"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -130,6 +130,7 @@ body.paciente .pasos{display:none}
 .campo input::placeholder{color:#bdb5a8;font-weight:500}
 .campo select{border:0;outline:0;background:transparent;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;cursor:pointer;padding-right:4px}
 .campo.error{border-color:var(--error)}
+.item.error .tv-in{outline:2px solid var(--error);outline-offset:2px;border-radius:8px}
 /* 24-nov Laura: toques verdes pequeños = "listo / bien / siguiente" */
 .pb.hecho .n{background:var(--verde);border-color:var(--verde);color:#fff}
 .prog{position:relative}
@@ -711,7 +712,7 @@ const CATALOGO = [
   { id: "escleroterapia", n: "Sesiones de escleroterapia", u: 300000, t: "Sesiones de escleroterapia", d: "Dale + para sumar sesiones", precioLibre: true },
   { id: "espuma_trib",    n: "Espuma de tributarias (por pierna)", u: 1500000, t: "Espuma de tributarias", d: "Inyección del medicamento · por pierna", max: 2, unidad: "pierna", precioLibre: true },
   { id: "espuma_safena",  n: "Espuma de safena (por pierna)", u: 3000000, t: "Espuma de safena", d: "Por pierna", max: 2, unidad: "pierna", precioLibre: true },
-  { id: "endolaser",      n: "Endoláser", u: 6500000, t: "Endoláser", d: "Dale + para sumar endoláser (hasta 4)", max: 4, unidad: "endoláser", tabla: { 1: 6500000, 2: 10000000 }, precioLibre: true }, /* 30-nov: el comercial necesitaba 4 (antes tope 2 por pierna). 3 y 4 = valor × cantidad (editable) hasta que Laura dé su precio */
+  { id: "endolaser",      n: "Endoláser", u: 0, t: "Endoláser", d: "Cantidad de 1 a 4 · el doctor escribe el valor", max: 4, unidad: "endoláser", precioLibre: true, precioTotal: true }, /* 30-nov Laura: hasta 4 y el VALOR TOTAL lo escribe el doctor a mano (no cambia al subir o bajar la cantidad); sin valor no deja enviar */
   { id: "medias_v",       n: "Medias de compresión", u: 0, t: "Medias de compresión", d: "Incluidas en el tratamiento", incluido: true },
   { id: "rivaroxaban",    n: "Rivaroxabán 10 mg", u: 60000, t: "Rivaroxabán 10 mg", d: "Medicamento" },
   /* HAUSFORM (celulitis) — costos que dio Laura el 28-oct (Sculptra: 2 ampollas = 2.334.000) */
@@ -1202,7 +1203,7 @@ function cargarPlantilla(){
     .sort((a, b) => a.gi - b.gi || a.ci - b.ci)
     .forEach(({ c }, k) => {
       const v = P().plan[c.id], [q, u] = v == null ? [1, c.u] : Array.isArray(v) ? v : [v, c.u];
-      agregarItem({ id: c.id, n: c.n, t: c.t, q: String(q), u, interno: c.interno, on: v != null, max: c.max, incluido: c.incluido, precioLibre: c.precioLibre, unidad: c.unidad, k });
+      agregarItem({ id: c.id, n: c.n, t: c.t, q: String(q), u, interno: c.interno, on: v != null, max: c.max, incluido: c.incluido, precioLibre: c.precioLibre, precioTotal: c.precioTotal, unidad: c.unidad, k });
     });
   pintarTablero();
   $("#descuento").value = ""; $("#desc-libre").value = ""; $("#manual-v").value = ""; $("#manual-nota").value = "";
@@ -1233,7 +1234,7 @@ function agregarItem(it){
   let det = c.d || ""; const m = det.match(/^\$[\d.]+\s·\s(.*)$/); if (m) det = m[1];
   const tercera = esPrograma()
     ? `<div class="rail"><span class="lin"></span><span class="pts"></span></div>`
-    : `<div class="det">${isEst() ? `<b class="pr">${fmt(it.u)}</b>` : ""}<span class="dtx">${esc(det)}</span>${it.precioLibre ? `<label class="tv"><span>Valor por ${esc(it.unidad || "sesión")}</span><span class="tv-in"><i>$</i><input type="text" class="it-precio" inputmode="numeric" data-dinero value="${Number(it.u || 0).toLocaleString("es-CO")}" aria-label="Valor por ${esc(it.unidad || "sesión")} de ${esc(it.t)}"></span></label>` : ""}</div>`;
+    : `<div class="det">${isEst() ? `<b class="pr">${fmt(it.u)}</b>` : ""}<span class="dtx">${esc(det)}</span>${it.precioLibre ? (() => { const et = it.precioTotal ? "Valor total" : "Valor por " + (it.unidad || "sesión"); return `<label class="tv"><span>${esc(et)}</span><span class="tv-in"><i>$</i><input type="text" class="it-precio" inputmode="numeric" data-dinero value="${it.u ? Number(it.u).toLocaleString("es-CO") : ""}"${it.precioTotal ? ' placeholder="Escríbelo"' : ""} aria-label="${esc(et)} de ${esc(it.t)}"></span></label>`; })() : ""}</div>`;
   d.innerHTML = check + `
     <div class="c-serv"><span class="ic" aria-hidden="true">${svg(SI[it.id] || PI.estetica)}</span><span class="tx"><b>${esc(SHORT[it.id] || it.t)}</b>${c.sub ? `<small class="sub-nota">${esc(c.sub)}</small>` : ""}</span>
       <button type="button" class="candado" aria-label="El doctor recomienda no quitar" title="El doctor recomienda que esto no se quite">${ico("candado")}</button></div>
@@ -1243,8 +1244,9 @@ function agregarItem(it){
     d.classList.add("precio-libre");
     const pi = d.querySelector(".it-precio");
     pi.addEventListener("focus", () => setTimeout(() => pi.select()));
-    pi.addEventListener("input", () => { if (MODO === "paciente") return; d.dataset.u = num(pi.value); calcular(); });
-    pi.addEventListener("blur", () => { if (!num(pi.value)){ d.dataset.u = it.u || 0; pi.value = Number(it.u || 0).toLocaleString("es-CO"); calcular(); } });
+    pi.addEventListener("input", () => { if (MODO === "paciente") return; d.dataset.u = num(pi.value); d.classList.remove("error"); calcular(); });
+    pi.addEventListener("blur", () => { if (!num(pi.value)){ d.dataset.u = it.u || 0; pi.value = it.u ? Number(it.u).toLocaleString("es-CO") : ""; calcular(); } });
+    if (it.precioTotal) d.classList.add("precio-total");
   }
   const ch = d.querySelector(".check"), inp = d.querySelector(".it-q");
   const bloqueadoNo = () => MODO === "comercial" && d.classList.contains("bloqueado") && !confirm("El doctor recomienda que esto no se quite. ¿Quitarlo igual?");
@@ -1312,6 +1314,7 @@ const hoyISO = () => { const d = new Date(); return d.getFullYear() + "-" + dos(
 $("#abrir-ingreso").onclick = () => {
   const s = calcular();
   if (!s.nombre){ aviso("Falta el nombre de la paciente", true); irDatos(); return; }
+  { const fv = validar(s).filter(t => t.startsWith("el valor")); if (fv.length){ aviso("Falta: " + fv.join(", "), true); return; } }
   $("#mi-ayuda").textContent = `${s.nombre} · ${P().nombre} · ${fmt(s.precio)}`;
   $("#mi-abono").value = anticipoDe(s.precio).toLocaleString("es-CO");
   $("#mi-fecha").value = hoyISO(); $("#mi-nota").value = ""; $("#mi-error").classList.add("oculto");
@@ -1382,7 +1385,7 @@ function leer(){
   const items = ITEMS().map(x => {
     const n = x.dataset.n || "", q = x.querySelector(".it-q").value.trim(), u = Number(x.dataset.u) || 0;
     const cat = CATALOGO.find(k => k.n === n), mq = mult(q);
-    const costo = cat && cat.tabla && cat.tabla[mq] != null && u === cat.u ? cat.tabla[mq] : u * mq;
+    const costo = cat && cat.precioTotal ? (mq > 0 ? u : 0) : cat && cat.tabla && cat.tabla[mq] != null && u === cat.u ? cat.tabla[mq] : u * mq;
     const nt = x.querySelector(".it-nota") || (cat && cat.id === "tirzepatida" ? $("#nota-med") : null);
     const zonas = cat && cat.id === CRIO ? zonasDe(x) : null, sesZ = cat && cat.id === CRIO ? sesZonas(x.dataset.zonas) : null;
     return { id: cat ? cat.id : "", n, q, u, zonas, sesZ, nota: nt ? nt.value.trim() : "", costo, valor: costo * f, on: x.querySelector(".check").checked && mult(q) > 0, interno: !!x.dataset.interno, el: x };
@@ -1672,6 +1675,7 @@ function validar(s){
   const marca = (id, mal, txt) => { $(id).closest(".campo").classList.toggle("error", mal); if (mal) faltan.push(txt); };
   marca("#nombre", !s.nombre, "nombre");
   if (!s.items.some(x => !x.interno && x.n)) faltan.push("qué trae el plan");
+  ITEMS().filter(x => x.classList.contains("precio-total")).forEach(x => { const mal = x.querySelector(".check").checked && !(Number(x.dataset.u) > 0); x.classList.toggle("error", mal); if (mal) faltan.push("el valor del " + ((CATALOGO.find(k => k.n === x.dataset.n) || {}).t || "servicio").toLowerCase()); });
   
   return faltan;
 }
@@ -1820,7 +1824,7 @@ $("#compartir-pdf").onclick = async () => {
 const TIRZ_HOY = 300000, TIRZ_ANTES = { obesidad: 400000, lipedema: 370000 };
 function empacar(){
   const d = {
-    v: 3, p: PROG, tu: (() => { const t = ITEMS().find(x => x.dataset.id === "tirzepatida"), u = t ? Number(t.dataset.u) : 0; return u && u !== TIRZ_HOY ? u : undefined; })(), i: ITEMS().map(x => [x.querySelector(".it-q").value, x.querySelector(".check").checked ? 1 : 0, x.classList.contains("bloqueado") ? 1 : 0, x.classList.contains("precio-libre") ? Number(x.dataset.u) || 0 : 0]),
+    v: 4, p: PROG, tu: (() => { const t = ITEMS().find(x => x.dataset.id === "tirzepatida"), u = t ? Number(t.dataset.u) : 0; return u && u !== TIRZ_HOY ? u : undefined; })(), i: ITEMS().map(x => [x.querySelector(".it-q").value, x.querySelector(".check").checked ? 1 : 0, x.classList.contains("bloqueado") ? 1 : 0, x.classList.contains("precio-libre") ? Number(x.dataset.u) || 0 : 0]),
     cu: CUOTAS, ini: INICIAL, pm: $("#manual-v").value, pmn: $("#manual-nota").value,
     n: $("#nombre").value, c: $("#contacto").value, t: $("#tipo-id").value, id: $("#num-id").value,
     e: $("#esp").value, es: $("#espec").value, du: $("#duracion").value, de: $("#descuento").value,
@@ -1841,6 +1845,7 @@ function cargar(d){
   const apaN = (CATALOGO.find(c => c.id === "aparatologia") || {}).n;
   (d.i || []).forEach(([q, on, lock, pu], k) => { const x = items[k]; if (!x) return;
     if (!d.v && PROG === "lipedema" && x.dataset.n === apaN && /^\d+([.,]\d+)?$/.test(String(q).trim())) q = String(Math.round(mult(q) * 39000 / 30000 * 100) / 100); // link de antes del 24-nov: 20 sesiones a 39.000 = 26 a 30.000
+    if ((d.v || 0) < 4 && x.dataset.id === "endolaser" && on){ const mq = mult(q); pu = (!pu || pu === 6500000) ? ({ 1: 6500000, 2: 10000000 }[mq] || 6500000 * mq) : pu * mq; } // links de antes del 30-nov: valor por pierna → valor total
     if (pu && x.classList.contains("precio-libre")){ x.dataset.u = pu; x.querySelector(".it-precio").value = Number(pu).toLocaleString("es-CO"); }
     x.querySelector(".it-q").value = q; x.querySelector(".check").checked = !!on; x.classList.toggle("apagado", !on); x.classList.toggle("bloqueado", !!lock); });
   const ce = crioEl(); if (ce){ ce.dataset.zonas = d.cz || ""; pintarCrioTile(ce); }
@@ -1861,6 +1866,7 @@ $("#enviar-correo").onclick = async () => {
   const s = calcular();
   if (!s.nombre){ $("#nombre").closest(".campo").classList.add("error"); aviso("Falta el nombre de la paciente", true); irDatos(); return; }
   if (!s.items.some(x => !x.interno)){ aviso("Falta lo que incluye el plan", true); return; }
+  { const fv = validar(s).filter(t => t.startsWith("el valor")); if (fv.length){ aviso("Falta: " + fv.join(", "), true); return; } }
   const b = $("#enviar-correo"), tx = b.querySelector("span"), t = tx.textContent; b.disabled = true; tx.textContent = "Enviando…";
   const hoy = new Date(), vence = new Date(hoy); vence.setDate(vence.getDate() + VIGENCIA_DIAS);
   const numero = "SV-" + String(hoy.getFullYear()).slice(2) + dos(hoy.getMonth() + 1) + dos(hoy.getDate()) + "-" + dos(hoy.getHours()) + dos(hoy.getMinutes());
