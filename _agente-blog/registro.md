@@ -48,6 +48,24 @@ reverificaron abriéndolas de nuevo, ver Verificador médico).
   cambios de hoy, ya anotados, que no requieren acción).
 **Git:** commit y push a `main` (ver detalle de publicación abajo).
 
+**Humanización del día** (siempre después de la mejora): el primer `[pendiente]` de `humanizados.md` era
+`ejercicio-para-varices.html`, pero sigue bajo protección "no tocar antes del 14-dic-2026" (anotada el
+2026-11-25); se saltó al siguiente, `varices-eps-o-particular.html` (sin protección vigente: su título se
+protegió hasta el 30-nov-2026, fecha que es justamente hoy). Prueba de humanidad: antes ~7/10 (cierre del
+cuerpo sin acción concreta para el día siguiente, ningún párrafo de una sola línea, un `<h2>` con el mismo
+esqueleto "X que elijas" ya usado en otro artículo del blog) → después 9/10 (primer párrafo partido en 3
+oraciones cortas, acción concreta añadida antes del CTA —anotar la fecha exacta en que se pidió la cita con
+el especialista, como referencia para reclamar la demora—, reutilizando un dato legal que el artículo ya
+afirmaba, sin añadir ninguno nuevo; `<h2>` reescrito a "Qué tratamientos existen, sea EPS o particular").
+No se tocó el `<title>` ni la meta description (protección vigente hasta hoy; se respetó dejándolos igual).
+Verificador médico (subagente, rol 2): **APROBADO** — confirmó palabra por palabra que el post-note, las 5
+preguntas del post-faq/JSON-LD FAQPage, los enlaces, la firma, `datePublished` y los datos sobre
+PBS/Superintendencia de Salud quedaron idénticos; la frase nueva es prudente y no añade dato médico ni
+legal nuevo. Señaló, fuera del alcance de hoy, que el artículo todavía no tiene sección "Fuentes": lo anoté
+en el Banco de mejoras (`mapa-palabras.md` §5) para un próximo día de mejora. No se anotó multa nueva (las
+2 familias de vicio ya estaban catalogadas). `dateModified` y `lastmod` del sitemap actualizados a
+2026-11-30. Detalle completo en `humanizados.md`.
+
 **mejora: eco-doppler-venoso-que-es (28-nov-2026, sábado = día de mejora):**
 Tomado del "Banco de mejoras" (sección 5 de `mapa-palabras.md`): era la primera fila sin marcar "hecho"
 que cumplía las 4 condiciones hoy (dateModified 2026-11-07 = 21 días exactos; sin fecha de "no tocar"
