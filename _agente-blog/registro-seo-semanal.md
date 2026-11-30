@@ -517,3 +517,19 @@ Las páginas que venden (precio-lipedema-medellin 4-nov, precios 3-nov, clinica-
 | blog/lipedema-resistencia-insulina | 4 preguntas | + "¿Cómo sé si tengo resistencia a la insulina?" (también en el FAQPage) |
 
 Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
+
+---
+
+## Noche SEO del 29-nov-2026 (cambios en el cuerpo; no tocar estas partes antes del 20-dic-2026)
+
+No se cambió ningún título ni descripción. Lo nuevo va como `<article id="en-corto">` o al final de las listas de preguntas, con `data-c`: no mueve ninguna clave de contenido.js (comprobado clave por clave).
+
+| Página | Qué se añadió |
+|---|---|
+| index | bloque "Seravena en pocas palabras" (4 preguntas: qué es, dónde queda, quién atiende, Seravena ≠ Saravena) antes del llamado final + FAQPage |
+| lipedema, varices-medellin, escleroterapia-medellin, eco-doppler-venoso-medellin, vascular | bloque "En corto" después del índice lateral (respuesta directa: marca + Medellín + servicio + médico) con fecha "Actualizado" + 1 o 2 preguntas nuevas de "dónde" al final de su lista (también en el FAQPage) |
+| sobre | párrafo y pregunta "¿Seravena es lo mismo que Saravena?" + fecha visible |
+| dr-jose-david-puerta-rojas | fecha visible; en el schema alternateName y affiliation; ProfilePage con mainEntity |
+| 19 páginas raíz | entidad MedicalClinic con alternateName, disambiguatingDescription, image, hasMap, knowsAbout y employee |
+| 105 artículos del blog + plantilla | el "publisher" apunta a la entidad (`@id` …/#clinica) |
+| robots.txt, llms.txt, llms-full.txt (nuevo, con `_agente-blog/generar-llms-full.py`) | bots de IA que faltaban, aclaración del nombre, preguntas con enlace |

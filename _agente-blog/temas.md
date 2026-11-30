@@ -61,6 +61,19 @@ Esta orden no reemplaza "LO PRIMERO" (sigue prohibido inventar temas): dice **en
      `lipedema-valoracion-particular` (pasar la prueba del gemelo); enlace a `../precio-lipedema-medellin`.
    - [en reserva] Cuántas sesiones de escleroterapia se necesitan y cómo se calcula el costo total.
      Pariente: `precio-tratamiento-varices-colombia`; enlace a `../escleroterapia-medellin`.
+   - [en reserva, añadido 29-nov-2026 por la noche SEO] Qué preguntar en la primera cita de lipedema en
+     Medellín. Responde a lo que la gente le pregunta a la IA ("mejor clínica / médico para lipedema en
+     Medellín", hoy la IA no nombra a nadie local). `buscar-gemelos.py`: pariente
+     `como-elegir-clinica-lipedema-medellin` (0,43), no gemelo. Enlace a `../clinica-lipedema-medellin`.
+     Falta: la búsqueda en Search Console con país = Colombia.
+   - [en reserva, añadido 29-nov-2026 por la noche SEO] Escleroterapia en Medellín: qué preguntar antes de
+     pagar (sesiones, eco doppler previo, quién la hace). Responde a "escleroterapia en Medellín, ¿dónde me
+     la hago?" (la IA cita solo Doctoralia y WhatClinic). Pariente `como-elegir-clinica-lipedema-medellin`
+     (0,32). Enlace a `../escleroterapia-medellin`; precio solo el de `/precios`. Falta: la búsqueda de
+     Colombia.
+   - Nota 29-nov: las preguntas de "dónde" de la prueba de IA (lipedema, várices, eco doppler,
+     escleroterapia, médico vascular, insuficiencia venosa en El Poblado) ya tienen su respuesta en las
+     páginas que venden (bloque "En corto" + pregunta frecuente). No escribir artículos con esas frases.
    - [en reserva] Medias de compresión en Medellín: dónde medirse y cuánto cuestan. Pariente fuerte:
      `medias-compresion-colombia-comprar` (dueño de "medias de compresión", 42 apar. en Colombia): es más
      probable que sea una mejora de ese artículo que uno nuevo.
