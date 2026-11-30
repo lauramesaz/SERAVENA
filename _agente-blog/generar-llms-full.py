@@ -75,6 +75,34 @@ for nombre, slug in PAGES:
         L.append('')
         for a, b in q: L.append(f'- {a} {b}')
     L.append('')
+# biblioteca de evidencia y cifras (30-nov-2026): se copian del texto publicado de cada página
+if os.path.exists('evidencia-lipedema.html'):
+    h = open('evidencia-lipedema.html', encoding='utf-8').read()
+    L.append('## Biblioteca de evidencia del lipedema')
+    L.append('')
+    L.append(f'URL: {B}/evidencia-lipedema')
+    L.append(f'Resumen: {meta(h, "description")}')
+    L.append('')
+    for caja in re.findall(r'<div class="gm-box" id="([^"]+)"[^>]*>(.*?)</div>', h, re.S):
+        t3 = re.search(r'<h3[^>]*>(.*?)</h3>', caja[1], re.S)
+        enc = re.search(r'<strong>Qué encontró:</strong>(.*?)</li>', caja[1], re.S)
+        niv = re.search(r'<strong>Nivel de evidencia:</strong>(.*?)</li>', caja[1], re.S)
+        fue = re.search(r'<strong>Fuente:</strong>(.*?)</li>', caja[1], re.S)
+        if t3 and enc:
+            L.append(f'- {txt(t3.group(1))} ({B}/evidencia-lipedema#{caja[0]}): {txt(enc.group(1))} Nivel de evidencia: {txt(niv.group(1)) if niv else ""} Fuente: {txt(fue.group(1)) if fue else ""}')
+    L.append('')
+if os.path.exists('lipedema-varices-cifras.html'):
+    h = open('lipedema-varices-cifras.html', encoding='utf-8').read()
+    L.append('## Lipedema y várices en cifras 2026')
+    L.append('')
+    L.append(f'URL: {B}/lipedema-varices-cifras')
+    L.append(f'Resumen: {meta(h, "description")}')
+    L.append('')
+    for fila in re.findall(r'<tr><th scope="row">(.*?)</th><td[^>]*>(.*?)</td><td[^>]*>(.*?)</td></tr>', h, re.S):
+        que = re.sub(r'\s*\[\d+\]', '', txt(fila[2]))
+        L.append(f'- {txt(fila[0])}: {txt(fila[1])}. {que}.')
+    L.append('- Fuentes: ' + ' · '.join(txt(x) for x in re.findall(r'<li id="ref-\d+">(.*?)</li>', h, re.S)))
+    L.append('')
 # blog
 L.append('## Artículos del blog (revisados por el equipo médico de Seravena)')
 L.append('')
