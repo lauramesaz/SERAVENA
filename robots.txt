@@ -1,7 +1,13 @@
 User-agent: *
 Allow: /
 
-# Robots de asistentes de IA (ChatGPT, Claude, Perplexity, Gemini): bienvenidos
+# Buscadores
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+# Robots de asistentes de IA (ChatGPT, Claude, Perplexity, Gemini, Apple): bienvenidos
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
@@ -12,9 +18,15 @@ User-agent: ClaudeBot
 Allow: /
 User-agent: Claude-SearchBot
 Allow: /
+User-agent: Claude-User
+Allow: /
 User-agent: PerplexityBot
 Allow: /
+User-agent: Perplexity-User
+Allow: /
 User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.clinicaseravena.com/sitemap.xml
