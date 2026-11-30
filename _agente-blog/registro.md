@@ -3,6 +3,51 @@
 Registro de todo lo que publica el agente. La rutina semanal de análisis añade aquí
 las métricas de SEO (impresiones, clics, posición) cuando Search Console esté conectado.
 
+**mejora: calambres-piernas-noche (30-nov-2026, lunes = día de mejora, no artículo nuevo):**
+Selección del tema: hoy era lunes (día de artículo nuevo por ritmo normal), pero la "Cola con búsquedas
+reales de Colombia" de `temas.md` tenía sus 4 líneas en `[publicado]` y la sección 4 de `mapa-palabras.md`
+("Búsquedas sin página dueña") seguía vacía desde el 16-nov → sin tema disponible, el día se convierte en
+día de mejora (`INSTRUCCIONES.md` §4, último párrafo, y PASO 0 del encargo). En el "Banco de mejoras"
+(sección 5 de `mapa-palabras.md`), de arriba abajo, las primeras 4 filas (`medico-vascular-o-cirujano-colombia`,
+`medias-compresion-colombia-comprar`, `eco-doppler-venoso-que-es`, `eco-doppler-paso-a-paso`) ya están "hecho".
+La siguiente, `calambres-piernas-noche`, tenía `dateModified` 2026-11-08 = 22 días (cumple el mínimo de 21),
+ninguna fecha de "no tocar" vigente a su nombre en `registro-seo-semanal.md`, no está entre los 3 primeros
+`[pendiente]` de `humanizados.md` (fue humanizado el 2026-10-02) y no es redirección.
+**Nota de transparencia (importante):** al revisar `registro.md` del 29-nov-2026 encontré que la rutina de
+ayer ya había detectado que la fila de "qué le falta" de `calambres-piernas-noche` en el Banco **ya se había
+resuelto el 2026-11-08** (la sección "¿Y si no es exactamente un calambre?" con enlace a `lipedema-y-sueno`
+y la sección "Fuentes" con 3 referencias ya existían), sin que la tabla se marcara "hecho" — por eso ayer se
+descartó y se tomó `precio-tratamiento-varices-colombia` en su lugar. Revisando el artículo hoy confirmé lo
+mismo, pero encontré un hueco real que sí seguía sin resolver y que no se repitió: el primer párrafo del
+cuerpo no enlazaba a ninguna página que vende (regla general de todo día de mejora). Por eso el trabajo de
+hoy fue ese, más dejar más literal la búsqueda de Colombia en un `<h2>`, y no repetir las fuentes ni la
+sección ya añadidas el 8-nov.
+**Búsqueda de Colombia:** "calambres en las piernas causas" (pos. 8 en Colombia, según el Banco).
+**Qué se hizo:** (1) añadida al primer párrafo del cuerpo la frase "Cuando además notas las piernas pesadas
+o venas que se marcan, vale la pena revisar tu salud vascular con el tratamiento de várices en Medellín."
+con enlace a `../varices-medellin` (su página que vende, antes el primer párrafo no enlazaba a ninguna);
+(2) el `<h2>` "Causas frecuentes de los calambres en las piernas" se reordenó a "Calambres en las piernas:
+causas frecuentes" para dejar la búsqueda de Colombia casi literal (mismo contenido debajo, sin cambio de
+fondo). La sección "Fuentes" (3 referencias: NHS "Leg cramps", MedlinePlus "Muscle cramps", NHS "Restless
+legs syndrome") y la pregunta frecuente sobre dolor nocturno que no es calambre ya existían desde el 8-nov
+y no se tocaron. Sin cifras de precio. `dateModified` (2026-11-30) y `lastmod` del sitemap actualizados;
+`datePublished` (2026-08-05) intacto. `reviewedBy` sigue siendo la organización (el slug no está en
+`revisados-medico.md`). Comprobé a mano que `../varices-medellin` apunta a un archivo real
+(`varices-medellin.html` existe en la raíz); `revisar-enlaces.py` todavía no existe.
+**Búsquedas web:** no hicieron falta — no se añadió ninguna fuente nueva (las 3 ya existentes se
+reverificaron abriéndolas de nuevo, ver Verificador médico).
+**Subagentes:**
+- Policía humanizador (1c): veredicto **HUMANO**. Revisó los dos cambios de forma (frase nueva del primer
+  párrafo y reordenamiento del `<h2>`): tuteo, lenguaje de paciente, cero huellas de IA, ritmo conservado.
+  No encontró nada que corregir; no editó el archivo. Sin multa nueva.
+- Verificador médico (2): veredicto **APROBADO**. Confirmó que no se tocó el `post-note`, las 4 preguntas
+  del `post-faq`/JSON-LD `FAQPage`, los factores de riesgo ni ninguna fuente/`citation`. Verificó que la
+  frase nueva no promete cura ni da indicación personalizada y es coherente con el resto del artículo.
+  Confirmó con `ls` que `varices-medellin.html` existe. Reabrió las 3 fuentes con WebFetch: las 3 siguen
+  existiendo y respaldan lo que el artículo afirma (matices menores preexistentes sin relación con los
+  cambios de hoy, ya anotados, que no requieren acción).
+**Git:** commit y push a `main` (ver detalle de publicación abajo).
+
 **mejora: eco-doppler-venoso-que-es (28-nov-2026, sábado = día de mejora):**
 Tomado del "Banco de mejoras" (sección 5 de `mapa-palabras.md`): era la primera fila sin marcar "hecho"
 que cumplía las 4 condiciones hoy (dateModified 2026-11-07 = 21 días exactos; sin fecha de "no tocar"
