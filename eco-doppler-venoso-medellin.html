@@ -63,8 +63,14 @@
   "telephone": "+57-305-208-8204",
   "email": "info@clinicaseravena.com",
   "areaServed": [
-    { "@type": "City", "name": "Medellín" },
-    { "@type": "State", "name": "Antioquia" }
+    {
+      "@type": "City",
+      "name": "Medellín"
+    },
+    {
+      "@type": "State",
+      "name": "Antioquia"
+    }
   ],
   "address": {
     "@type": "PostalAddress",
@@ -73,12 +79,44 @@
     "addressRegion": "Antioquia",
     "addressCountry": "CO"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 6.1560504, "longitude": -75.5858882 },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.1560504,
+    "longitude": -75.5858882
+  },
   "availableService": [
-    { "@type": "MedicalProcedure", "name": "Tratamiento de várices sin cirugía" },
-    { "@type": "MedicalProcedure", "name": "Escleroterapia" },
-    { "@type": "MedicalTest", "name": "Eco doppler venoso" }
-  ]
+    {
+      "@type": "MedicalProcedure",
+      "name": "Tratamiento de várices sin cirugía"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Escleroterapia"
+    },
+    {
+      "@type": "MedicalTest",
+      "name": "Eco doppler venoso"
+    }
+  ],
+  "alternateName": [
+    "Clínica Seravena",
+    "Seravena Medellín",
+    "Seravena clínica de lipedema y salud vascular"
+  ],
+  "disambiguatingDescription": "Seravena, con e, es una clínica de lipedema y salud vascular en El Poblado, Medellín (Colombia). No tiene relación con Saravena, el municipio de Arauca.",
+  "image": "https://www.clinicaseravena.com/assets/media/sede-fachada.webp",
+  "hasMap": "https://maps.google.com/maps?cid=16901387900579628829",
+  "knowsAbout": [
+    "Lipedema",
+    "Várices",
+    "Arañas vasculares",
+    "Insuficiencia venosa crónica",
+    "Eco doppler venoso",
+    "Escleroterapia"
+  ],
+  "employee": {
+    "@id": "https://www.clinicaseravena.com/dr-jose-david-puerta-rojas#medico"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -91,19 +129,39 @@
   "url": "https://www.clinicaseravena.com/eco-doppler-venoso-medellin",
   "inLanguage": "es-CO",
   "image": "https://www.clinicaseravena.com/assets/media/7006873.webp",
-  "isPartOf": { "@id": "https://www.clinicaseravena.com/#clinica" },
-  "author": { "@type": "Organization", "name": "Equipo médico de Seravena" },
-  "reviewedBy": { "@type": "Organization", "name": "Equipo médico de Seravena" },
+  "isPartOf": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena"
+  },
+  "reviewedBy": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena"
+  },
   "about": {
     "@type": "MedicalTest",
     "name": "Eco doppler venoso",
-    "alternateName": ["Doppler venoso de miembros inferiores", "Ecografía doppler de piernas"],
+    "alternateName": [
+      "Doppler venoso de miembros inferiores",
+      "Ecografía doppler de piernas"
+    ],
     "usedToDiagnose": [
-      { "@type": "MedicalCondition", "name": "Insuficiencia venosa" },
-      { "@type": "MedicalCondition", "name": "Trombosis venosa profunda" }
+      {
+        "@type": "MedicalCondition",
+        "name": "Insuficiencia venosa"
+      },
+      {
+        "@type": "MedicalCondition",
+        "name": "Trombosis venosa profunda"
+      }
     ]
   },
-  "provider": { "@id": "https://www.clinicaseravena.com/#clinica" }
+  "provider": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "dateModified": "2026-11-29"
 }
 </script>
 <script type="application/ld+json">
@@ -200,6 +258,14 @@
         "@type": "Answer",
         "text": "Depende de cuántos tramos de la vena haya que revisar. Como referencia general, suele tomar entre 30 y 60 minutos. Al terminar sigues tu día normal: no hay reposo."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde me hago un eco doppler venoso en Medellín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. La valoración con eco doppler la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, y siempre que es posible integra en la misma visita tus síntomas, el examen físico y el examen. No necesitas orden médica ni ayuno: agendas por WhatsApp al +57 305 208 8204."
+      }
     }
   ]
 }
@@ -257,6 +323,17 @@
   <a href="#examen" aria-label="Ir a Cómo es el examen"><span class="dot"></span><span class="lbl">El examen</span></a>
   <a href="#preguntas" aria-label="Ir a Preguntas"><span class="dot"></span><span class="lbl">Preguntas</span></a>
 </nav>
+
+<!-- En corto (respuesta directa). Va como <article> para no mover las claves por posición de contenido.js -->
+<article class="section" id="en-corto" aria-label="En corto">
+  <div class="container respuesta">
+    <p class="eyebrow center reveal" data-c="eco_encorto_eyebrow">En corto</p>
+    <h2 class="reveal" data-c="eco_encorto_q">¿Dónde me hago un eco doppler venoso en Medellín?</h2>
+    <p class="respuesta-texto reveal" data-c="eco_encorto_r">En <strong>Seravena</strong>, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). Es el examen indoloro y sin radiación con el que empieza toda valoración vascular: muestra cómo circula la sangre en tus piernas. La valoración con eco doppler la hace el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista con subespecialidad en medicina vascular. No necesitas orden médica ni ir en ayunas.</p>
+    <p class="reveal" data-c="eco_actualizado" style="margin-top:14px;font-size:0.9rem;color:var(--muted)">Actualizado el 29 de noviembre de 2026</p>
+  </div>
+</article>
+
 
 <!-- Qué es y qué detecta -->
 <section class="section feature" id="que-es">
@@ -413,6 +490,7 @@
       <details class="faq-item"><summary data-c="eco_faq13_q1">¿Cuánto cuesta el eco doppler venoso en Medellín?<i></i></summary><div class="faq-answer"><p data-c="eco_faq13_r1">Te decimos el valor por WhatsApp antes de agendar, para que llegues sabiendo cuánto es. En Seravena el eco doppler venoso hace parte de la valoración vascular: siempre que es posible, en la misma visita conversamos sobre tus síntomas, te examinamos y hacemos el examen.</p></div></details>
       <details class="faq-item"><summary data-c="eco_faq13_q2">¿Necesito orden médica para hacerme el eco doppler venoso?<i></i></summary><div class="faq-answer"><p data-c="eco_faq13_r2">No. Atendemos de forma particular y agendas directamente, sin remisión. Si ya tienes una orden que dice "ecografía doppler de vasos venosos de miembros inferiores", es este mismo examen: tráela junto con tus estudios anteriores.</p></div></details>
       <details class="faq-item"><summary data-c="eco_faq13_q3">¿Cuánto dura el eco doppler venoso?<i></i></summary><div class="faq-answer"><p data-c="eco_faq13_r3">Depende de cuántos tramos de la vena haya que revisar. Como referencia general, suele tomar entre 30 y 60 minutos. Al terminar sigues tu día normal: no hay reposo.</p></div></details>
+      <details class="faq-item"><summary data-c="eco_faq29_q1">¿Dónde me hago un eco doppler venoso en Medellín?<i></i></summary><div class="faq-answer"><p data-c="eco_faq29_r1">En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. La valoración con eco doppler la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, y siempre que es posible integra en la misma visita tus síntomas, el examen físico y el examen. No necesitas orden médica ni ayuno: agendas por WhatsApp al +57 305 208 8204.</p></div></details>
       <p class="reveal" style="margin-top:18px;font-size:0.9rem;color:var(--muted)">Contenido informativo revisado por el <strong>Equipo médico de Seravena</strong>. No sustituye una valoración médica individual.</p>
     </div>
   </div>

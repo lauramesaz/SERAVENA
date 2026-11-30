@@ -56,8 +56,14 @@
   "telephone": "+57-305-208-8204",
   "email": "info@clinicaseravena.com",
   "areaServed": [
-    { "@type": "City", "name": "Medellín" },
-    { "@type": "State", "name": "Antioquia" }
+    {
+      "@type": "City",
+      "name": "Medellín"
+    },
+    {
+      "@type": "State",
+      "name": "Antioquia"
+    }
   ],
   "address": {
     "@type": "PostalAddress",
@@ -66,12 +72,44 @@
     "addressRegion": "Antioquia",
     "addressCountry": "CO"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 6.1560504, "longitude": -75.5858882 },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.1560504,
+    "longitude": -75.5858882
+  },
   "availableService": [
-    { "@type": "MedicalProcedure", "name": "Tratamiento de várices sin cirugía" },
-    { "@type": "MedicalProcedure", "name": "Escleroterapia" },
-    { "@type": "MedicalTest", "name": "Eco doppler venoso" }
-  ]
+    {
+      "@type": "MedicalProcedure",
+      "name": "Tratamiento de várices sin cirugía"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Escleroterapia"
+    },
+    {
+      "@type": "MedicalTest",
+      "name": "Eco doppler venoso"
+    }
+  ],
+  "alternateName": [
+    "Clínica Seravena",
+    "Seravena Medellín",
+    "Seravena clínica de lipedema y salud vascular"
+  ],
+  "disambiguatingDescription": "Seravena, con e, es una clínica de lipedema y salud vascular en El Poblado, Medellín (Colombia). No tiene relación con Saravena, el municipio de Arauca.",
+  "image": "https://www.clinicaseravena.com/assets/media/sede-fachada.webp",
+  "hasMap": "https://maps.google.com/maps?cid=16901387900579628829",
+  "knowsAbout": [
+    "Lipedema",
+    "Várices",
+    "Arañas vasculares",
+    "Insuficiencia venosa crónica",
+    "Eco doppler venoso",
+    "Escleroterapia"
+  ],
+  "employee": {
+    "@id": "https://www.clinicaseravena.com/dr-jose-david-puerta-rojas#medico"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -83,9 +121,17 @@
   "url": "https://www.clinicaseravena.com/escleroterapia-medellin",
   "inLanguage": "es-CO",
   "image": "https://www.clinicaseravena.com/assets/media/29648636.webp",
-  "author": { "@type": "Organization", "name": "Equipo médico de Seravena" },
-  "reviewedBy": { "@type": "Organization", "name": "Equipo médico de Seravena" },
-  "isPartOf": { "@id": "https://www.clinicaseravena.com/#clinica" },
+  "author": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena"
+  },
+  "reviewedBy": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena"
+  },
+  "isPartOf": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
   "about": {
     "@type": "MedicalProcedure",
     "name": "Escleroterapia",
@@ -94,7 +140,10 @@
     "howPerformed": "Con una aguja muy fina se aplica una solución dentro de la vena. Esa solución irrita su pared interna y hace que se cierre; con el paso de las semanas el cuerpo la reabsorbe y la sangre se redirige hacia venas sanas cercanas.",
     "relevantSpecialty": "Vascular"
   },
-  "provider": { "@id": "https://www.clinicaseravena.com/#clinica" }
+  "provider": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "dateModified": "2026-11-29"
 }
 </script>
 <script type="application/ld+json">
@@ -207,6 +256,14 @@
         "@type": "Answer",
         "text": "Remisión no: en Seravena atendemos de forma particular y agendas directamente. Lo que sí va primero es una valoración con eco doppler, para saber qué venas hay que tratar y cuáles no. Si ya tienes un eco doppler reciente, tráelo."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde me hago la escleroterapia en Medellín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. Antes de la escleroterapia te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, con eco doppler venoso, para saber si es el tratamiento indicado para tus venas. Como referencia, cuesta desde $300.000 por sesión. Agendas por WhatsApp, sin remisión."
+      }
     }
   ]
 }
@@ -267,6 +324,17 @@
   <a href="#cuando-no" aria-label="Ir a Cuándo no es la opción"><span class="dot"></span><span class="lbl">Cuándo no</span></a>
   <a href="#preguntas" aria-label="Ir a Preguntas"><span class="dot"></span><span class="lbl">Preguntas</span></a>
 </nav>
+
+<!-- En corto (respuesta directa). Va como <article> para no mover las claves por posición de contenido.js -->
+<article class="section" id="en-corto" aria-label="En corto">
+  <div class="container respuesta">
+    <p class="eyebrow center reveal" data-c="escleroterapia_encorto_eyebrow">En corto</p>
+    <h2 class="reveal" data-c="escleroterapia_encorto_q">¿Dónde me hago la escleroterapia en Medellín?</h2>
+    <p class="respuesta-texto reveal" data-c="escleroterapia_encorto_r">En <strong>Seravena</strong>, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). La escleroterapia es un tratamiento ambulatorio para arañitas y várices pequeñas o medianas. Antes, el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista con subespecialidad en medicina vascular, te valora con eco doppler venoso para confirmar que es la opción indicada. Cuesta desde $300.000 por sesión.</p>
+    <p class="reveal" data-c="escleroterapia_actualizado" style="margin-top:14px;font-size:0.9rem;color:var(--muted)">Actualizado el 29 de noviembre de 2026</p>
+  </div>
+</article>
+
 
 <!-- Qué es -->
 <section class="section editorial" id="que-es">
@@ -463,6 +531,7 @@
       <details class="faq-item"><summary data-c="esclero_faq_precio_q">¿Cuánto cuesta la escleroterapia en Medellín?<i></i></summary><div class="faq-answer"><p data-c="esclero_faq_precio_r">Como referencia, la escleroterapia de arañitas cuesta desde $300.000 por sesión. Cuántas sesiones necesitas se define en la valoración, y el valor final depende de ella. <a href="precios">Ver todos los precios</a>.</p></div></details>
       <details class="faq-item" id="espuma"><summary data-c="esclero_faq13_q1">¿Qué es la escleroterapia con espuma y cuánto cuesta?<i></i></summary><div class="faq-answer"><p data-c="esclero_faq13_r1">Es la misma escleroterapia, pero el medicamento se bate con aire o gas hasta volverse una espuma fina antes de inyectarlo. La usamos sobre todo en várices medianas o grandes y en tramos de la vena safena; para las arañitas sigue siendo mejor la líquida. Como referencia, la espuma cuesta desde $1.500.000 por pierna, con las medias de compresión incluidas. <a href="blog/escleroterapia-con-espuma">Cómo es la escleroterapia con espuma</a>.</p></div></details>
       <details class="faq-item"><summary data-c="esclero_faq13_q2">¿Necesito remisión o un examen antes de la escleroterapia?<i></i></summary><div class="faq-answer"><p data-c="esclero_faq13_r2">Remisión no: en Seravena atendemos de forma particular y agendas directamente. Lo que sí va primero es una valoración con eco doppler, para saber qué venas hay que tratar y cuáles no. Si ya tienes un eco doppler reciente, tráelo.</p></div></details>
+      <details class="faq-item"><summary data-c="escleroterapia_faq29_q1">¿Dónde me hago la escleroterapia en Medellín?<i></i></summary><div class="faq-answer"><p data-c="escleroterapia_faq29_r1">En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. Antes de la escleroterapia te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, con eco doppler venoso, para saber si es el tratamiento indicado para tus venas. Como referencia, cuesta desde $300.000 por sesión. Agendas por WhatsApp, sin remisión.</p></div></details>
     </div>
   </div>
 </section>

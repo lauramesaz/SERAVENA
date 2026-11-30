@@ -52,8 +52,14 @@
   "telephone": "+57-305-208-8204",
   "email": "info@clinicaseravena.com",
   "areaServed": [
-    { "@type": "City", "name": "Medellín" },
-    { "@type": "State", "name": "Antioquia" }
+    {
+      "@type": "City",
+      "name": "Medellín"
+    },
+    {
+      "@type": "State",
+      "name": "Antioquia"
+    }
   ],
   "address": {
     "@type": "PostalAddress",
@@ -62,12 +68,44 @@
     "addressRegion": "Antioquia",
     "addressCountry": "CO"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 6.1560504, "longitude": -75.5858882 },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.1560504,
+    "longitude": -75.5858882
+  },
   "availableService": [
-    { "@type": "MedicalProcedure", "name": "Tratamiento de várices sin cirugía" },
-    { "@type": "MedicalProcedure", "name": "Escleroterapia" },
-    { "@type": "MedicalTest", "name": "Eco doppler venoso" }
-  ]
+    {
+      "@type": "MedicalProcedure",
+      "name": "Tratamiento de várices sin cirugía"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Escleroterapia"
+    },
+    {
+      "@type": "MedicalTest",
+      "name": "Eco doppler venoso"
+    }
+  ],
+  "alternateName": [
+    "Clínica Seravena",
+    "Seravena Medellín",
+    "Seravena clínica de lipedema y salud vascular"
+  ],
+  "disambiguatingDescription": "Seravena, con e, es una clínica de lipedema y salud vascular en El Poblado, Medellín (Colombia). No tiene relación con Saravena, el municipio de Arauca.",
+  "image": "https://www.clinicaseravena.com/assets/media/sede-fachada.webp",
+  "hasMap": "https://maps.google.com/maps?cid=16901387900579628829",
+  "knowsAbout": [
+    "Lipedema",
+    "Várices",
+    "Arañas vasculares",
+    "Insuficiencia venosa crónica",
+    "Eco doppler venoso",
+    "Escleroterapia"
+  ],
+  "employee": {
+    "@id": "https://www.clinicaseravena.com/dr-jose-david-puerta-rojas#medico"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -78,8 +116,13 @@
   "description": "Tratamiento de várices e insuficiencia venosa en Medellín, sin cirugía y de forma ambulatoria, con diagnóstico por eco doppler en Seravena.",
   "url": "https://www.clinicaseravena.com/vascular",
   "inLanguage": "es-CO",
-  "isPartOf": { "@id": "https://www.clinicaseravena.com/#clinica" },
-  "about": { "@id": "https://www.clinicaseravena.com/#clinica" }
+  "isPartOf": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "about": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "dateModified": "2026-11-29"
 }
 </script>
 <script type="application/ld+json">
@@ -162,6 +205,14 @@
         "@type": "Answer",
         "text": "Para saber qué pasa en tus venas, el primer paso es el mismo: una valoración con eco doppler. En Seravena la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, que se dedica al diagnóstico y al manejo de las enfermedades de las venas. Si tu caso necesita una cirugía, te lo decimos con claridad. Conoce al Dr. Puerta."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde hay un médico vascular en Medellín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Seravena, en El Poblado, atiende el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Se dedica al diagnóstico y al manejo de las enfermedades de las venas y del lipedema, y apoya cada valoración en el eco doppler venoso. Consulta en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316. Agendas por WhatsApp, sin remisión."
+      }
     }
   ]
 }
@@ -220,6 +271,17 @@
   <a href="#cuando" aria-label="Ir a Cuándo consultar"><span class="dot"></span><span class="lbl">Cuándo consultar</span></a>
   <a href="#preguntas" aria-label="Ir a Preguntas"><span class="dot"></span><span class="lbl">Preguntas</span></a>
 </nav>
+
+<!-- En corto (respuesta directa). Va como <article> para no mover las claves por posición de contenido.js -->
+<article class="section" id="en-corto" aria-label="En corto">
+  <div class="container respuesta">
+    <p class="eyebrow center reveal" data-c="vascular_encorto_eyebrow">En corto</p>
+    <h2 class="reveal" data-c="vascular_encorto_q">¿Dónde consultar a un médico vascular en Medellín?</h2>
+    <p class="respuesta-texto reveal" data-c="vascular_encorto_r">En <strong>Seravena</strong>, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316), te atiende el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista con subespecialidad en medicina vascular. Allí se diagnostican y tratan várices, arañitas e insuficiencia venosa: la valoración incluye el eco doppler venoso y, según lo que muestre, el tratamiento es mínimamente invasivo y ambulatorio. Atención particular, sin remisión.</p>
+    <p class="reveal" data-c="vascular_actualizado" style="margin-top:14px;font-size:0.9rem;color:var(--muted)">Actualizado el 29 de noviembre de 2026</p>
+  </div>
+</article>
+
 
 <!-- Recorrido de la sangre (animación de línea con scroll) -->
 <section class="ve-scroll" id="recorrido" aria-label="Cómo viaja la sangre por tus venas">
@@ -306,6 +368,7 @@
       <div class="qa-card"><h3>¿Cuándo debo consultar a un especialista vascular?</h3><p>Conviene pedir una valoración si los síntomas se repiten o van empeorando, si ya notas várices, arañitas o hinchazón visible, si aparecen cambios en el color o la textura de la piel cerca del tobillo, o si la pesadez afecta tu día a día. Si la hinchazón aparece de forma repentina en una sola pierna, con dolor, calor o enrojecimiento, busca atención médica sin demora.</p></div>
       <div class="qa-card"><h3 data-c="vascular_faq_precio_q">¿Cuánto cuesta tratar las várices?</h3><p data-c="precio_venas_faq_r">Depende de lo que muestre el eco doppler. Como referencia: escleroterapia desde $300.000 por sesión, espuma desde $1.500.000 por pierna y endoláser desde $6.500.000 una pierna. En espuma y endoláser las medias de compresión van incluidas.</p></div>
       <div class="qa-card"><h3 data-c="vascular_faq13_q1">¿Necesito un cirujano vascular o un médico vascular?</h3><p data-c="vascular_faq13_r1">Para saber qué pasa en tus venas, el primer paso es el mismo: una valoración con eco doppler. En Seravena la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, que se dedica al diagnóstico y al manejo de las enfermedades de las venas. Si tu caso necesita una cirugía, te lo decimos con claridad. <a href="dr-jose-david-puerta-rojas">Conoce al Dr. Puerta</a>.</p></div>
+      <div class="qa-card"><h3 data-c="vascular_faq29_q1">¿Dónde hay un médico vascular en Medellín?</h3><p data-c="vascular_faq29_r1">En Seravena, en El Poblado, atiende el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Se dedica al diagnóstico y al manejo de las enfermedades de las venas y del lipedema, y apoya cada valoración en el eco doppler venoso. Consulta en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316. Agendas por WhatsApp, sin remisión.</p></div>
     </div>
   </div>
 </section>

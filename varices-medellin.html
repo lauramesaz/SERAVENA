@@ -53,8 +53,14 @@
   "telephone": "+57-305-208-8204",
   "email": "info@clinicaseravena.com",
   "areaServed": [
-    { "@type": "City", "name": "Medellín" },
-    { "@type": "State", "name": "Antioquia" }
+    {
+      "@type": "City",
+      "name": "Medellín"
+    },
+    {
+      "@type": "State",
+      "name": "Antioquia"
+    }
   ],
   "address": {
     "@type": "PostalAddress",
@@ -63,12 +69,44 @@
     "addressRegion": "Antioquia",
     "addressCountry": "CO"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 6.1560504, "longitude": -75.5858882 },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.1560504,
+    "longitude": -75.5858882
+  },
   "availableService": [
-    { "@type": "MedicalProcedure", "name": "Tratamiento de várices sin cirugía" },
-    { "@type": "MedicalProcedure", "name": "Escleroterapia" },
-    { "@type": "MedicalTest", "name": "Eco doppler venoso" }
-  ]
+    {
+      "@type": "MedicalProcedure",
+      "name": "Tratamiento de várices sin cirugía"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Escleroterapia"
+    },
+    {
+      "@type": "MedicalTest",
+      "name": "Eco doppler venoso"
+    }
+  ],
+  "alternateName": [
+    "Clínica Seravena",
+    "Seravena Medellín",
+    "Seravena clínica de lipedema y salud vascular"
+  ],
+  "disambiguatingDescription": "Seravena, con e, es una clínica de lipedema y salud vascular en El Poblado, Medellín (Colombia). No tiene relación con Saravena, el municipio de Arauca.",
+  "image": "https://www.clinicaseravena.com/assets/media/sede-fachada.webp",
+  "hasMap": "https://maps.google.com/maps?cid=16901387900579628829",
+  "knowsAbout": [
+    "Lipedema",
+    "Várices",
+    "Arañas vasculares",
+    "Insuficiencia venosa crónica",
+    "Eco doppler venoso",
+    "Escleroterapia"
+  ],
+  "employee": {
+    "@id": "https://www.clinicaseravena.com/dr-jose-david-puerta-rojas#medico"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -79,14 +117,29 @@
   "description": "Tratamiento de várices en Medellín sin cirugía: escleroterapia y procedimientos ambulatorios, con eco doppler venoso en cada valoración. Estamos en El Poblado.",
   "url": "https://www.clinicaseravena.com/varices-medellin",
   "inLanguage": "es-CO",
-  "isPartOf": { "@id": "https://www.clinicaseravena.com/#clinica" },
-  "author": { "@type": "Organization", "name": "Equipo médico de Seravena" },
-  "reviewedBy": { "@type": "Organization", "name": "Equipo médico de Seravena" },
+  "isPartOf": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena"
+  },
+  "reviewedBy": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena"
+  },
   "about": [
-    { "@type": "MedicalCondition", "name": "Várices" },
-    { "@type": "MedicalProcedure", "name": "Tratamiento de várices sin cirugía" }
+    {
+      "@type": "MedicalCondition",
+      "name": "Várices"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Tratamiento de várices sin cirugía"
+    }
   ],
-  "mainEntityOfPage": "https://www.clinicaseravena.com/varices-medellin"
+  "mainEntityOfPage": "https://www.clinicaseravena.com/varices-medellin",
+  "dateModified": "2026-11-29"
 }
 </script>
 <script type="application/ld+json">
@@ -191,6 +244,22 @@
         "@type": "Answer",
         "text": "En Seravena atendemos solo de forma particular, sin convenio con EPS ni prepagada. Lo que cubre tu EPS depende de tu plan y de tu caso, y eso te lo responde ella. Si estás comparando los dos caminos, lee várices: ¿EPS o particular?"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde tratan las várices sin cirugía en Medellín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. La valoración incluye el eco doppler venoso y, según lo que muestre, el tratamiento es mínimamente invasivo y ambulatorio: escleroterapia para arañitas y várices pequeñas, espuma o endoláser para venas más grandes. Agendas por WhatsApp al +57 305 208 8204, sin remisión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay una clínica para insuficiencia venosa en El Poblado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Seravena atiende la insuficiencia venosa en El Poblado, Medellín, en la Torre Médica Salud Vegas, consultorio 1316. Te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular: estudia con eco doppler cómo circula la sangre y en qué venas está el problema antes de decidir el tratamiento. La atención es particular, sin convenio con EPS."
+      }
     }
   ]
 }
@@ -249,6 +318,17 @@
   <a href="#opciones" aria-label="Ir a Opciones sin cirugía"><span class="dot"></span><span class="lbl">Opciones</span></a>
   <a href="#preguntas" aria-label="Ir a Preguntas"><span class="dot"></span><span class="lbl">Preguntas</span></a>
 </nav>
+
+<!-- En corto (respuesta directa). Va como <article> para no mover las claves por posición de contenido.js -->
+<article class="section" id="en-corto" aria-label="En corto">
+  <div class="container respuesta">
+    <p class="eyebrow center reveal" data-c="varices_encorto_eyebrow">En corto</p>
+    <h2 class="reveal" data-c="varices_encorto_q">¿Dónde tratan las várices sin cirugía en Medellín?</h2>
+    <p class="respuesta-texto reveal" data-c="varices_encorto_r">En <strong>Seravena</strong>, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). Primero te valora el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista con subespecialidad en medicina vascular, con eco doppler venoso. Con ese resultado se elige el tratamiento, mínimamente invasivo y ambulatorio: escleroterapia, espuma o endoláser. Atención particular, sin remisión.</p>
+    <p class="reveal" data-c="varices_actualizado" style="margin-top:14px;font-size:0.9rem;color:var(--muted)">Actualizado el 29 de noviembre de 2026</p>
+  </div>
+</article>
+
 
 <!-- Señales de que conviene consultar -->
 <section class="section feature" id="senales">
@@ -419,6 +499,8 @@
       <div class="qa-card"><h3 data-c="varices_faq13_q1">¿Qué pasa si no me trato las várices?</h3><p data-c="varices_faq13_r1">Las várices no se quitan solas. En muchas personas avanzan despacio: más pesadez e hinchazón al final del día y, con los años, cambios en la piel cerca del tobillo, como manchas oscuras. No a todo el mundo le pasa. Por eso el eco doppler ayuda a saber si conviene tratar ya o si basta con vigilar.</p></div>
       <div class="qa-card"><h3 data-c="varices_faq13_q2">¿Qué médico trata las várices en Seravena?</h3><p data-c="varices_faq13_r2">El Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Él hace la valoración, revisa tu eco doppler y define el plan. <a href="dr-jose-david-puerta-rojas">Conoce su perfil</a>.</p></div>
       <div class="qa-card"><h3 data-c="varices_faq13_q3">¿La EPS cubre el tratamiento de várices?</h3><p data-c="varices_faq13_r3">En Seravena atendemos solo de forma particular, sin convenio con EPS ni prepagada. Lo que cubre tu EPS depende de tu plan y de tu caso, y eso te lo responde ella. Si estás comparando los dos caminos, lee <a href="blog/varices-eps-o-particular">várices: ¿EPS o particular?</a></p></div>
+      <div class="qa-card"><h3 data-c="varices_faq29_q1">¿Dónde tratan las várices sin cirugía en Medellín?</h3><p data-c="varices_faq29_r1">En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. La valoración incluye el eco doppler venoso y, según lo que muestre, el tratamiento es mínimamente invasivo y ambulatorio: escleroterapia para arañitas y várices pequeñas, espuma o endoláser para venas más grandes. Agendas por WhatsApp al +57 305 208 8204, sin remisión.</p></div>
+      <div class="qa-card"><h3 data-c="varices_faq29_q2">¿Hay una clínica para insuficiencia venosa en El Poblado?</h3><p data-c="varices_faq29_r2">Sí. Seravena atiende la insuficiencia venosa en El Poblado, Medellín, en la Torre Médica Salud Vegas, consultorio 1316. Te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular: estudia con eco doppler cómo circula la sangre y en qué venas está el problema antes de decidir el tratamiento. La atención es particular, sin convenio con EPS.</p></div>
     </div>
   </div>
 </section>

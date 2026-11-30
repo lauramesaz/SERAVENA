@@ -52,8 +52,14 @@
   "telephone": "+57-305-208-8204",
   "email": "info@clinicaseravena.com",
   "areaServed": [
-    { "@type": "City", "name": "Medellín" },
-    { "@type": "State", "name": "Antioquia" }
+    {
+      "@type": "City",
+      "name": "Medellín"
+    },
+    {
+      "@type": "State",
+      "name": "Antioquia"
+    }
   ],
   "address": {
     "@type": "PostalAddress",
@@ -62,7 +68,30 @@
     "addressRegion": "Antioquia",
     "addressCountry": "CO"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 6.1560504, "longitude": -75.5858882 }
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.1560504,
+    "longitude": -75.5858882
+  },
+  "alternateName": [
+    "Clínica Seravena",
+    "Seravena Medellín",
+    "Seravena clínica de lipedema y salud vascular"
+  ],
+  "disambiguatingDescription": "Seravena, con e, es una clínica de lipedema y salud vascular en El Poblado, Medellín (Colombia). No tiene relación con Saravena, el municipio de Arauca.",
+  "image": "https://www.clinicaseravena.com/assets/media/sede-fachada.webp",
+  "hasMap": "https://maps.google.com/maps?cid=16901387900579628829",
+  "knowsAbout": [
+    "Lipedema",
+    "Várices",
+    "Arañas vasculares",
+    "Insuficiencia venosa crónica",
+    "Eco doppler venoso",
+    "Escleroterapia"
+  ],
+  "employee": {
+    "@id": "https://www.clinicaseravena.com/dr-jose-david-puerta-rojas#medico"
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -73,8 +102,13 @@
   "description": "Diagnóstico y manejo integral del lipedema en Medellín: qué es, cómo se diferencia de la obesidad y el linfedema, y nuestro enfoque multidisciplinario.",
   "url": "https://www.clinicaseravena.com/lipedema",
   "inLanguage": "es-CO",
-  "isPartOf": { "@id": "https://www.clinicaseravena.com/#clinica" },
-  "about": { "@id": "https://www.clinicaseravena.com/#clinica" }
+  "isPartOf": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "about": {
+    "@id": "https://www.clinicaseravena.com/#clinica"
+  },
+  "dateModified": "2026-11-29"
 }
 </script>
 <script type="application/ld+json">
@@ -149,6 +183,22 @@
         "@type": "Answer",
         "text": "Porque el lipedema se asocia a los momentos de cambio hormonal marcado: la pubertad, el embarazo y la menopausia. La relación entre hormonas y lipedema es un campo de investigación activo, y algunos estudios sugieren que la caída de estrógeno puede afectar el tejido conectivo y favorecer la retención de líquidos."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde tratan el lipedema en Medellín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. Allí valoramos y manejamos el lipedema con un enfoque conservador y multidisciplinario, que incluye nutrición, deporte, compresión y psicología. Atendemos de forma particular, sin convenio con EPS, y agendas por WhatsApp al +57 305 208 8204, sin necesidad de remisión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué médico trata el lipedema en Seravena?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Hace la valoración clínica con tu historia y un examen físico cuidadoso, se apoya en el eco doppler para descartar otras causas de hinchazón y coordina el plan con el resto del equipo: nutrición, deporte, psicología y acompañamiento clínico."
+      }
     }
   ]
 }
@@ -210,6 +260,17 @@
   <a href="#autoevaluacion"><span class="dot"></span><span class="lbl">Autoevaluación</span></a>
   <a href="#equipo"><span class="dot"></span><span class="lbl">Nuestro equipo</span></a>
 </nav>
+
+<!-- En corto (respuesta directa). Va como <article> para no mover las claves por posición de contenido.js -->
+<article class="section" id="en-corto" aria-label="En corto">
+  <div class="container respuesta">
+    <p class="eyebrow center reveal" data-c="lipedema_encorto_eyebrow">En corto</p>
+    <h2 class="reveal" data-c="lipedema_encorto_q">¿Dónde tratan el lipedema en Medellín?</h2>
+    <p class="respuesta-texto reveal" data-c="lipedema_encorto_r">En <strong>Seravena</strong>, una clínica de lipedema y salud vascular en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). Te valora el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista con subespecialidad en medicina vascular, y el manejo es conservador y multidisciplinario: nutrición, deporte, compresión y psicología coordinados en un mismo plan. Hoy el lipedema no tiene cura, pero sí se puede manejar.</p>
+    <p class="reveal" data-c="lipedema_actualizado" style="margin-top:14px;font-size:0.9rem;color:var(--muted)">Actualizado el 29 de noviembre de 2026</p>
+  </div>
+</article>
+
 
 <!-- ¿Qué es? + Lipedema vs Celulitis -->
 <section class="section feature" id="que-es">
@@ -448,6 +509,8 @@
       <div class="qa-card"><h3>¿Por qué la dieta no me quita el lipedema?</h3><p>Porque el tejido graso afectado parece resistente a la dieta y al ejercicio, incluso cuando bajas de peso en otras zonas del cuerpo. Eso no significa que la alimentación no importe: ayuda a controlar el peso corporal total y a reducir la inflamación que suele acompañar al lipedema.</p></div>
       <div class="qa-card"><h3>¿Qué diferencia hay entre lipedema y linfedema?</h3><p>El lipedema es una enfermedad crónica del tejido graso, casi siempre simétrica y en mujeres. El linfedema es la acumulación de líquido linfático bajo la piel. Con los años pueden convivir: si el tejido del lipedema sobrecarga el sistema linfático, se suma un componente de líquido y se habla de lipo-linfedema.</p></div>
       <div class="qa-card"><h3>¿Por qué empeora el lipedema en la menopausia?</h3><p>Porque el lipedema se asocia a los momentos de cambio hormonal marcado: la pubertad, el embarazo y la menopausia. La relación entre hormonas y lipedema es un campo de investigación activo, y algunos estudios sugieren que la caída de estrógeno puede afectar el tejido conectivo y favorecer la retención de líquidos.</p></div>
+      <div class="qa-card"><h3 data-c="lipedema_faq29_q1">¿Dónde tratan el lipedema en Medellín?</h3><p data-c="lipedema_faq29_r1">En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. Allí valoramos y manejamos el lipedema con un enfoque conservador y multidisciplinario, que incluye nutrición, deporte, compresión y psicología. Atendemos de forma particular, sin convenio con EPS, y agendas por WhatsApp al +57 305 208 8204, sin necesidad de remisión.</p></div>
+      <div class="qa-card"><h3 data-c="lipedema_faq29_q2">¿Qué médico trata el lipedema en Seravena?</h3><p data-c="lipedema_faq29_r2">El <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista con subespecialidad en medicina vascular. Hace la valoración clínica con tu historia y un examen físico cuidadoso, se apoya en el eco doppler para descartar otras causas de hinchazón y coordina el plan con el resto del equipo: nutrición, deporte, psicología y acompañamiento clínico.</p></div>
     </div>
   </div>
 </section>
