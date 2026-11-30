@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261128-114855"; // VERSION-COTIZADOR
+  var V = "20261130-154052"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -711,7 +711,7 @@ const CATALOGO = [
   { id: "escleroterapia", n: "Sesiones de escleroterapia", u: 300000, t: "Sesiones de escleroterapia", d: "Dale + para sumar sesiones", precioLibre: true },
   { id: "espuma_trib",    n: "Espuma de tributarias (por pierna)", u: 1500000, t: "Espuma de tributarias", d: "Inyección del medicamento · por pierna", max: 2, unidad: "pierna", precioLibre: true },
   { id: "espuma_safena",  n: "Espuma de safena (por pierna)", u: 3000000, t: "Espuma de safena", d: "Por pierna", max: 2, unidad: "pierna", precioLibre: true },
-  { id: "endolaser",      n: "Endoláser (por pierna)", u: 6500000, t: "Endoláser", d: "Por pierna", max: 2, unidad: "pierna", tabla: { 1: 6500000, 2: 10000000 }, precioLibre: true },
+  { id: "endolaser",      n: "Endoláser", u: 6500000, t: "Endoláser", d: "Dale + para sumar endoláser (hasta 4)", max: 4, unidad: "endoláser", tabla: { 1: 6500000, 2: 10000000 }, precioLibre: true }, /* 30-nov: el comercial necesitaba 4 (antes tope 2 por pierna). 3 y 4 = valor × cantidad (editable) hasta que Laura dé su precio */
   { id: "medias_v",       n: "Medias de compresión", u: 0, t: "Medias de compresión", d: "Incluidas en el tratamiento", incluido: true },
   { id: "rivaroxaban",    n: "Rivaroxabán 10 mg", u: 60000, t: "Rivaroxabán 10 mg", d: "Medicamento" },
   /* HAUSFORM (celulitis) — costos que dio Laura el 28-oct (Sculptra: 2 ampollas = 2.334.000) */
@@ -785,7 +785,7 @@ const PROGRAMAS = {
   },
   venas_endolaser: {
     oculto: true, familia: "venas", solo: "vn", sinCostos: true, descuentoLibre: true,
-    nombre: "Endoláser", corto: "Endoláser", resumen: "1 o 2 piernas · con medias", etiqueta: "", titulo: "Venas · Endoláser", precio: 0, duracion: "", pagos: null,
+    nombre: "Endoláser", corto: "Endoláser", resumen: "De 1 a 4 · con medias", etiqueta: "", titulo: "Venas · Endoláser", precio: 0, duracion: "", pagos: null,
     plan: { endolaser: 1, medias_v: "Incluidas" }, muestra: ["endolaser", "medias_v", "rivaroxaban"],
   },
   /* ganancia: el precio es lo que cuesta + 30% para el consultorio (pedido de Laura 28-oct) */
@@ -1125,7 +1125,7 @@ let PROG = "lipedema";
 const P = () => PROGRAMAS[PROG];
 const FRASE_CARD = { lipedema: "Manejo integral · 3 meses", obesidad: "Manejo médico · 3 meses", venas: "Escleroterapia, espuma, endoláser", celulitis: "Bioestimuladores y textura", estetica: "Toxina, rellenos, crio", ortopedia: "Rodilla sin cirugía" };
 const VNAME = { ortopedia: "Ácido hialurónico", ortopedia_prp: "Plasma rico en plaquetas", celulitis: "Sculptra", celulitis_sveltia: "Sveltia", celulitis_advance: "Advance", celulitis_prestige: "Prestige" };
-const VSHORT = { ortopedia: "2 aplicaciones por rodilla", ortopedia_prp: "3 aplicaciones por rodilla", venas: "Por sesiones", venas_espuma: "Tributarias o safena", venas_endolaser: "Una o dos piernas", celulitis: "Con Sculptra", celulitis_sveltia: "Con Sveltia", celulitis_advance: "Venufill + PRP", celulitis_prestige: "Sculptra + Venufill" };
+const VSHORT = { ortopedia: "2 aplicaciones por rodilla", ortopedia_prp: "3 aplicaciones por rodilla", venas: "Por sesiones", venas_espuma: "Tributarias o safena", venas_endolaser: "De 1 a 4", celulitis: "Con Sculptra", celulitis_sveltia: "Con Sveltia", celulitis_advance: "Venufill + PRP", celulitis_prestige: "Sculptra + Venufill" };
 const MESES_C = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const CK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
@@ -1144,7 +1144,7 @@ const UNI = {
   psicologia: ["cita", "citas"], nutriologa: ["cita", "citas"], nutricionista: ["cita", "citas"], deportologia: ["cita", "citas"], interna: ["cita", "citas"],
   general: ["control", "controles"], tirzepatida: ["dosis", "dosis"], enfermeria: ["vez", "veces"], medias: ["par", "pares"],
   aparatologia: ["sesión", "sesiones"], aparatologia_hf: ["sesión", "sesiones"], drenaje: ["sesión", "sesiones"], escleroterapia: ["sesión", "sesiones"],
-  espuma_trib: ["pierna", "piernas"], espuma_safena: ["pierna", "piernas"], endolaser: ["pierna", "piernas"], rivaroxaban: ["unidad", "unidades"],
+  espuma_trib: ["pierna", "piernas"], espuma_safena: ["pierna", "piernas"], endolaser: ["endoláser", "endoláser"], rivaroxaban: ["unidad", "unidades"],
   sculptra: ["ampolla", "ampollas"], sveltia: ["ampolla", "ampollas"], venufill: ["frasco", "frascos"], prp: ["sesión", "sesiones"],
   proc_gluteos: ["proced.", "proced."], medico: ["proced.", "proced."], insumos: ["kit", "kits"],
   or_deporte: ["cita", "citas"], or_hialuronico: ["rodilla", "rodillas"], or_prp: ["rodilla", "rodillas"], or_fisio: ["paquete", "paquetes"],
