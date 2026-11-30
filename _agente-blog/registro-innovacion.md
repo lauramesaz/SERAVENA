@@ -373,3 +373,36 @@ Las propuestas vivas están en `../admin/propuestas.json` y se leen en
   caducó el 5-oct sin aprobarse; desde entonces esa página sí recibió el botón de llamada y el mapa
   embebido (parte de la misma propuesta vieja), pero el horario nunca se escribió, y han pasado 11 semanas
   desde el primer aviso. De ahí salió W47-2. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
+- **2026-11-30 · 2 propuestas nuevas (W49-1, W49-2) + 2 propuestas caducadas (W44-1, W44-2).** Repetí las 5
+  búsquedas objetivo en Google: Seravena sigue sin aparecer en ninguna; panorama igual al de siempre
+  (Doctoralia domina las 5, con perfiles individuales de cirujanos vasculares y flebólogos en Medellín —
+  varios con consultorio en El Poblado o El Tesoro— que sí publican precio de consulta, de qué universidad
+  son egresados y sus áreas de flebología/escleroterapia; Centrolab para eco doppler venoso; mucha
+  literatura médica y tesis de la Universidad de Antioquia mezclada en los resultados). No encontré un
+  competidor nuevo que no hubiera visto ya en semanas anteriores. Antes de proponer leí la sección "Semana
+  del 30-nov-2026" que la revisión SEO de esta misma mañana dejó en `registro-seo-semanal.md` y comprobé en
+  el código el estado de las 10 propuestas pendientes (W44-1 flebólogo en vascular.html, W44-2 lastmod del
+  sitemap, W45-1 Dr. Puerta Rojas en páginas vasculares, W45-2 'El Poblado', W46-1 insuficiencia-venosa.html
+  cediéndole posición a escleroterapia, W46-2 priceRange, W47-1 aggregateRating, W47-2 horario/openingHours,
+  W48-1 pregunta 'flebólogo' en el FAQ, W48-2 'médico vascular Medellín' en vascular.html): ninguna completa.
+  W44-1 y W44-2 llevan 35 días en `propuesta` (más de un mes), así que las marqué `caducada` con una nota
+  cada una: W44-1 (H2 y meta description con 'Flebólogo en Medellín') sigue pendiente —comprobé que el H2 de
+  `vascular.html` (línea 508) sigue sin cambiar y las dos meta description siguen sin la palabra
+  'flebólogo'—, mientras que W44-2 (lastmod del sitemap congelado) parece ya resuelta por completo: comprobé
+  que `vascular.html`, `lipedema.html`, `varices-medellin.html`, `escleroterapia-medellin.html` y
+  `eco-doppler-venoso-medellin.html` tienen hoy `lastmod` 2026-11-29 en el sitemap, la misma fecha real en
+  que se tocaron por la sesión "Noche SEO del 29-nov-2026"; dejo la confirmación para que Laura la cierre, no
+  me corresponde marcarla `hecha`. Encontré dos huecos nuevos y verificables, ninguno repetido con lo
+  pendiente: (1) la propia revisión SEO de hoy, en `registro-seo-semanal.md`, avisa textualmente que Google
+  indexa con apariciones las versiones `.html` de `blog/anticonceptivos-y-varices` y
+  `blog/manchas-tobillos-causas`, pese a que confirmé con grep que las dos ya declaran
+  `<link rel="canonical">` hacia la versión sin extensión y que el sitemap solo lista esa versión limpia; el
+  sitio no tiene archivo `_redirects` ni configuración de Jekyll, así que GitHub Pages sirve el mismo archivo
+  por las dos rutas sin redirigir nunca una a la otra y Google sigue repartiendo señales entre ambas — de ahí
+  salió W49-1, que no pide tocar ningún archivo sino usar la herramienta de eliminación temporal de Search
+  Console; (2) revisando la página del único médico con nombre propio del sitio (`dr-jose-david-puerta-rojas.html`)
+  confirmé con grep que no menciona ninguna universidad, año de egreso, número de registro médico ni años de
+  experiencia, ni los declara en su JSON-LD (`alumniOf` e `identifier` no existen en el archivo), mientras que
+  en la búsqueda de hoy para 'flebólogo Medellín' varios perfiles de la competencia en Doctoralia sí publican
+  de qué universidad egresó el médico — de ahí salió W49-2, que deja claro que los datos reales los aporta
+  Laura, sin inventar ninguno. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.

@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-11-30",
   "propuestas": [
+    {
+      "id": "2026-W49-1",
+      "fecha": "2026-11-30",
+      "titulo": "Pedir en Search Console que Google deje de mostrar la versión .html de 2 artículos que ya tienen su gemela sin extensión como canónica",
+      "categoria": "Técnico",
+      "que": "En Search Console, usar la herramienta \"Eliminaciones\" (quitar temporalmente, no afecta al contenido real) sobre estas dos URLs exactas: https://www.clinicaseravena.com/blog/anticonceptivos-y-varices.html y https://www.clinicaseravena.com/blog/manchas-tobillos-causas.html. No hay que tocar ningún archivo del sitio: las dos páginas ya declaran la URL sin extensión como canónica y el sitemap solo lista esa versión; el problema está solo en el índice de Google, que sigue mostrando también la versión .html.",
+      "porque": "El propio registro de la revisión SEO de hoy (`_agente-blog/registro-seo-semanal.md`, sección \"Semana del 30-nov-2026\") avisa textualmente: \"Google lista anticonceptivos-y-varices.html y manchas-tobillos-causas.html (con .html) con apariciones; conviene que la versión sin .html sea la canónica\". Comprobé en el código que ambas páginas ya tienen `<link rel=\"canonical\">` hacia la versión sin extensión (línea 25 de cada archivo) y que el sitemap.xml solo contiene esa versión limpia; el sitio no tiene ningún archivo de redirecciones (`_redirects`) ni configuración de Jekyll, así que GitHub Pages sirve el mismo archivo por las dos rutas sin redirigir nunca una a la otra, y Google sigue repartiendo impresiones entre dos URLs que para el buscador cuentan como distintas aunque el contenido sea idéntico.",
+      "esfuerzo": "bajo",
+      "impacto": "medio",
+      "quien": "Laura",
+      "como_se_mide": "Que en 2 a 4 semanas las dos URLs .html dejen de aparecer en el informe de Rendimiento de Search Console (filtro por página) y que las impresiones que hoy se reparten entre las dos versiones se concentren en la URL sin extensión.",
+      "estado": "propuesta"
+    },
+    {
+      "id": "2026-W49-2",
+      "fecha": "2026-11-30",
+      "titulo": "Agregar las credenciales verificables del Dr. Puerta Rojas (universidad, registro médico, años en consulta) a su página y a su JSON-LD",
+      "categoria": "Contenido",
+      "que": "En `dr-jose-david-puerta-rojas.html`, añadir junto al título que ya tiene (\"Médico internista · Subespecialista en medicina vascular\") de qué universidad es egresado, su número de registro médico o tarjeta profesional, y desde cuándo atiende medicina vascular o desde cuándo está en Seravena. En el JSON-LD de la misma página, añadir los campos `alumniOf` (la universidad) e `identifier` (el número de registro médico), que hoy no existen. Laura aporta los datos reales exactos; Claude solo los redacta y los coloca en el HTML y en el JSON-LD, sin inventar ninguna cifra.",
+      "porque": "Comprobé con grep en el código que la página del único médico con nombre propio del sitio no menciona ninguna universidad, año de egreso, número de registro médico ni años de experiencia (0 coincidencias de 'universidad', 'egresado', 'años de experiencia', 'alumniOf' o 'identifier' en todo el archivo); solo declara su título profesional. Buscando hoy mismo 'flebólogo Medellín' y 'eco doppler venoso Medellín' en Google, varios perfiles de la competencia en Doctoralia sí publican la universidad de origen del médico (ejemplo: el perfil de David Rodríguez Ramos indica que es \"egresado de la Universidad de Antioquia\"). En una página médica (dinero o vida, YMYL), Google valora explícitamente las credenciales verificables del autor; hoy la página de mayor autoridad médica del sitio no declara ninguna.",
+      "esfuerzo": "bajo",
+      "impacto": "medio",
+      "quien": "ambos",
+      "como_se_mide": "Que la página tenga universidad, registro médico y años de experiencia visibles en el texto y en el JSON-LD (`alumniOf` + `identifier`) dentro de 2 semanas. A las 4-8 semanas, revisar en Search Console si mejora la posición de `dr-jose-david-puerta-rojas` o de las páginas vasculares que ya lo citan como `reviewedBy` (W45-1).",
+      "estado": "propuesta"
+    },
     {
       "id": "2026-W48-1",
       "fecha": "2026-11-23",
@@ -116,7 +142,9 @@
       "impacto": "medio",
       "quien": "Claude",
       "como_se_mide": "Comprobación directa en el código: que el H2 de `vascular.html` y las dos meta description incluyan 'flebólogo' junto a 'Medellín'. Si Search Console está conectado, vigilar en 4-6 semanas si alguna de las dos páginas empieza a recibir impresiones para 'flebólogo Medellín' (hoy ninguna aparece).",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-11-30",
+      "nota_caducidad": "Avance parcial, sigue sin terminarse: comprobé hoy (30-nov) el H2 de `vascular.html` (línea 508) y sigue diciendo \"Qué hace un flebólogo y cuándo conviene ver a uno\", no el patrón \"Flebólogo en Medellín\" que ya usa `varices-medellin.html` (línea 435, desde agosto). Las meta description de las dos páginas tampoco incluyen la palabra \"flebólogo\". Lo único que avanzó es que el cuerpo de `vascular.html` ya usa la frase \"flebólogo en Medellín\" dentro de una pregunta frecuente (confirmado la semana pasada, 23-nov). Lleva 35 días en `propuesta` sin aprobarse; caduca el plazo de repetirla, no la idea: quedan el H2 y las 2 meta description por cambiar."
     },
     {
       "id": "2026-W44-2",
@@ -129,7 +157,9 @@
       "impacto": "medio",
       "quien": "Claude",
       "como_se_mide": "Que, tras el próximo cambio de contenido en una página raíz, su `<lastmod>` en `sitemap.xml` quede con la fecha real del cambio (comprobación directa comparando con `git log`). Si Search Console está conectado, vigilar en 2-4 semanas si sube la frecuencia de rastreo de las páginas raíz frente a las semanas anteriores.",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-11-30",
+      "nota_caducidad": "Parece ya resuelta, sin que nadie la marcara `hecha`: comprobé hoy el `sitemap.xml` y el `lastmod` de `vascular.html`, `lipedema.html`, `varices-medellin.html`, `escleroterapia-medellin.html` y `eco-doppler-venoso-medellin.html` es 2026-11-29, el mismo día real en que se les tocó el contenido (sesión \"Noche SEO del 29-nov-2026\" de `registro-seo-semanal.md`). El `lastmod` ya no se queda congelado como cuando se escribió esta propuesta (26-oct). Lleva 35 días en `propuesta`; no me corresponde marcarla `hecha`, pero dejo la confirmación para que Laura la cierre."
     },
     {
       "id": "2026-W43-1",
