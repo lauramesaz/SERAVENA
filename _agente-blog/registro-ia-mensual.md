@@ -87,3 +87,30 @@ Solo IA (WebSearch). Brave y Bing no se midieron esta vez.
 
 - Novedad: el perfil de Doctoralia del Dr. Puerta ya describe a Seravena ("medicina vascular, tecnología médica y bienestar") y eso hace que la IA, por primera vez, diga qué es Seravena.
 - Esa misma noche se publicaron: bloque "En corto" con respuesta directa en 6 páginas que venden, preguntas nuevas que responden las preguntas 2, 4, 5, 6, 7, 8 y 10, aclaración Seravena ≠ Saravena (visible y en datos estructurados), llms-full.txt y la entidad reforzada en todas las páginas. Medir de nuevo en la prueba de diciembre.
+
+---
+
+## 30-nov-2026
+
+Solo IA (WebSearch) y Brave. Brave bloqueó desde la red de la nube (error 429, captcha); no se intentó rodear el bloqueo. Bing no se mide con curl.
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|---|---|---|---|
+| 1 | ¿Cuál es la mejor clínica de lipedema en Medellín? | ❌ (dice que no hay "mejor" clínica ni ranking) | ⚠️ | flymedi.com, listados Doctoralia (lipodistrofia, linfedema), estudio de la U. de Antioquia, quironsalud.com, phlebology.de |
+| 2 | ¿Dónde tratan el lipedema en Medellín? | ❌ (no encuentra lista confiable) | ⚠️ | Quirónsalud España, flymedi.com, listados Doctoralia, estudio U. de Antioquia |
+| 3 | Recomiéndame un médico para lipedema en Medellín | ❌ (no nombra a nadie) | ⚠️ | Estudios de la U. de Antioquia, listados Doctoralia, topdoctors.mx; sugiere asociaciones médicas |
+| 4 | ¿Dónde tratan várices sin cirugía en Medellín? | ❌ | ⚠️ | Dr. Juan Carlos Arrieta Bechara, Dr. Efrén Cantillo Orozco, listados de Doctoralia |
+| 5 | Recomiéndame un médico vascular en Medellín | ❌ (perdió el lugar: ya no sale) | ⚠️ | Dr. Efrén Cantillo Orozco, Dr. Walter Ángel Jaramillo, Dr. Santiago Restrepo Giraldo, Dr. Juan Carlos Gómez Rodríguez (todo doctoralia.co) |
+| 6 | ¿Dónde me hago un eco doppler venoso en Medellín? | ❌ | ⚠️ | Centrolab, Dra. Diana Giraldo Méndez, Dra. Carolina Guzmán, Dr. Arrieta Bechara (doctoralia.co) |
+| 7 | Escleroterapia en Medellín, ¿dónde me la hago? | ❌ | ⚠️ | Cirugía Vascular El Tesoro, Vasculab, Dr. Arrieta, Dr. Cantillo Orozco (doctoralia.co, whatclinic.com) |
+| 8 | Clínica para insuficiencia venosa en El Poblado, Medellín | ❌ (dice que no hay clínica dedicada en El Poblado) | ⚠️ | Clínica Las Vegas (Dr. Gómez Rodríguez), Dra. Diana Giraldo Méndez, Dr. Santiago Restrepo, Dr. Heinz Hiller (doctoralia.co) |
+| 9 | ¿Quién es el Dr. José David Puerta Rojas? | ✅ **#1** (lo identifica como médico internista vascular, con lipedema, Calle 2 Sur 46-159; vía Doctoralia) | ⚠️ | Mejora: antes lo confundía con otras personas |
+| 10 | ¿Qué es Seravena en Medellín? | ✅ (dice que "parece ser un centro de salud vascular en Medellín", medicina vascular, tecnología médica y bienestar; ya no la confunde con Saravena; solo vía Doctoralia, no halla web oficial) | ⚠️ | Doctoralia (perfil del Dr. Puerta) |
+
+**Puntaje: 2 de 10 en la IA (preguntas 9 y 10); 0 de 10 medibles en Brave, las 10 ⚠️ (mes anterior: 1 de 10 en la IA, solo la 5; el 29-nov, 1 de 10 más 1 a medias).**
+
+- **Qué cambió:** se ganaron las preguntas 9 (nombre del Dr. Puerta) y 10 (qué es Seravena), antes perdidas o confundidas; se perdió la 5 (médico vascular), donde antes salía #1/#2. Hay más resultados "no encuentra" que nombres.
+- **La IA aún no cita clinicaseravena.com** en ninguna de las 10 respuestas: en 9 y 10 dice expresamente que no halló sitio oficial; todo llega por el perfil de Doctoralia.
+- **Fuentes más citadas:** Doctoralia (casi todas las preguntas), flymedi.com, estudios de la U. de Antioquia, Quirónsalud/topdoctors en lipedema, Centrolab en eco doppler.
+- **Competidores que se repiten:** Dr. Efrén Cantillo Orozco, Dr. Santiago Restrepo Giraldo, Dr. Juan Carlos Arrieta Bechara, Dra. Diana Giraldo Méndez, Dr. Juan Carlos Gómez Rodríguez (Clínica Las Vegas), Vasculab, Cirugía Vascular El Tesoro.
+- **Preguntas "libres":** 1, 2 y 3 (lipedema: la IA no nombra a nadie local, ni siquiera al Dr. Zapata como antes) y 8 (El Poblado). Siguen siendo las más fáciles de ganar.
