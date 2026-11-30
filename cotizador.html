@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261130-155157"; // VERSION-COTIZADOR
+  var V = "20261130-172115"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -673,7 +673,9 @@ const ESPECIALISTA = "Jose David Puerta";
 const ESPECIALIDAD = "Médico Internista – Subespecialista en Medicina Vascular";
 const ESTETICA = { nombre: "Valeria Enciso", especialidad: "Médica estética" }; // quien hace celulitis (28-oct)
 const ORTOPEDIA = { nombre: "Dr. Manuel", especialidad: "Ortopedista · Subespecialista en cirugía de rodilla" }; // ortopedia de rodilla (23-nov)
-const COMERCIAL = { nombre: "Federico", whatsapp: "573006397083" }; // a quien le llega "Enviar al comercial"
+const COMERCIAL = (new Date().toLocaleDateString("en-CA", { timeZone: "America/Bogota" }) === "2026-11-30")
+  ? { nombre: "Laura", whatsapp: "573153811567" }      // SOLO 30-nov-2026 (pedido de Laura): el WhatsApp de la cotización le llega a ella; el 1-dic vuelve solo a Federico
+  : { nombre: "Federico", whatsapp: "573006397083" };  // a quien le llega "Enviar al comercial"
 const SITIO = "https://www.clinicaseravena.com/cotizador";
 const ENVIO_INGRESO = "https://seravena-cotizador-correo.vercel.app/api/ingreso"; // fila en el Google Sheets de ingresos + correo
 const ENVIO_COPIA = "https://seravena-cotizador-correo.vercel.app/api/enviar"; // proyecto ~/seravena-cotizador-correo (Vercel + Resend) → clinicaseravena@gmail.com y lauramesazuluaga@gmail.com
