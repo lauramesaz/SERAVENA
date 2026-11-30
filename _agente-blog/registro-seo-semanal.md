@@ -533,3 +533,30 @@ No se cambió ningún título ni descripción. Lo nuevo va como `<article id="en
 | 19 páginas raíz | entidad MedicalClinic con alternateName, disambiguatingDescription, image, hasMap, knowsAbout y employee |
 | 105 artículos del blog + plantilla | el "publisher" apunta a la entidad (`@id` …/#clinica) |
 | robots.txt, llms.txt, llms-full.txt (nuevo, con `_agente-blog/generar-llms-full.py`) | bots de IA que faltaban, aclaración del nombre, preguntas con enlace |
+
+---
+
+## Semana del 30-nov-2026
+
+### Cifras (1 al 28-nov, 28 días)
+
+- 84 clics · 9.484 impresiones · posición media 17,4 (semana pasada: 72 clics, 5.815 impresiones, 18,0).
+- Colombia: 47 clics, 2.423 impresiones (pos. 26,0). España: 17 clics, 2.956 impresiones (pos. 20,0). Argentina 545, EE. UU. 485, México 721.
+- Clics de la marca: "seravena" 11 y "seravena clinica" 9 (20 de 84). Sin marca: 64.
+- Top 10 páginas: portada 30 clics; flebitis-en-el-brazo 12 (1.826 apar.); piel-tensa-brillante-piernas 4 (474); contacto 4; dr-jose-david-puerta-rojas 4; sobre 3; lipedema-y-sueno 3; cuidados-despues-escleroterapia 2 (791); medias-compresion-colombia-comprar 2 (440); precio-tratamiento-varices-colombia 2 (362).
+- Top 10 búsquedas: seravena 11, seravena clinica 9, flebitis en el brazo por suero 2 (95 apar.), flebitis en el brazo 1, hematomas despues de escleroterapia 1, porque brilla la piel de las piernas 1; sin clics: flebitis en brazo (113), flebitis brazo (82), medias de compresion (64), diferencia entre lipedema y celulitis (52, pos. 56).
+- `seguimiento-busquedas.py` todavía no existe: no hay tabla de las 15 búsquedas objetivo.
+- Indexación: 125 en el sitemap, 118 en Google, 7 no (las mismas de siempre).
+- Aviso: Google lista `anticonceptivos-y-varices.html` y `manchas-tobillos-causas.html` (con .html) con apariciones; conviene que la versión sin .html sea la canónica.
+
+### Cambios de hoy (no tocar antes del 21-dic-2026)
+
+Páginas que venden: no se tocaron (lipedema, varices, escleroterapia, eco doppler, vascular y portada cambiaron el 29-nov; precio-lipedema y clínica hace menos de 3 semanas).
+
+| Página (descripción) | Antes | Después |
+|---|---|---|
+| blog/medias-compresion-embarazo | 7 u 8 de cada 10 embarazadas notan piernas pesadas: qué dice la evidencia sobre las medias de compresión en el embarazo. Agenda tu valoración en Medellín. | ¿Sirven las medias de compresión en el embarazo? Qué dice la evidencia, cuándo alivian las piernas pesadas y cuándo consultar. Valoración en Medellín. |
+| blog/piel-tensa-brillante-piernas | …pero hay dos señales que sí son urgentes. | …pero hay dos señales urgentes que no esperan. |
+| blog/leer-informe-eco-doppler-venoso | ¿Te entregaron el informe de tu eco doppler venoso y no sabes qué significan reflujo, safena o insuficiencia valvular? Aquí lo aclaramos, en Medellín. | ¿Tu informe dice reflujo, safena o insuficiencia valvular? Qué significa cada término del eco doppler venoso, en palabras simples, y qué hacer en Medellín. |
+
+Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
