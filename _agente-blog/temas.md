@@ -170,6 +170,8 @@ redirecciones, no artículos: no se humanizan, no se auditan y no van en el site
 | `medias-de-compresion-guia` | `medias-compresion-colombia-comprar` |
 | `piernas-hinchadas-calor` | `piernas-viaje-tierra-caliente` (ahora cubre calor en Medellín y viajes) |
 | `cuidar-piernas-trabajo-de-pie` | `sedentarismo-piernas-venas` (ahora cubre trabajo sentada y de pie) |
+| `como-elegir-especialista-vascular` (30-nov-2026) | `medico-vascular-o-cirujano-colombia` (recibió la sección "Señales de alerta: cuándo desconfiar") |
+| `preguntas-primera-cita-piernas` (30-nov-2026) | `preparar-valoracion-vascular` (recibió "Qué preguntarle al médico" y "Una pierna o las dos") |
 
 ### Ángulos ya repartidos (parientes: no pisarse)
 
@@ -180,8 +182,8 @@ debe tener un ángulo distinto a los tres, o mejorar el que corresponda.
   `diagnostico-lipedema` = qué revisa el médico en la consulta · `senales-lipedema-primer-contacto`
   = para médicos generales (y `../guia-lipedema-medicos` es la hoja rápida para médicos).
 - **Primera cita:** `preparar-valoracion-vascular` = qué pasa dentro de la consulta, paso a paso ·
-  `primera-cita-varices-medellin` = lo práctico en Seravena (qué llevar, cómo agendar, dónde) ·
-  `preguntas-primera-cita-piernas` = la lista de preguntas para llevar en el celular.
+  `primera-cita-varices-medellin` = lo práctico en Seravena (qué llevar, cómo agendar, dónde).
+  (`preguntas-primera-cita-piernas` se fusionó el 30-nov-2026 en `preparar-valoracion-vascular`.)
 - **Movimiento:** `ejercicio-para-varices` = deporte y gimnasio si ya tienes várices ·
   `ejercicios-circulacion-casa` = rutina corta sin equipo · `habitos-mejorar-circulacion` =
   costumbres del día, no ejercicios.
@@ -308,7 +310,7 @@ distintos tipos de búsqueda. Ideas por formato:
 
 - [publicado] Úlceras venosas en las piernas: por qué aparecen y cómo se cuidan — úlceras venosas piernas — ulceras-venosas-piernas
 - [publicado] Flebitis superficial: síntomas y qué hacer — flebitis superficial síntomas — flebitis-superficial-sintomas
-- [publicado] Cómo elegir un buen especialista vascular — elegir especialista vascular — como-elegir-especialista-vascular
+- [publicado] Cómo elegir un buen especialista vascular — elegir especialista vascular — como-elegir-especialista-vascular → [fusionado 2026-11-30 en medico-vascular-o-cirujano-colombia]
 - [publicado] Anticonceptivos hormonales y várices: lo que dice la evidencia — anticonceptivos y várices — anticonceptivos-y-varices
 - [publicado] ¿Las várices se heredan? Lo que influye la genética — várices hereditarias — varices-hereditarias-genetica
 - [publicado] Ropa cómoda para el lipedema: cómo vestir con confianza — ropa para lipedema — ropa-comoda-lipedema
@@ -327,7 +329,7 @@ distintos tipos de búsqueda. Ideas por formato:
 - [descartado] Actividades acuáticas y lipedema: por qué pueden ayudar — natación y lipedema — natacion-y-lipedema (anticanibalización, hallada por el orquestador el 30-sep-2026 antes de escribir: "ejercicio-lipedema.html", publicado el 17-ago-2026, ya dedica una sección H3 completa a "El agua, tu gran aliada" -natación y aquagym como opción principal- y su meta `keywords` incluye explícitamente "natación lipedema" y "ejercicio en agua para lipedema"; un artículo nuevo centrado solo en natación competiría por la misma intención de búsqueda que ya cubre ese hermano. Se elige en su lugar el siguiente tema pendiente de temas.md.)
 - [publicado] Cómo hablar con tu familia sobre el lipedema — hablar en familia sobre lipedema — hablar-en-familia-lipedema
 - [descartado] Alimentación antiinflamatoria y lipedema: qué dice la evidencia — alimentación antiinflamatoria lipedema — alimentacion-antiinflamatoria-lipedema (anticanibalización, hallada por el orquestador el 9-oct-2026 antes de escribir: "dieta-y-lipedema.html", publicado y vivo, ya dedica un punto completo a "patrones de alimentación de tipo antiinflamatorio —ricos en verduras, frutas, pescado, aceite de oliva y frutos secos, con menos ultraprocesados, azúcar refinada y sal—" asociados a menos dolor e inflamación, con la misma evidencia que cubriría este tema. Un artículo nuevo centrado solo en eso competiría por la misma intención de búsqueda que ya cubre ese hermano. Se elige en su lugar el siguiente tema pendiente de temas.md.)
-- [publicado] Preguntas para hacerle a tu médico en tu primera cita por piernas hinchadas — preguntas primera cita piernas — preguntas-primera-cita-piernas — racimo: diagnostico
+- [publicado] Preguntas para hacerle a tu médico en tu primera cita por piernas hinchadas — preguntas primera cita piernas — preguntas-primera-cita-piernas — racimo: diagnostico → [fusionado 2026-11-30 en preparar-valoracion-vascular]
 - [descartado] Antecedentes familiares y salud vascular: qué preguntar en casa — antecedentes familiares várices — antecedentes-familiares-varices (anticanibalización, hallada por el orquestador el 10-oct-2026 antes de escribir: "varices-hereditarias-genetica.html", publicado el 18-sep-2026, ya cubre a fondo esta misma intención de búsqueda -su propia meta `keywords` incluye textualmente "antecedentes familiares de várices" y el post-lead ya pregunta y responde "qué puedes hacer si tienes antecedentes familiares"-. Un artículo nuevo centrado en qué preguntar en casa sobre antecedentes familiares competiría por la misma intención de búsqueda que ya cubre ese hermano. Como no quedaba ningún tema más pendiente, el orquestador añadió 10 temas nuevos a continuación y tomó el primero de ellos.)
 
 ## Temas nuevos (añadidos por el orquestador el 10-oct-2026 — no quedaba ningún tema pendiente)

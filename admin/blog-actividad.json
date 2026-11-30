@@ -405,8 +405,8 @@
       "keyword": "preguntas primera cita piernas",
       "seo": 100,
       "medico": "aprobado",
-      "estado": "publicado",
-      "url": "https://www.clinicaseravena.com/blog/preguntas-primera-cita-piernas",
+      "estado": "fusionado",
+      "url": "https://www.clinicaseravena.com/blog/preparar-valoracion-vascular",
       "nota": "Artículo del racimo 'diagnóstico'. Da una lista concreta de qué anotar (desde cuándo, una pierna o las dos, dolor, medicamentos, antecedentes) y qué preguntarle al médico en la primera cita por piernas hinchadas, con énfasis en cuándo el patrón de una sola pierna con dolor requiere atención urgente. Médico: APROBADO. SEO: 100/100, APTO. Policía humanizador: 10/10, LISTO PARA PUBLICAR."
     },
     {
@@ -693,8 +693,8 @@
       "keyword": "elegir especialista vascular",
       "seo": 90,
       "medico": "aprobado",
-      "estado": "publicado",
-      "url": "https://www.clinicaseravena.com/blog/como-elegir-especialista-vascular.html",
+      "estado": "fusionado",
+      "url": "https://www.clinicaseravena.com/blog/medico-vascular-o-cirujano-colombia",
       "nota": "Artículo del racimo 'diagnostico', primer tema pendiente de temas.md en esta fecha. Explica qué formación debe tener un buen especialista vascular (angiólogo/cirujano vascular vs. flebólogo), cómo verificar el registro de un médico en Colombia (ReTHUS), señales de un buen profesional, preguntas para hacer antes de decidir y red flags, sin prometer curas ni dar indicaciones personalizadas. Médico: APROBADO CON CORRECCIONES (se reforzó la señal de alarma de posible trombosis venosa profunda para pedir atención médica 'cuanto antes' en lugar de 'pronta'). SEO: 90/100, APTO (se ajustaron H1 y un H2 para incluir la keyword exacta y se completó el campo MedicalCondition del JSON-LD). Integrada tarjeta en el listado, entrada en sitemap.xml (lastmod de '/blog/' actualizado a hoy), marcado como publicado en temas.md, y añadidos enlaces bidireccionales en 'Sigue leyendo' de sus 3 hermanos del racimo 'diagnostico' (preparar-valoracion-vascular, cuando-derivar-especialista-vascular, guia-diagnostico-problema-venoso). Imagen hero-poster.webp (antes sin usar) registrada en imagenes.json."
     },
     {

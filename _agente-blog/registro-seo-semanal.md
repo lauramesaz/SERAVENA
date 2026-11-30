@@ -560,3 +560,21 @@ Páginas que venden: no se tocaron (lipedema, varices, escleroterapia, eco doppl
 | blog/leer-informe-eco-doppler-venoso | ¿Te entregaron el informe de tu eco doppler venoso y no sabes qué significan reflujo, safena o insuficiencia valvular? Aquí lo aclaramos, en Medellín. | ¿Tu informe dice reflujo, safena o insuficiencia valvular? Qué significa cada término del eco doppler venoso, en palabras simples, y qué hacer en Medellín. |
 
 Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
+
+---
+
+## Ronda 2 de SEO innovador · 30-nov-2026 (no tocar estas partes antes del 21-dic-2026)
+
+No se cambió ningún título ni descripción existente. Todo lo nuevo va al final de cada página, con `data-c`: no mueve ninguna clave de contenido.js (comprobado clave por clave).
+
+| Página | Qué se añadió |
+|---|---|
+| `/evidencia-lipedema` (nueva) | Biblioteca de evidencia: 15 fichas (OMS CIE-11, guía S2k 2024, consenso EE. UU. 2021, consenso mundial 2026, prevalencia, retraso diagnóstico, compresión, dieta, liposucción x3, venas x3 con el estudio de la U. de Antioquia en Medellín). Cada fuente abierta y confirmada |
+| `/lipedema-varices-cifras` (nueva) | Lipedema y várices en cifras 2026: 4 tablas, 15 fuentes numeradas |
+| lipedema, varices-medellin, escleroterapia-medellin, eco-doppler-venoso-medellin, vascular | sección `#fuentes` "Lo que dice la evidencia" (3 a 5 fuentes) + `citation` en el JSON-LD + desplegable `#todos-los-articulos` (página madre con todos sus artículos) |
+| blog/medico-vascular-o-cirujano-colombia | recibe "Señales de alerta" de `como-elegir-especialista-vascular` (fusionado, ahora redirige) |
+| blog/preparar-valoracion-vascular | recibe "Qué preguntarle al médico" y "Una pierna o las dos" de `preguntas-primera-cita-piernas` (fusionado, ahora redirige) |
+| 15 artículos sin enlace a su madre | primer `<li>` de "Sigue leyendo" apunta a la madre (sin cambiar fechas) |
+| pie de 128 páginas + plantilla | enlaces "Evidencia del lipedema" y "Lipedema y várices en cifras" |
+
+Pares parecidos que NO se fusionaron: `celulitis-o-lipedema` ↔ `piel-de-naranja-lipedema` (el título de la segunda está congelado hasta el 7-dic; revisar después), `medias-compresion-embarazo` ↔ `medias-compresion-posparto`, `eco-doppler-venoso-que-es` ↔ `leer-informe-eco-doppler-venoso`, `insuficiencia-venosa-sintomas` ↔ `trombosis-venosa-senales` (búsquedas distintas), `que-es-el-lipedema` ↔ `guia-completa-lipedema` (mismo tema de fondo; candidato para el robot cuando pase el 21-dic).
