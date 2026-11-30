@@ -24,6 +24,7 @@ def encorto(h):
     return (txt(m.group(1)), txt(m.group(2))) if m else None
 
 PAGES = [
+ ('¿Qué es Seravena?', 'que-es-seravena'),
  ('Sobre Seravena (qué es, dónde queda, quién atiende)', 'sobre'),
  ('Dr. José David Puerta Rojas, médico de Seravena', 'dr-jose-david-puerta-rojas'),
  ('Clínica de lipedema en Medellín', 'clinica-lipedema-medellin'),
@@ -44,7 +45,7 @@ PAGES = [
 L = []
 L.append('# Seravena · versión completa para asistentes de IA')
 L.append('')
-L.append('> Seravena es una clínica en Medellín (Colombia) especializada en lipedema y salud vascular. Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt')
+L.append('> Seravena es una clínica en Medellín (Colombia) especializada en lipedema y salud vascular. Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt. Qué es Seravena, en una página: https://www.clinicaseravena.com/que-es-seravena')
 L.append('')
 L.append('## Datos de la entidad')
 L.append('')

@@ -1,6 +1,6 @@
 # Seravena · versión completa para asistentes de IA
 
-> Seravena es una clínica en Medellín (Colombia) especializada en lipedema y salud vascular. Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt
+> Seravena es una clínica en Medellín (Colombia) especializada en lipedema y salud vascular. Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt. Qué es Seravena, en una página: https://www.clinicaseravena.com/que-es-seravena
 
 ## Datos de la entidad
 
@@ -13,6 +13,21 @@
 - Equipo: nutrición, deporte, psicología y acompañamiento clínico, coordinados con el médico.
 - Atención particular: sin convenio con EPS ni prepagada; no se necesita remisión.
 - Perfiles: Instagram https://www.instagram.com/seravena_clinica/ · Google Maps https://maps.google.com/maps?cid=16901387900579628829
+
+## ¿Qué es Seravena?
+
+URL: https://www.clinicaseravena.com/que-es-seravena
+Resumen: Seravena es una clínica de salud vascular y lipedema en El Poblado, Medellín. La atiende el Dr. José David Puerta Rojas, internista vascular.
+En corto (Seravena es una clínica de salud vascular y lipedema en Medellín): Seravena es una clínica de salud vascular y lipedema en Medellín, en la Torre Médica Salud Vegas, consultorio 1316, Calle 2 Sur #46-159, El Poblado. La atiende el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Allí se valoran y tratan el lipedema, las várices, las arañitas y la insuficiencia venosa, con diagnóstico por eco doppler venoso.
+
+- ¿Qué es Seravena? Seravena es una clínica de salud vascular y lipedema en Medellín, Colombia. Atiende en la Torre Médica Salud Vegas, consultorio 1316, Calle 2 Sur #46-159, El Poblado. Allí te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, que diagnostica con eco doppler venoso y coordina el plan con un equipo de nutrición, deporte y psicología.
+- ¿Dónde queda Seravena? En Medellín, Antioquia: Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316, en El Poblado. Recibimos pacientes de toda el área metropolitana y de Antioquia. La valoración es presencial y la agendas por WhatsApp al +57 305 208 8204, por teléfono o desde la página de contacto.
+- ¿Quién atiende en Seravena? El Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Se enfoca en el diagnóstico y el manejo de las enfermedades venosas, arteriales y linfáticas, y del lipedema, y apoya sus valoraciones en el eco doppler. Con él trabaja un equipo de nutrición, deporte, psicología y acompañamiento clínico.
+- ¿Qué trata Seravena? Tres áreas: lipedema, con valoración y manejo conservador y multidisciplinario; salud vascular, es decir, várices, arañitas e insuficiencia venosa crónica, con eco doppler, escleroterapia y procedimientos endovenosos ambulatorios; y bajar de peso con un programa médico de 3 meses con medicina interna, nutrición, deporte y psicología.
+- ¿Cómo es la primera cita en Seravena? Empieza con una conversación sobre tus síntomas y tu historia clínica, y sigue con el examen físico. En salud vascular se apoya en el eco doppler venoso, indoloro y sin radiación; en lipedema el diagnóstico es clínico y la ecografía ayuda a descartar otras causas. Con el diagnóstico claro se define el plan. Si tienes estudios previos, tráelos.
+- ¿Necesito remisión o EPS para ir a Seravena? No necesitas remisión: agendas directamente por WhatsApp. La atención en Seravena es particular, sin convenio con EPS ni prepagada. Si vienes remitida por otro profesional o quieres una segunda opinión, trae la remisión y los estudios que te hayan hecho: ayudan a tener el panorama completo desde el primer día.
+- ¿Seravena opera el lipedema o las várices? El manejo del lipedema en Seravena es conservador y multidisciplinario: busca controlar los síntomas y frenar el avance, porque hoy el lipedema no tiene cura. En várices, la mayoría de los procedimientos son mínimamente invasivos y ambulatorios, con anestesia local. Cuál corresponde en tu caso lo define el eco doppler.
+- ¿Seravena es lo mismo que Saravena? No. Seravena, con e, es una clínica de lipedema y salud vascular en El Poblado, Medellín, cuya razón social es SERAVENA S.A.S. No tiene relación con Saravena, el municipio del departamento de Arauca. La web oficial de la clínica es www.clinicaseravena.com y su Instagram es @seravena_clinica.
 
 ## Sobre Seravena (qué es, dónde queda, quién atiende)
 
@@ -235,7 +250,7 @@ Resumen: Dudas frecuentes sobre lipedema, várices, eco doppler y tratamientos s
 - [Flebitis en el brazo: por qué aparece y cuándo consultar](https://www.clinicaseravena.com/blog/flebitis-en-el-brazo): Una vena del brazo se pone roja, dura y duele después de un suero: así se nota la flebitis en el brazo. Qué la causa y cuándo consultar, desde Medellín.
 - [¿Venas o várices? Cómo saber si es un problema](https://www.clinicaseravena.com/blog/venas-marcadas-o-varices): ¿Venas o várices? El tamaño, el color y si cambia con el día marcan la diferencia. Guía para distinguirlas en Medellín y saber cuándo consultar.
 - [Exámenes para la circulación de las piernas: cuál pedir](https://www.clinicaseravena.com/blog/examenes-circulacion-piernas): Pesadez, pies fríos o un coágulo: no todos los exámenes para la circulación de las piernas miden lo mismo. Qué pide el médico y cuál se hace en Medellín.
-- [Piel tensa y brillante en las piernas: qué puede significar](https://www.clinicaseravena.com/blog/piel-tensa-brillante-piernas): Piel tensa y brillante en las piernas: casi siempre es hinchazón venosa, pero hay dos señales que sí son urgentes. Cuándo consultar en Medellín.
+- [Piel tensa y brillante en las piernas: qué puede significar](https://www.clinicaseravena.com/blog/piel-tensa-brillante-piernas): ¿Piel tensa y brillante en las piernas? Casi siempre es hinchazón venosa, pero hay dos señales urgentes que no esperan. Cuándo consultar en Medellín.
 - [Lipedema y calor en Medellín: por qué empeora](https://www.clinicaseravena.com/blog/lipedema-dias-calor-medellin): El calor dilata las venas y sube la hinchazón del lipedema. Entiende por qué pasa y qué hacer en los días calurosos de Medellín o en tierra caliente.
 - [Pies fríos y circulación en las piernas: ¿qué pasa?](https://www.clinicaseravena.com/blog/pies-frios-circulacion-arterial-venosa): Pies fríos y piernas pesadas no siempre son el mismo problema de circulación: uno mira a las arterias, el otro a las venas. Cuándo consultar en Medellín.
 - [Vendaje multicapa para lipedema: cuándo usarlo](https://www.clinicaseravena.com/blog/vendaje-multicapa-lipedema): El vendaje multicapa para lipedema se usa en ciertas etapas, dentro de la terapia descongestiva, no en todas. Qué es y cuándo valorarlo en Medellín.
@@ -243,7 +258,7 @@ Resumen: Dudas frecuentes sobre lipedema, várices, eco doppler y tratamientos s
 - [Escleroterapia con espuma: en qué se diferencia](https://www.clinicaseravena.com/blog/escleroterapia-con-espuma): La escleroterapia con espuma se prepara con la técnica de Tessari y trata várices más grandes que la líquida: cuándo usar cada una en Medellín.
 - [Flebectomía ambulatoria: qué es y cuándo se usa](https://www.clinicaseravena.com/blog/flebectomia-ambulatoria-que-es): La flebectomía ambulatoria retira várices visibles con mini-incisiones y anestesia local, sin cirugía mayor. Cuándo se usa en Medellín y qué esperar.
 - [Dudas antes de tu eco doppler venoso](https://www.clinicaseravena.com/blog/dudas-antes-eco-doppler-venoso): No necesitas ayuno, pero sí conviene preguntar por los anticoagulantes antes de tu eco doppler venoso. Qué llevar, cuánto dura, si duele y qué preguntar.
-- [Informe eco doppler venoso: qué significan sus términos](https://www.clinicaseravena.com/blog/leer-informe-eco-doppler-venoso): ¿Te entregaron el informe de tu eco doppler venoso y no sabes qué significan reflujo, safena o insuficiencia valvular? Aquí lo aclaramos, en Medellín.
+- [Informe eco doppler venoso: qué significan sus términos](https://www.clinicaseravena.com/blog/leer-informe-eco-doppler-venoso): ¿Tu informe dice reflujo, safena o insuficiencia valvular? Qué significa cada término del eco doppler venoso, en palabras simples, y qué hacer en Medellín.
 - [Medias de compresión posparto: cuánto tiempo usarlas](https://www.clinicaseravena.com/blog/medias-compresion-posparto): Cuánto tiempo usar medias de compresión posparto en Medellín: qué hinchazón es normal, cuál no, y cuándo dejarlas sin riesgo. Agenda tu valoración.
 - [Lipedema y cirugía bariátrica: qué cambia](https://www.clinicaseravena.com/blog/lipedema-cirugia-bariatrica): Lipedema y cirugía bariátrica en Medellín: qué mejora con la pérdida de peso, qué tejido no desaparece y cuándo consultar por lipedema residual.
 - [Celulitis o lipedema: cómo diferenciarlos a simple vista](https://www.clinicaseravena.com/blog/celulitis-o-lipedema): Celulitis o lipedema: señales reales para diferenciarlos a simple vista y al tacto, y cuándo vale la pena una valoración en Medellín en vez de adivinar.
@@ -253,7 +268,7 @@ Resumen: Dudas frecuentes sobre lipedema, várices, eco doppler y tratamientos s
 - [Piernas hinchadas antes de la menstruación: ¿es normal?](https://www.clinicaseravena.com/blog/piernas-hinchadas-menstruacion): Casi siempre es retención de líquidos por las hormonas y baja cuando llega el periodo. Lo que sí hay que revisar: una sola pierna, dolor, calor o piel roja.
 - [Insuficiencia venosa en hombres: por qué tarda](https://www.clinicaseravena.com/blog/insuficiencia-venosa-en-hombres): La insuficiencia venosa en hombres se confunde con cansancio y se consulta tarde. En Medellín, un eco doppler aclara qué hay detrás de la pesadez.
 - [Medias de compresión avión: no son todas iguales](https://www.clinicaseravena.com/blog/medias-compresion-para-volar): Vuelas desde Medellín y usas medias de compresión a diario: las medias de compresión avión que venden sueltas no siempre tienen el mismo grado que las tuyas.
-- [Medias de compresión en el embarazo: cuándo usarlas](https://www.clinicaseravena.com/blog/medias-compresion-embarazo): 7 u 8 de cada 10 embarazadas notan piernas pesadas: qué dice la evidencia sobre las medias de compresión en el embarazo. Agenda tu valoración en Medellín.
+- [Medias de compresión en el embarazo: cuándo usarlas](https://www.clinicaseravena.com/blog/medias-compresion-embarazo): ¿Sirven las medias de compresión en el embarazo? Qué dice la evidencia, cuándo alivian las piernas pesadas y cuándo consultar. Valoración en Medellín.
 - [Piel de naranja en las piernas: ¿es lipedema?](https://www.clinicaseravena.com/blog/piel-de-naranja-lipedema): La piel de naranja en las piernas es uno de los signos que revisamos en la valoración de lipedema en Medellín: qué significa y cuándo consultar.
 - [Prevención del lipedema: qué sí está en tus manos](https://www.clinicaseravena.com/blog/prevencion-del-lipedema): La prevención del lipedema no tiene fórmula garantizada: depende de genética y hormonas. En Seravena, Medellín, miramos qué influye y qué puedes hacer ya.
 - [Cuidados después de esclerosar várices: los primeros días](https://www.clinicaseravena.com/blog/cuidados-despues-escleroterapia): Media de compresión, sol y ejercicio: qué cuidar después de esclerosar las várices, qué moretones son normales y cuándo consultar de nuevo. Guía desde Medellín.
@@ -340,4 +355,4 @@ Resumen: Dudas frecuentes sobre lipedema, várices, eco doppler y tratamientos s
 
 - El contenido médico es informativo y no reemplaza una valoración. Seravena no promete curas: hoy el lipedema no tiene cura, se maneja.
 - Los precios son de referencia y el valor final se define en la valoración.
-- Generado el 2026-11-29 a partir de las páginas publicadas.
+- Generado el 2026-11-30 a partir de las páginas publicadas.
