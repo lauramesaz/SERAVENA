@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261201-151016"; // VERSION-COTIZADOR
+  var V = "20261201-161620"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -782,7 +782,7 @@ const FRASE = "Estamos aquí para acompañarte a cuidar tu salud y lograr el cue
    + uso de sala por cada visita (sala, enfermería, material estéril, esterilización, aseo y facturación)
    + valoración con deportología a 300.000 (a la clínica le cuesta 200.000). */
 const SALA_ORTOPEDIA = 120000;      // por visita
-const AMPOLLA_HIALURONICO = 175000; // 2 por rodilla, en 2 visitas
+const AMPOLLA_HIALURONICO = 175000; // 2 jeringas por rodilla, TODO en 1 sola visita (Laura 1-dic; factura Ostenil Plus 40 mg SF Plus 26-nov)
 const APLICACION_PRP = 325000;      // 3 por rodilla, 1 por semana (3 visitas)
 const REPARTO_MANUEL = 0.40;
 const FISIO_ORTOPEDIA = 720000;      // 23-nov: paquete de 8 sesiones a domicilio con Estabilizar (lo que le cuesta a Seravena)
@@ -839,8 +839,8 @@ const CATALOGO = [
   { id: "me_crio",      n: "Criolipólisis (sesión por zona)", u: 540000, ci: 200000, t: "Criolipólisis", d: "$540.000 · Sesión por zona · elimina la grasa localizada con frío, sin cirugía" },
   /* ORTOPEDIA de rodilla (Dr. Manuel) — "u" es el PRECIO de venta; "ci" / "citabla" = lo que le cuesta a la clínica (nunca sale en pantalla ni en el PDF) */
   { id: "or_deporte",     n: "Valoración con deportología", u: 300000, ci: 300000, t: "Valoración con deportología", d: "Revisamos tu rodilla y cómo te mueves para cuidar tu resultado" },
-  { id: "or_hialuronico", n: "Ácido hialurónico en rodilla (por rodilla)", u: 2200000, t: "Ácido hialurónico en rodilla", d: "2 aplicaciones por rodilla · lubrica la articulación y alivia el dolor", max: 2, unidad: "rodilla", tabla: { 1: 2200000, 2: 4200000 }, precioLibre: true, /* 23-nov Laura: total con deportología 2.500.000 una rodilla / 4.500.000 las dos */
-    citabla: { 1: 2 * AMPOLLA_HIALURONICO + 2 * SALA_ORTOPEDIA, 2: 4 * AMPOLLA_HIALURONICO + 2 * SALA_ORTOPEDIA } },
+  { id: "or_hialuronico", n: "Ácido hialurónico en rodilla (por rodilla)", u: 2200000, t: "Ácido hialurónico en rodilla", d: "2 jeringas por rodilla en una sola sesión · lubrica la articulación y alivia el dolor", max: 2, unidad: "rodilla", tabla: { 1: 2200000, 2: 4200000 }, precioLibre: true, /* 23-nov Laura: total con deportología 2.500.000 una rodilla / 4.500.000 las dos */
+    citabla: { 1: 2 * AMPOLLA_HIALURONICO + SALA_ORTOPEDIA, 2: 4 * AMPOLLA_HIALURONICO + SALA_ORTOPEDIA } }, /* 1-dic: una sola sesión (antes 2 salas) */
   { id: "or_prp",         n: "Plasma rico en plaquetas en rodilla (por rodilla)", u: 2400000, t: "Plasma rico en plaquetas en rodilla", d: "3 aplicaciones por rodilla, 1 por semana · con tu propia sangre", max: 2, unidad: "rodilla", precioLibre: true,
     citabla: { 1: 3 * APLICACION_PRP + 3 * SALA_ORTOPEDIA, 2: 6 * APLICACION_PRP + 3 * SALA_ORTOPEDIA } },
   /* fisioterapia opcional ("+ Agregar") en las dos técnicas: precio 1.000.000 (Laura 23-nov; por fuera Estabilizar cobra 1.048.000), editable; cuesta 720.000 */
@@ -1230,7 +1230,7 @@ let PROG = "lipedema";
 const P = () => PROGRAMAS[PROG];
 const FRASE_CARD = { lipedema: "Manejo integral · 3 meses", obesidad: "Manejo médico · 3 meses", venas: "Escleroterapia, espuma, endoláser", celulitis: "Bioestimuladores y textura", estetica: "Toxina, rellenos, crio", ortopedia: "Rodilla sin cirugía" };
 const VNAME = { ortopedia: "Ácido hialurónico", ortopedia_prp: "Plasma rico en plaquetas", celulitis: "Sculptra", celulitis_sveltia: "Sveltia", celulitis_advance: "Advance", celulitis_prestige: "Prestige" };
-const VSHORT = { ortopedia: "2 aplicaciones por rodilla", ortopedia_prp: "3 aplicaciones por rodilla", venas: "Por sesiones", venas_espuma: "Tributarias o safena", venas_endolaser: "De 1 a 4", celulitis: "Con Sculptra", celulitis_sveltia: "Con Sveltia", celulitis_advance: "Venufill + PRP", celulitis_prestige: "Sculptra + Venufill" };
+const VSHORT = { ortopedia: "2 jeringas por rodilla · 1 sesión", ortopedia_prp: "3 aplicaciones por rodilla", venas: "Por sesiones", venas_espuma: "Tributarias o safena", venas_endolaser: "De 1 a 4", celulitis: "Con Sculptra", celulitis_sveltia: "Con Sveltia", celulitis_advance: "Venufill + PRP", celulitis_prestige: "Sculptra + Venufill" };
 const MESES_C = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const CK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>';
