@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261130-191223"; // VERSION-COTIZADOR
+  var V = "20261201-140140"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -242,6 +242,65 @@ body:not(.doctor) .restaurar{display:none}
 .modo-plan[hidden],body.paciente .modo-plan{display:none!important}
 .modo-plan button{padding:7px 16px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted);transition:background .2s,color .2s}
 .modo-plan button[aria-pressed="true"]{background:#fff;color:var(--pardo);box-shadow:0 1px 4px rgba(26,26,26,.1)}
+#tecPlan+#modoPlan:not([hidden]){margin-left:8px}
+
+/* ====== 1-dic (Laura): USABILIDAD, mismo diseño ======
+   1) el total vive DEBAJO de los + / − (se ve cambiar justo donde uno toca)
+   2) cada renglón con precio público muestra su valor (ortopedia, venas, estética)
+   3) la técnica se cambia aquí mismo, sin volver al paso 1
+   4) botones + / − más grandes (más fáciles de tocar en consulta y en el celular) */
+.pie-total{display:flex;align-items:center;justify-content:flex-end;gap:14px;padding:14px 0 16px;border-top:1px solid var(--line)}
+.pie-total .et{font-size:10.5px}
+.pie-total b{font-size:26px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1;border-radius:10px;padding:4px 8px;margin-right:-8px;transition:background .3s}
+.pie-total b.late{animation:pieLate .7s ease}
+@keyframes pieLate{0%{background:transparent}30%{background:var(--verde-suave);color:var(--verde)}100%{background:transparent}}
+.pie-ver{display:flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:var(--arena-2);font-size:13px;font-weight:600;color:var(--pardo);white-space:nowrap}
+.pie-ver:hover{background:var(--arena)}
+.pie-ver svg{width:13px;height:13px}
+.fila.ultima>div{border-bottom:0}
+.sub-t{margin-left:auto;min-width:92px;text-align:right;font-size:14.5px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px}
+.tv+.sub-t,.det .tv{margin-left:auto}
+.tv+.sub-t{margin-left:0}
+.sub-t:empty{display:none}
+.cabeza .h.der{justify-content:space-between;padding-right:0}
+.cabeza .h.der .vh{min-width:96px;text-align:right}
+.stp{gap:6px}
+.stp button,.stp .vacio{width:30px;height:30px}
+.stp button{font-size:17px}
+.stp button:disabled{opacity:.25}
+.agregar{padding:8px 16px;font-size:13px}
+
+/* ====== 1-dic v2 (Laura: "un poquitico más de verde, cositas que titilen, sutil") ======
+   verde = algo cambió / está listo. Todo suave y corto; nada chillón. */
+.stp button.pl:hover{background:var(--verde);color:#fff}
+.agregar{transition:box-shadow .25s,color .25s}
+.agregar:hover{color:var(--verde);box-shadow:0 0 0 1.5px var(--verde),0 4px 14px -6px rgba(62,122,85,.45)}
+/* al tocar + / − / Agregar: el renglón se ilumina verde un instante y el número late */
+.fila.pop>div:not(.c-cant){animation:filaVerde .9s ease}
+.fila.pop .c-cant{animation:cantVerde .9s ease}
+@keyframes filaVerde{25%{background-color:rgba(231,240,233,.9)}}
+@keyframes cantVerde{25%{box-shadow:inset 0 0 0 999px rgba(62,122,85,.10)}}
+.fila.pop .num b,.fila.pop .num input.it-q{display:inline-block;animation:numVerde .8s var(--spring)}
+@keyframes numVerde{30%{color:var(--verde);transform:scale(1.18)}}
+.sub-t.late{display:inline-block;animation:numVerde .8s var(--spring)}
+/* puntito verde que respira: técnica / plan elegido y el total "en vivo" */
+.modo-plan button[aria-pressed="true"]::before,.pie-total .et::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--verde);margin-right:8px;vertical-align:1px;animation:respira 2.6s ease-in-out infinite}
+@keyframes respira{0%,100%{box-shadow:0 0 0 0 rgba(62,122,85,.35)}50%{box-shadow:0 0 0 5px rgba(62,122,85,0)}}
+.modo-plan button:not([aria-pressed="true"]):hover{color:var(--verde)}
+.modo-plan button{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.modo-plan button::before{flex:none}
+/* el total con un brillo verde suave cuando cambia (también en la barra de abajo) */
+@keyframes pieLate{0%{background:transparent;box-shadow:none}30%{background:var(--verde-suave);color:var(--verde);box-shadow:0 0 0 6px rgba(231,240,233,.6)}100%{background:transparent;box-shadow:none}}
+.dock .vi.late{animation:viVerde .8s ease}
+@keyframes viVerde{30%{box-shadow:0 0 0 4px rgba(62,122,85,.16)}}
+/* "Siguiente" listo: la flecha verde respira */
+.dock .sig.listo svg{animation:respira 2.6s ease-in-out infinite}
+.pie-ver:hover{color:var(--verde)}
+/* paso 1: el programa y la técnica elegidos con borde verde suave */
+.prog.sel{border-color:var(--verde);box-shadow:0 0 0 3px rgba(62,122,85,.10)}
+.var.sel{border-color:var(--verde);box-shadow:0 0 0 3px rgba(62,122,85,.10)}
+.prog:hover:not(.sel),.var:hover:not(.sel){border-color:#b9cfbf}
+@media (prefers-reduced-motion:reduce){.fila.pop>div,.fila.pop .c-cant,.fila.pop .num b,.fila.pop .num input.it-q,.sub-t.late,.modo-plan button::before,.pie-total .et::before,.dock .sig.listo svg,.dock .vi.late{animation:none!important}}
 
 /* ---------- inversión (bajando) ---------- */
 .inv{scroll-margin-top:var(--top);padding:20px 0 130px}
@@ -340,7 +399,7 @@ body.paciente .fila.precio-libre.on .dtx{display:block}
   .cabeza .h{padding:8px 0 6px}
   .c-serv .ic{width:24px;height:24px}.c-serv .ic svg{width:14px;height:14px}
   .c-serv b{font-size:13.5px}.c-serv small{display:none}
-  .stp button,.stp .vacio{width:22px;height:22px;font-size:14px}.num b,.num input.it-q{font-size:15.5px}
+  .stp button,.stp .vacio{width:27px;height:27px;font-size:15px}.num b,.num input.it-q{font-size:15.5px}
   .dock{bottom:12px}
   .prog{padding:14px 8px}.prog .ic{width:44px;height:44px}.campos{margin-top:16px}
 }
@@ -359,6 +418,23 @@ body.paciente .fila.precio-libre.on .dtx{display:block}
   .dos{grid-template-columns:1fr}
   .dock .cual{display:none}.dock .vi{padding:12px 14px}.dock .vi .t{display:none}.dock .vi .vi-tot{border:0;padding-left:0;margin-left:0}.dock .atras{padding:12px 12px}.dock .sig{padding:12px 18px}
   .franja{border-radius:20px}
+  /* 1-dic: en el celular el nombre completo (en 2 líneas si hace falta) y, debajo, el valor y la casilla de precio */
+  .c-serv b{white-space:normal;overflow:visible;line-height:1.2}
+  .stp button,.stp .vacio{width:34px;height:34px}
+  .tablero.con-precios .fila.muestra-v .c-pista{display:flex!important;grid-column:1/-1;padding:0 0 10px;border-bottom:1px solid var(--line)}
+  .tablero.con-precios .fila.muestra-v.ultima .c-pista{border-bottom:0}
+  .tablero.con-precios .fila.muestra-v>div:not(.c-pista){border-bottom:0}
+  .tablero.con-precios .fila.muestra-v .c-cant{border-radius:0}
+  .tablero.con-precios .det{padding-left:39px;gap:8px}
+  .tablero.con-precios .det .dtx{display:none}
+  .tablero.con-precios .tv{margin-left:0}
+  .tablero.con-precios .tv>span:first-child,.tablero.con-precios .fila.on .det .pr{display:none}
+  .tablero.con-precios .fila:not(.precio-total) .tv-in::after{content:"c/u";margin-left:5px;font-size:11px;font-weight:600;color:var(--muted)}
+  .tablero.con-precios .it-precio{width:84px}
+  .pie-total{flex-wrap:wrap;gap:8px 12px;justify-content:space-between}
+  .pie-total b{font-size:23px}
+  .pie-ver{display:none}
+  #tecPlan+#modoPlan:not([hidden]){margin-left:0}
 }
 
 /* candado */
@@ -551,8 +627,10 @@ body:not(.comercial) #abrir-ingreso{display:none!important}
   <section class="pant" data-paso="2" id="s2">
     <div class="marco alto p2">
       <div class="titulo" id="tit2"><p class="eyebrow" id="s2eb"></p><h1 id="h2"></h1><p class="guia" id="guia2"></p>
+        <div class="modo-plan" id="tecPlan" role="group" aria-label="Técnica" hidden></div>
         <div class="modo-plan" id="modoPlan" role="group" aria-label="Tipo de plan" hidden><button type="button" data-mp="completo" aria-pressed="false">Plan completo</button><button type="button" data-mp="educativo" aria-pressed="false">Plan educativo</button></div></div>
-      <div class="tablero" id="tablero"><div class="cabeza" id="cabeza"></div><div class="filas" id="tiles"></div></div>
+      <div class="tablero" id="tablero"><div class="cabeza" id="cabeza"></div><div class="filas" id="tiles"></div>
+        <div class="pie-total" id="pieTotal"><span class="et">Inversión total</span><b id="pieTot" aria-live="polite"></b><button type="button" class="pie-ver" id="pieVer">Formas de pago <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div></div>
       <div class="bajo" id="bajo">
         <div class="inc-zone" id="incZone"><span class="et">Incluido sin costo</span>
           <button type="button" class="inc-chip" id="incChip" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span id="incTx"></span></button>
@@ -1249,7 +1327,7 @@ function agregarItem(it){
   let det = c.d || ""; const m = det.match(/^\$[\d.]+\s·\s(.*)$/); if (m) det = m[1];
   const tercera = esPrograma()
     ? `<div class="rail"><span class="lin"></span><span class="pts"></span></div>`
-    : `<div class="det">${isEst() ? `<b class="pr">${fmt(it.u)}</b>` : ""}<span class="dtx">${esc(det)}</span>${it.precioLibre ? (() => { const et = it.precioTotal ? "Valor total" : "Valor por " + (it.unidad || "sesión"); return `<label class="tv"><span>${esc(et)}</span><span class="tv-in"><i>$</i><input type="text" class="it-precio" inputmode="numeric" data-dinero value="${it.u ? Number(it.u).toLocaleString("es-CO") : ""}"${it.precioTotal ? ' placeholder="Escríbelo"' : ""} aria-label="${esc(et)} de ${esc(it.t)}"></span></label>`; })() : ""}</div>`;
+    : `<div class="det">${isEst() ? `<b class="pr">${fmt(it.u)}</b>` : ""}<span class="dtx">${esc(det)}</span>${it.precioLibre ? (() => { const et = it.precioTotal ? "Valor total" : "Por " + (it.unidad || "sesión"); return `<label class="tv"><span>${esc(et)}</span><span class="tv-in"><i>$</i><input type="text" class="it-precio" inputmode="numeric" data-dinero value="${it.u ? Number(it.u).toLocaleString("es-CO") : ""}"${it.precioTotal ? ' placeholder="Escríbelo"' : ""} aria-label="${esc(et)} de ${esc(it.t)}"></span></label>`; })() : ""}<b class="sub-t"></b></div>`;
   d.innerHTML = check + `
     <div class="c-serv"><span class="ic" aria-hidden="true">${svg(SI[it.id] || PI.estetica)}</span><span class="tx"><b>${esc(SHORT[it.id] || it.t)}</b>${c.sub ? `<small class="sub-nota">${esc(c.sub)}</small>` : ""}</span>
       <button type="button" class="candado" aria-label="El doctor recomienda no quitar" title="El doctor recomienda que esto no se quite">${ico("candado")}</button></div>
@@ -1288,9 +1366,10 @@ function agregarItem(it){
 function pintarTablero(){
   const prog = esPrograma();
   $("#tablero").classList.toggle("con-rail", prog);
+  $("#tablero").classList.toggle("con-precios", !prog && !!P().sinCostos); // 1-dic: precios públicos → cada renglón muestra su valor
   $("#cabeza").innerHTML = `<div class="h">Servicio</div><div class="h col">¿Cuántas?</div>` + (prog
     ? `<div class="h sem"><div class="fil">${Array.from({ length: 12 }, (_, i) => `<span>${i === 0 ? "Inicio" : i === 5 ? "Mitad" : i === 11 ? "Cierre" : "S" + (i + 1)}</span>`).join("")}</div></div>`
-    : `<div class="h der">${isEst() ? "Precio y detalle" : "Detalle"}</div>`);
+    : `<div class="h der"><span>${isEst() ? "Precio y detalle" : "Detalle"}</span>${P().sinCostos ? `<span class="vh">Valor</span>` : ""}</div>`);
   const primera = ITEMS().find(x => x.classList.contains("sub-esp"));
   if (prog && primera){
     const g = document.createElement("div"); g.className = "fila grupo on";
@@ -1544,7 +1623,7 @@ function ajustarAlto(){
   const arriba = $(".top").offsetHeight + ($("#franja").classList.contains("oculto") ? 0 : $("#franja").offsetHeight + 4);
   const alto = $(".p2"), cs = getComputedStyle(alto);
   const libre = innerHeight - arriba - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - $("#tit2").offsetHeight
-    - parseFloat(getComputedStyle($("#tit2")).marginBottom) - $("#cabeza").offsetHeight - ($("#bajo").offsetHeight ? $("#bajo").offsetHeight + 12 : 0) - 4;
+    - parseFloat(getComputedStyle($("#tit2")).marginBottom) - $("#cabeza").offsetHeight - ($("#pieTotal").offsetHeight || 0) - ($("#bajo").offsetHeight ? $("#bajo").offsetHeight + 12 : 0) - 4;
   root.style.setProperty("--fila-h", Math.max(24, Math.min(58, Math.floor(libre / filas))) + "px");
 }
 addEventListener("resize", ajustarAlto);
@@ -1554,6 +1633,11 @@ function pintarTitulo(s){
   const tec = P().familia ? (VNAME[PROG] || P().corto || P().nombre) : "";
   $("#s2eb").textContent = [nombreProg(PROG), tec, s.edu ? "Plan educativo" : "", s.duracion].filter(Boolean).join(" · ");
   $("#modoPlan").hidden = !P().educativo || MODO === "paciente";
+  /* 1-dic: la técnica (venas, celulitis, ortopedia) se cambia aquí, sin volver al paso 1 */
+  const fam = P().familia, tp = $("#tecPlan"), verTec = !!fam && S.elegido && MODO !== "paciente";
+  tp.hidden = !verTec;
+  if (verTec && tp.dataset.k !== PROG){ tp.dataset.k = PROG;
+    tp.innerHTML = Object.entries(PROGRAMAS).filter(([, p]) => p.familia === fam).map(([k, p]) => `<button type="button" data-tec="${k}" aria-pressed="${k === PROG}">${esc(VNAME[k] || p.corto || p.nombre)}</button>`).join(""); }
   if (P().educativo){ const comp = !s.edu && igualA(s.todos, P().plan);
     $$("[data-mp]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mp === "educativo" ? s.edu : comp)); }
   $("#guia2").innerHTML = MODO === "paciente"
@@ -1613,10 +1697,27 @@ function calcular(){
   $("#campo-dur").hidden = !P().duracion && !$("#duracion").value;
   if (S.step === 3) pintarResumen(s);
   marcarListo(s);
+  pintarValores(s);
+  const pt = $("#pieTot");
+  if (pt.textContent !== fmt(s.precio)){ const antes = pt.textContent; pt.textContent = fmt(s.precio); if (antes){ pt.classList.remove("late"); void pt.offsetWidth; pt.classList.add("late"); } }
   const vt = $("#viTot"), nt = fmt(s.precio);
   if (vt.textContent !== nt){ vt.textContent = nt; if (lastTotal != null){ $("#vi").classList.remove("late"); void $("#vi").offsetWidth; $("#vi").classList.add("late"); } }
   lastTotal = s.precio;
   return s;
+}
+
+/* 1-dic: valor de cada renglón (solo programas con precio público) y valor por unidad real cuando hay tabla (2 rodillas = 2.100.000 c/u) */
+function pintarValores(s){
+  const conP = !esPrograma() && !!P().sinCostos;
+  s.todos.forEach(x => {
+    const el = x.el, cat = CATALOGO.find(k => k.id === x.id) || {}, mq = mult(x.q), st = el.querySelector(".sub-t");
+    if (st){ const nv = conP && x.on && !cat.precioTotal && x.valor > 0 ? fmt(x.valor) : ""; // la columna "Valor" suma el total
+      if (st.textContent !== nv){ const antes = st.textContent; st.textContent = nv; if (antes && nv){ st.classList.remove("late"); void st.offsetWidth; st.classList.add("late"); } } }
+    el.classList.toggle("muestra-v", conP && (x.on || isEst()));
+    const pi = el.querySelector(".it-precio");
+    if (pi && cat.tabla && Number(el.dataset.u) === cat.u && document.activeElement !== pi && cat.tabla[mq] != null)
+      pi.value = Math.round(cat.tabla[mq] / mq).toLocaleString("es-CO");
+  });
 }
 
 /* ---- pasos ---- */
@@ -1662,6 +1763,7 @@ function elegirVar(k){
 document.addEventListener("click", e => {
   const pr = e.target.closest(".prog"); if (pr) return elegirProg(pr.dataset.prog);
   const va = e.target.closest(".var[data-v]"); if (va) return elegirVar(va.dataset.v);
+  const tc = e.target.closest("[data-tec]"); if (tc){ if (tc.dataset.tec !== PROG){ elegirVar(tc.dataset.tec); ajustarAlto(); } return; }
   const pb = e.target.closest(".pb[data-go]"); if (pb) return irA(+pb.dataset.go);
   const ir = e.target.closest(".fr.ir[data-ir]");
   if (ir && MODO !== "paciente"){ const d = ir.dataset.ir; if (d === "inv"){ irA(2); setTimeout(() => $("#inversion").scrollIntoView({ behavior: REDUCE ? "auto" : "smooth" }), 80); } else irA(+d); return; }
@@ -1680,6 +1782,7 @@ if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(
   $("#vi .t").textContent = up ? "Volver al plan" : "Ver la inversión"; $("#vi").setAttribute("aria-label", up ? "Volver al plan" : "Ver la inversión");
 }), { threshold: .35 }).observe($("#inversion"));
 $("#pacDesc").onclick = () => $("#descargar").click();
+$("#pieVer").onclick = () => $("#inversion").scrollIntoView({ behavior: REDUCE ? "auto" : "smooth" });
 /* botón "Plan educativo" (lipedema y obesidad): carga el plan corto o vuelve al completo */
 $$("[data-mp]").forEach(b => b.onclick = () => {
   if (MODO === "paciente" || !P().educativo || b.getAttribute("aria-pressed") === "true") return;
