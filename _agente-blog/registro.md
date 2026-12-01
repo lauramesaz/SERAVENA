@@ -1846,3 +1846,6 @@ Semana del 13-sep-2026
 | 2026-11-15 | examenes-circulacion-piernas | Sugerida al Agente 6, pendiente de que Laura la publique en el Perfil de Empresa (ver issue de esta semana) |
 | 2026-11-22 | cuidados-despues-escleroterapia | Sugerida al Agente 6, pendiente de que Laura la publique en el Perfil de Empresa (ver issue de esta semana) |
 | 2026-11-29 | flebitis-en-el-brazo | Sugerida al Agente 6, pendiente de que Laura la publique en el Perfil de Empresa (ver issue de esta semana) |
+
+2026-12-01 · mejora: ulceras-venosas-piernas · sección Fuentes (2), enlace a ../vascular y sección nueva sobre compresión · DATO PROPIO: resumen de la revisión Cochrane 2021 (Shi et al., CD013397): 14 estudios, 1.391 personas; RR 1,77 (IC 95 % 1,41-2,21) de curación completa a 12 meses con compresión (8 estudios, 1.120 personas) · búsqueda de Colombia: "ulceras venosas" / "caracteristicas ulcera venosa" · EVIDENCIA: 3 búsquedas web (Cochrane compresión, MedlinePlus úlceras venosas, guías SVS/AVF); fuentes abiertas por el verificador: Cochrane CD013397 y MedlinePlus 000834 (confirman) · Verificador médico: APROBADO CON CORRECCIONES (aplicadas: RR de 8 estudios, certeza muy baja en efectos adversos, sin afirmar daño sin fuente) · Policía: 9/10 (antes 7).
+2026-12-01 · humanizado: lipedema-valoracion-particular · 6/10 -> 8/10 · Verificador: fondo idéntico, APROBADO
