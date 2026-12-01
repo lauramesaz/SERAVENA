@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261130-182244"; // VERSION-COTIZADOR
+  var V = "20261130-191223"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -237,6 +237,11 @@ body.doctor .fila.on .candado:hover{opacity:1}
 .inc-it.apagado .inc-b{background:transparent;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);text-decoration:line-through}
 .inc-it.apagado .inc-b svg{display:none}
 body:not(.doctor) .restaurar{display:none}
+/* 30-nov: selector Plan completo / Plan educativo (lipedema y obesidad) */
+.modo-plan{display:inline-flex;gap:2px;margin-top:10px;padding:3px;border-radius:999px;background:var(--arena-2)}
+.modo-plan[hidden],body.paciente .modo-plan{display:none!important}
+.modo-plan button{padding:7px 16px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted);transition:background .2s,color .2s}
+.modo-plan button[aria-pressed="true"]{background:#fff;color:var(--pardo);box-shadow:0 1px 4px rgba(26,26,26,.1)}
 
 /* ---------- inversión (bajando) ---------- */
 .inv{scroll-margin-top:var(--top);padding:20px 0 130px}
@@ -545,7 +550,8 @@ body:not(.comercial) #abrir-ingreso{display:none!important}
   <!-- PASO 2 · el acompañamiento médico (cabe en una pantalla) + la inversión (bajando) -->
   <section class="pant" data-paso="2" id="s2">
     <div class="marco alto p2">
-      <div class="titulo" id="tit2"><p class="eyebrow" id="s2eb"></p><h1 id="h2"></h1><p class="guia" id="guia2"></p></div>
+      <div class="titulo" id="tit2"><p class="eyebrow" id="s2eb"></p><h1 id="h2"></h1><p class="guia" id="guia2"></p>
+        <div class="modo-plan" id="modoPlan" role="group" aria-label="Tipo de plan" hidden><button type="button" data-mp="completo" aria-pressed="false">Plan completo</button><button type="button" data-mp="educativo" aria-pressed="false">Plan educativo</button></div></div>
       <div class="tablero" id="tablero"><div class="cabeza" id="cabeza"></div><div class="filas" id="tiles"></div></div>
       <div class="bajo" id="bajo">
         <div class="inc-zone" id="incZone"><span class="et">Incluido sin costo</span>
@@ -766,6 +772,9 @@ const PROGRAMAS = {
     pagos: ["Cuenta de ahorros Bancolombia: 60900006450", "Cuenta de ahorros Davivienda: 0550031800056199", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, deportologia: 2, nutricionista: 2, interna: 2, general: 12,
             tirzepatida: 5, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [26, 30000], drenaje: 6 },
+    /* 30-nov Laura: botón "Plan educativo" = 1 cita con cada especialista, 12 controles, 3 dosis, medias y 13 sesiones (mismo margen: 5.400.888) */
+    educativo: { ecografia: 1, psicologia: 1, nutriologa: 1, deportologia: 1, nutricionista: 1, interna: 1, general: 12,
+            tirzepatida: 3, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [13, 30000], drenaje: 6 },
             /* 28-nov: ampolla a 300.000 → precio 8.952.381 × 5.120.000 / 5.470.000 = 8.379.560 (mismo margen) */
             /* 24-nov Laura: lipedema = 26 sesiones de aparatología (antes 20). Mismo costo total (26 × 30.000 = 20 × 39.000) → mismo precio. Los links viejos (sin v) se pasan de 20 a 26 al abrir. */
   },
@@ -775,6 +784,9 @@ const PROGRAMAS = {
     pagos: ["Cuenta de ahorros Bancolombia: 25900002589", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, nutricionista: 2, deportologia: 2, interna: 2, general: 12,
             tirzepatida: 6, enfermeria: 1 },
+    /* 30-nov Laura: el mismo plan educativo de lipedema, sin aparatología (y sin medias, que son de lipedema) */
+    educativo: { ecografia: 1, psicologia: 1, nutriologa: 1, nutricionista: 1, deportologia: 1, interna: 1, general: 12,
+            tirzepatida: 3, enfermeria: 1 },
   },
   venas: {
     foto: "assets/media/vascular-veins.webp", frase: "Escleroterapia, espuma o endoláser", familia: "venas", solo: "vn", sinCostos: true, descuentoLibre: true,
@@ -1196,7 +1208,8 @@ function cambiarPrograma(id){
 }
 
 /* ---- paso 2: el tablero (cada servicio es una fila) ---- */
-function cargarPlantilla(){
+function cargarPlantilla(plan0){
+  const plan = plan0 || P().plan; // plan0 = el plan educativo (botón "Plan educativo")
   const grupos = GRUPOS.filter(g => P().solo ? [].concat(P().solo).includes(g.id) : !["hf", "vn", "me", "mi", "cr", "or"].includes(g.id));
   const permitidos = P().muestra || grupos.flatMap(g => g.ids);
   $("#tiles").innerHTML = ""; $("#incList").innerHTML = "";
@@ -1204,7 +1217,7 @@ function cargarPlantilla(){
     .filter(x => permitidos.includes(x.c.id))
     .sort((a, b) => a.gi - b.gi || a.ci - b.ci)
     .forEach(({ c }, k) => {
-      const v = P().plan[c.id], [q, u] = v == null ? [1, c.u] : Array.isArray(v) ? v : [v, c.u];
+      const v = plan[c.id], [q, u] = v == null ? [1, c.u] : Array.isArray(v) ? v : [v, c.u];
       agregarItem({ id: c.id, n: c.n, t: c.t, q: String(q), u, interno: c.interno, on: v != null, max: c.max, incluido: c.incluido, precioLibre: c.precioLibre, precioTotal: c.precioTotal, unidad: c.unidad, k });
     });
   pintarTablero();
@@ -1382,6 +1395,14 @@ document.addEventListener("input", e => {
 
 
 /* ---- cálculo ---- */
+/* ¿lo marcado es exactamente este plan? (para saber si está en "Plan completo" o "Plan educativo", también al abrir un link) */
+function igualA(items, plan){
+  if (!plan) return false;
+  const on = items.filter(x => x.on && x.id), ids = Object.keys(plan);
+  if (on.length !== ids.length) return false;
+  return on.every(x => { const v = plan[x.id]; if (v == null) return false;
+    return String(Array.isArray(v) ? v[0] : v).trim().toLowerCase() === String(x.q).trim().toLowerCase(); });
+}
 function leer(){
   const f = P().factor;
   const items = ITEMS().map(x => {
@@ -1393,6 +1414,7 @@ function leer(){
     return { id: cat ? cat.id : "", n, q, u, zonas, sesZ, nota: nt ? nt.value.trim() : "", costo, valor: costo * f, on: x.querySelector(".check").checked && mult(q) > 0, interno: !!x.dataset.interno, el: x };
   });
   const sel0 = items.filter(x => x.on && (x.n || x.u));
+  const edu = igualA(items, P().educativo);
   /* 28-nov Laura: los costos internos ocultos (ecografía, drenaje, consultorio) solo cuentan si hay algún servicio visible marcado; con todo en cero el total es $0 */
   const sel = sel0.some(x => !x.interno) ? sel0 : [];
   const costo = sel.reduce((s, x) => s + x.costo, 0);
@@ -1403,7 +1425,7 @@ function leer(){
   const manual = manualV ? { v: manualV, antes: lista - descuento, nota: $("#manual-nota").value.trim() } : null;
   const precio = manual ? manual.v : lista - descuento;
   return {
-    programa: P().titulo, nombre: $("#nombre").value.trim(), tipoId: $("#tipo-id").value, numId: $("#num-id").value.trim(),
+    programa: P().titulo + (edu ? " · Plan educativo" : ""), edu, nombre: $("#nombre").value.trim(), tipoId: $("#tipo-id").value, numId: $("#num-id").value.trim(),
     contacto: $("#contacto").value.trim(), esp: $("#esp").value.trim(), espec: $("#espec").value.trim(),
     duracion: $("#duracion").value.trim(), todos: items, items: sel, lista, pct, descuento, precio, manual, costo, queda: precio - costo,
   };
@@ -1530,7 +1552,10 @@ function pintarTitulo(s){
   const f = s.nombre.split(/\s+/)[0] || "", first = f ? f.charAt(0).toUpperCase() + f.slice(1) : "";
   $("#h2").textContent = first ? `${first}, este es tu acompañamiento médico` : "Este es tu acompañamiento médico";
   const tec = P().familia ? (VNAME[PROG] || P().corto || P().nombre) : "";
-  $("#s2eb").textContent = [nombreProg(PROG), tec, s.duracion].filter(Boolean).join(" · ");
+  $("#s2eb").textContent = [nombreProg(PROG), tec, s.edu ? "Plan educativo" : "", s.duracion].filter(Boolean).join(" · ");
+  $("#modoPlan").hidden = !P().educativo || MODO === "paciente";
+  if (P().educativo){ const comp = !s.edu && igualA(s.todos, P().plan);
+    $$("[data-mp]").forEach(b => b.setAttribute("aria-pressed", b.dataset.mp === "educativo" ? s.edu : comp)); }
   $("#guia2").innerHTML = MODO === "paciente"
     ? (esPrograma() ? "Cada punto es una cita o una sesión en las 12 semanas de tu programa." : "Esto es lo que incluye tu tratamiento.")
     : `<b>Toca + o −</b> para ajustar.` + (esPrograma() ? " Cada punto es una cita en las 12 semanas." : "");
@@ -1655,6 +1680,13 @@ if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(
   $("#vi .t").textContent = up ? "Volver al plan" : "Ver la inversión"; $("#vi").setAttribute("aria-label", up ? "Volver al plan" : "Ver la inversión");
 }), { threshold: .35 }).observe($("#inversion"));
 $("#pacDesc").onclick = () => $("#descargar").click();
+/* botón "Plan educativo" (lipedema y obesidad): carga el plan corto o vuelve al completo */
+$$("[data-mp]").forEach(b => b.onclick = () => {
+  if (MODO === "paciente" || !P().educativo || b.getAttribute("aria-pressed") === "true") return;
+  const edu = b.dataset.mp === "educativo";
+  if (MODO === "comercial" && !confirm("Se pierde lo que armó el doctor. ¿Pasar al plan " + (edu ? "educativo" : "completo") + "?")) return;
+  cargarPlantilla(edu ? P().educativo : null);
+});
 $("#restaurar").onclick = () => { if (confirm("¿Volver al plan original de " + P().nombre + "?")) cargarPlantilla(); };
 $("#nota-med").addEventListener("input", e => { const t = e.target; t.style.height = "auto"; t.style.height = t.scrollHeight + "px"; });
 /* Enter en los datos de la paciente pasa al siguiente campo */
