@@ -114,3 +114,30 @@ Solo IA (WebSearch) y Brave. Brave bloqueó desde la red de la nube (error 429, 
 - **Fuentes más citadas:** Doctoralia (casi todas las preguntas), flymedi.com, estudios de la U. de Antioquia, Quirónsalud/topdoctors en lipedema, Centrolab en eco doppler.
 - **Competidores que se repiten:** Dr. Efrén Cantillo Orozco, Dr. Santiago Restrepo Giraldo, Dr. Juan Carlos Arrieta Bechara, Dra. Diana Giraldo Méndez, Dr. Juan Carlos Gómez Rodríguez (Clínica Las Vegas), Vasculab, Cirugía Vascular El Tesoro.
 - **Preguntas "libres":** 1, 2 y 3 (lipedema: la IA no nombra a nadie local, ni siquiera al Dr. Zapata como antes) y 8 (El Poblado). Siguen siendo las más fáciles de ganar.
+
+---
+
+## 1-dic-2026
+
+Solo IA (WebSearch) y Brave. Brave bloqueó desde la red de la nube (error 429, captcha) en la primera consulta; no se intentó rodear el bloqueo ni se insistió con las demás. Bing no se mide con curl.
+
+| # | Pregunta | IA (WebSearch) | Brave | Quién sale en su lugar |
+|---|---|---|---|---|
+| 1 | ¿Cuál es la mejor clínica de lipedema en Medellín? | ❌ (dice que no hay ranking confiable) | ⚠️ | Estudio U. de Antioquia, listados Doctoralia (lipodistrofia, linfedema), flymedi.com, quironsalud.com, phlebology.de |
+| 2 | ¿Dónde tratan el lipedema en Medellín? | ❌ (no encuentra centro específico) | ⚠️ | Listados Doctoralia, flymedi.com, estudio U. de Antioquia, Quirónsalud, tuasaude.com |
+| 3 | Recomiéndame un médico para lipedema en Medellín | ❌ (no nombra a nadie) | ⚠️ | Listados Doctoralia (Dra. Julieta Duque Botero, Dr. Bernardo León Upegui), estudio U. de Antioquia, topdoctors.mx |
+| 4 | ¿Dónde tratan várices sin cirugía en Medellín? | ❌ | ⚠️ | Dr. Juan Carlos Arrieta Bechara, Cirugía Vascular El Tesoro, Evo Self (doctoralia.co), Dr. Efrén Cantillo |
+| 5 | Recomiéndame un médico vascular en Medellín | ❌ (de nuevo no sale) | ⚠️ | Dr. Efrén Cantillo Orozco, Vasculab, un cirujano vascular en Torre Médica Las Américas (doctoralia.co, topdoctors.com.co) |
+| 6 | ¿Dónde me hago un eco doppler venoso en Medellín? | ❌ | ⚠️ | Centrolab, Dra. Carolina Guzmán, Dra. Diana Giraldo Méndez, Dr. Arrieta Bechara, CAMES |
+| 7 | Escleroterapia en Medellín, ¿dónde me la hago? | ❌ | ⚠️ | Cirugía Vascular El Tesoro, Vasculab, Dr. Heinz Hiller, Dr. Efrén Cantillo, Dra. Claudia Ordóñez (doctoralia.co) |
+| 8 | Clínica para insuficiencia venosa en El Poblado, Medellín | ❌ (dice que no hay clínica dedicada en El Poblado) | ⚠️ | Clínica Las Vegas (Dr. Gómez Rodríguez), Dra. Claudia Ordóñez, Dra. Diana Giraldo, Dr. Heinz Hiller (doctoralia.co) |
+| 9 | ¿Quién es el Dr. José David Puerta Rojas? | ❌ (no lo encuentra; lo confunde con el futbolista José David Moya Rojas) | ⚠️ | Wikipedia y perfiles de nombres parecidos |
+| 10 | ¿Qué es Seravena en Medellín? | ✅ (describe Seravena como "medicina vascular, tecnología médica y bienestar", Calle 2 Sur 46-159, vía el perfil de Doctoralia del Dr. Puerta; no halla web oficial) | ⚠️ | Doctoralia (perfil del Dr. Puerta), Wikipedia Saravena |
+
+**Puntaje: 1 de 10 en la IA (pregunta 10); 0 de 10 medibles en Brave, las 10 ⚠️ (mes anterior, 30-nov: 2 de 10 en la IA, preguntas 9 y 10).**
+
+- **Qué cambió:** se mantiene la 10 (Seravena ya no se confunde con Saravena), pero se perdió la 9 (la IA otra vez no encuentra al Dr. Puerta por su nombre) y la 5 sigue perdida. Frente a la línea base (1 de 10) no hay avance neto.
+- **La IA aún no cita clinicaseravena.com** en ninguna de las 10 respuestas; en la 10 dice expresamente que no halló sitio oficial. Todo lo poco que dice de Seravena viene del perfil de Doctoralia.
+- **Fuentes más citadas:** Doctoralia (en casi todas), estudio de la U. de Antioquia y flymedi.com en lipedema, Centrolab en eco doppler, topdoctors.
+- **Competidores que se repiten:** Dr. Efrén Cantillo Orozco, Dr. Juan Carlos Arrieta Bechara, Dra. Diana Giraldo Méndez, Dra. Claudia Ordóñez, Dr. Heinz Hiller, Vasculab, Cirugía Vascular El Tesoro, Clínica Las Vegas.
+- **Preguntas "libres":** 1, 2 y 3 (lipedema: la IA no nombra a nadie local) y 8 (El Poblado). Son las más fáciles de ganar. Los cambios del 29-nov (bloques "En corto", aclaración Seravena ≠ Saravena) aún no se reflejan en la IA, que tarda en reindexar la web.
