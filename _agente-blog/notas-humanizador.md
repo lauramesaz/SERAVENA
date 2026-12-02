@@ -134,3 +134,5 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - 2026-09-27 · Redactor (archivo viejo) · palabra "clave" usada 3 veces en el mismo artículo superando el máximo de 2 · eco-doppler-venoso-que-es.html (sin recurrencia en 2 semanas)
 - 2026-09-27 · Redactor · artículo muy por encima del límite de 700-1100 palabras · diabetes-circulacion-piernas.html (resuelto en ese artículo; el vicio general de exceso de palabras se sigue vigilando aparte en entradas más recientes)
 - 2026-09-27 · Redactor · generaliza un comportamiento de pacientes como patrón de consulta sin fuente en voz-real.md · diabetes-circulacion-piernas.html (sin recurrencia en 2 semanas)
+
+- 2026-12-02 · precio-tratamiento-varices-colombia: frase-puente "Hay algo que sí podemos decir con honestidad:" (familia "Es importante…") y primer bloque que repetía el mensaje del post-lead. Multa.
