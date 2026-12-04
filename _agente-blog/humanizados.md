@@ -80,7 +80,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [humanizado 2026-12-01 · nota 6/10 -> 8/10 (ritmo, párrafo largo de Colombia partido, acción concreta al cierre, "cada vez más" -> "muchas"); médico: fondo idéntico, APROBADO] blog/lipedema-valoracion-particular.html
 - [humanizado 2026-12-02 · antes 6/10 → después 8/10 (párrafos partidos, "Hay algo que sí podemos decir con honestidad" y "Entonces, ¿qué hacer…?" quitados, criterio marcado como de Seravena; cifras, FAQ, enlaces y Fuentes idénticos; Verificador: fondo idéntico, APROBADO CON CORRECCIÓN aplicada: "con eco doppler incluido" contradecía el FAQ y se quitó "incluido"). dateModified y sitemap a 2026-12-02.] blog/precio-tratamiento-varices-colombia.html
 - [pendiente] blog/medico-vascular-o-cirujano-colombia.html
-- [pendiente] blog/drenaje-linfatico-medellin.html
+- [humanizado 2026-12-04 · antes 6/10 -> después 8/10 (familia "te contamos" en 3 enlaces, h2 de plantilla, puente de relleno, cierre con acción concreta; fondo médico idéntico; Verificador médico: APROBADO sin correcciones)] blog/drenaje-linfatico-medellin.html
 - [pendiente] blog/medias-compresion-colombia-comprar.html
 - [pendiente] blog/piernas-viaje-tierra-caliente.html
 - [pendiente] blog/caminar-lomas-medellin-circulacion.html

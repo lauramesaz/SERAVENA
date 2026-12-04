@@ -136,3 +136,4 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - 2026-09-27 · Redactor · generaliza un comportamiento de pacientes como patrón de consulta sin fuente en voz-real.md · diabetes-circulacion-piernas.html (sin recurrencia en 2 semanas)
 
 - 2026-12-02 · precio-tratamiento-varices-colombia: frase-puente "Hay algo que sí podemos decir con honestidad:" (familia "Es importante…") y primer bloque que repetía el mensaje del post-lead. Multa.
+- 2026-12-04 · drenaje-linfatico-medellin: familia "te contamos" ("ya te lo explicamos con calma", "lo contamos en") en 3 enlaces, h2 de plantilla "Cómo lo vemos en Seravena", puente de relleno antes de la lista y párrafo de transición vacío. Corregido (6/10 -> 8/10).
