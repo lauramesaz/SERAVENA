@@ -406,3 +406,29 @@ Las propuestas vivas están en `../admin/propuestas.json` y se leen en
   en la búsqueda de hoy para 'flebólogo Medellín' varios perfiles de la competencia en Doctoralia sí publican
   de qué universidad egresó el médico — de ahí salió W49-2, que deja claro que los datos reales los aporta
   Laura, sin inventar ninguno. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
+- **2026-12-07 · 2 propuestas nuevas (W50-1, W50-2) + 2 propuestas caducadas (W45-1, W45-2).** Repetí las 5
+  búsquedas objetivo en Google: Seravena sigue sin aparecer en ninguna; panorama igual a semanas anteriores
+  (dominan Doctoralia y Centrolab, con perfiles individuales de cirujanos vasculares/flebólogos en Medellín
+  —varios en El Poblado o El Tesoro— que publican precio de consulta y universidad de egreso; ningún
+  competidor nuevo). Antes de proponer leí la sección "Semana del 7-dic-2026" de `registro-seo-semanal.md`
+  (cifras del 8-nov al 5-dic: 99 clics, 13.633 impresiones, posición media 17,0; confirma otra vez que
+  "escleroterapia medellin" tiene su segunda posición en `/insuficiencia-venosa`, no en su propia página —
+  sigue siendo W46-1, pendiente, sin repetir) y comprobé en el código el estado de las 10 propuestas
+  pendientes: W45-1 (Dr. Puerta Rojas en 5 páginas vasculares) y W45-2 ('El Poblado' en vascular.html e
+  insuficiencia-venosa.html) llevan 35 días en `propuesta` sin aprobarse, así que las marqué `caducada`
+  con una nota cada una: W45-1 sin ningún avance (las 5 páginas siguen con la organización genérica como
+  `reviewedBy`, dos ni siquiera tienen el campo); W45-2 con avance parcial real —`vascular.html` ya
+  menciona 'El Poblado' 4 veces, antes 0, aparentemente hecho por otra sesión sin marcarlo— pero
+  `insuficiencia-venosa.html` sigue en 0. Las demás 8 pendientes (W46-1, W46-2, W47-1, W47-2, W48-1, W48-2,
+  W49-1, W49-2) llevan menos de un mes o avanzan sin cerrarse del todo: ninguna repetida. Buscando huecos
+  nuevos evité la trampa de proponer "más contenido": confirmé con grep que `test-lipedema.html` existe y
+  está enlazado desde 7 páginas del racimo lipedema, pero ninguna de las 5 páginas vasculares objetivo
+  tiene un test propio ni existe ningún archivo `test-varices` en la raíz — de ahí salió W50-1, que
+  reutiliza (no inventa) un formato ya construido y aprobado, esta vez para várices e insuficiencia venosa,
+  que sí son 2 de las 5 búsquedas de la misión. También confirmé con grep que ningún archivo del sitio
+  declara `VideoObject` en su JSON-LD, y que el único video de toda la web es un clip de ambientación de
+  marca sin voz (`proceso.html`, `fabric-flow.mp4`); ninguna de las 5 páginas vasculares tiene video
+  educativo — de ahí salió W50-2 (video corto real del eco doppler venoso, para la ficha de Google y su
+  página dueña), dejando explícito que no pude confirmar si los competidores de Doctoralia usan video en
+  sus perfiles: es una hipótesis parcial sobre la ventaja frente a ellos, no una comparación confirmada; el
+  hueco propio sí lo está. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.

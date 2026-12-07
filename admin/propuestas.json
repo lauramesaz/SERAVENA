@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-07",
   "propuestas": [
+    {
+      "id": "2026-W50-1",
+      "fecha": "2026-12-07",
+      "titulo": "Crear un test de autoevaluación de várices e insuficiencia venosa, igual al que ya existe para lipedema, enlazado desde las 5 páginas vasculares",
+      "categoria": "Formato nuevo",
+      "que": "Crear `test-varices.html` copiando la estructura y el código de `test-lipedema.html` (ya en producción): 8 a 10 preguntas cortas y anónimas sobre piernas (venas visibles, pesadez, hinchazón al final del día, calambres nocturnos, antecedentes familiares, trabajo de pie o sentada muchas horas), sin guardar ningún dato, que al final digan si conviene una valoración vascular y lleven a agendar por WhatsApp o a `vascular.html`. Añadir un botón 'Hacer el test' en `vascular.html`, `varices-medellin.html`, `escleroterapia-medellin.html`, `eco-doppler-venoso-medellin.html` e `insuficiencia-venosa.html`, igual al botón que ya tienen `lipedema.html` y las otras 6 páginas de lipedema hacia `test-lipedema` (línea 304 de `lipedema.html`: `<a href=\"test-lipedema\" class=\"btn btn-ghost\">Hacer el test</a>`). Añadir la URL nueva a `sitemap.xml` con `lastmod` de hoy.",
+      "porque": "Confirmé con grep que `test-lipedema.html` ya existe y está enlazado desde 7 páginas del racimo lipedema (`alianza-cali-plan.html`, `alianza-cali.html`, `clinica-lipedema-medellin.html`, `evidencia-lipedema.html`, `lipedema-colombia.html`, `lipedema.html`, `precio-lipedema-medellin.html`), pero ninguna de las 5 páginas vasculares objetivo de esta misión lo tiene ni tiene un equivalente propio: no existe ningún archivo `test-varices`, `autoevaluacion-varices` ni `calculadora` en la raíz del sitio. El manual de este rol pide explícitamente probar 'formatos nuevos, no solo artículos: vídeo corto, casos explicados, calculadoras o autoevaluaciones' y advierte que 'si todas tus propuestas son escribir más contenido, estás fallando en tu misión'. Esta propuesta no inventa un formato nuevo desde cero: reutiliza uno que Seravena ya construyó, aprobó y publicó para lipedema, pero que hoy no existe para várices ni insuficiencia venosa, que sí son 2 de las 5 búsquedas objetivo de la misión (lipedema no es ninguna de las 5).",
+      "esfuerzo": "medio",
+      "impacto": "alto",
+      "quien": "ambos",
+      "como_se_mide": "Que la página exista, cargue sin errores y esté enlazada desde las 5 páginas vasculares dentro de 2-3 semanas. Si Search Console sigue conectado, revisar en 6-8 semanas si `test-varices` empieza a recibir impresiones propias (como ya le pasa a `test-lipedema`) y si sube el número de valoraciones agendadas por WhatsApp que mencionan el test.",
+      "estado": "propuesta"
+    },
+    {
+      "id": "2026-W50-2",
+      "fecha": "2026-12-07",
+      "titulo": "Grabar un video corto real explicando el eco doppler venoso, para la ficha de Google y su página dueña, con VideoObject en el JSON-LD",
+      "categoria": "Formato nuevo",
+      "que": "Laura graba con el celular un video corto (30-60 segundos) en el consultorio de El Poblado explicando en qué consiste el eco doppler venoso: que no duele, que no pide ayuno ni remisión, que se hace ahí mismo. Sin pacientes, sin promesas de resultado, solo explicación del examen. Subirlo como video a la ficha de Google Empresa de Seravena (sección de fotos/videos del Perfil de Empresa) y embeberlo también en `eco-doppler-venoso-medellin.html`. Añadir al JSON-LD de esa página un bloque `VideoObject` (`name`, `description`, `thumbnailUrl`, `uploadDate`, `contentUrl` o `embedUrl`, `duration`) con los datos reales del video, sin inventar ninguno.",
+      "porque": "Confirmé con grep que ningún archivo del sitio declara `VideoObject` en su JSON-LD, y que el único video que existe en toda la web es un clip de ambientación de marca sin voz ni explicación (`proceso.html`, línea 183-186, `fabric-flow.mp4`, en loop y silenciado). Ninguna de las 5 páginas vasculares objetivo tiene video educativo propio. El manual de este rol pide probar explícitamente 'vídeo corto' como formato nuevo, y señala que en búsquedas locales el primer puesto se decide sobre todo por señales locales, entre ellas el contenido de la ficha de empresa. No pude confirmar si los competidores de Doctoralia que salen hoy para 'eco doppler venoso Medellín' usan video en sus perfiles: la búsqueda de hoy solo mostró listados de texto y precio, no revisé cada perfil a fondo, así que la ventaja frente a ellos es una hipótesis parcial, no una comparación confirmada; el hueco propio (0 video educativo, 0 `VideoObject`) sí está confirmado.",
+      "esfuerzo": "medio",
+      "impacto": "medio",
+      "quien": "ambos",
+      "como_se_mide": "Que el video quede publicado en la ficha de Google Empresa y en `eco-doppler-venoso-medellin.html`, y que el `VideoObject` pase el Google Rich Results Test sin errores, dentro de 2-3 semanas. A las 4-8 semanas, Laura revisa en el panel del Perfil de Empresa si suben las interacciones o las llamadas desde la ficha (dato que solo ella puede ver).",
+      "estado": "propuesta"
+    },
     {
       "id": "2026-W49-1",
       "fecha": "2026-11-30",
@@ -116,7 +142,9 @@
       "impacto": "alto",
       "quien": "Claude",
       "como_se_mide": "Comprobación directa en el código: que las 5 páginas usen la referencia `@id` al Dr. Puerta Rojas en `reviewedBy` y muestren su nombre en el texto visible (hoy ninguna lo hace). Si Search Console está conectado, vigilar en 4-8 semanas si alguna de las 5 empieza a recibir impresiones para su búsqueda objetivo (hoy ninguna aparece).",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-07",
+      "nota_caducidad": "Sin avance: comprobé hoy con grep que las 5 páginas siguen igual que el 2-nov. `varices-medellin.html`, `escleroterapia-medellin.html` y `eco-doppler-venoso-medellin.html` tienen `reviewedBy` pero sigue siendo `{\"@type\": \"Organization\", \"name\": \"Equipo médico de Seravena\"}`, no la referencia al Dr. Puerta Rojas; `vascular.html` e `insuficiencia-venosa.html` ni siquiera tienen el campo `reviewedBy` en su JSON-LD. Lleva 35 días en `propuesta` sin aprobarse; caduca el plazo de repetirla, no la idea: sigue teniendo sentido tal cual está escrita."
     },
     {
       "id": "2026-W45-2",
@@ -129,7 +157,9 @@
       "impacto": "medio",
       "quien": "Claude",
       "como_se_mide": "Comprobación directa: que las 5 páginas vasculares mencionen 'El Poblado' al menos una vez (hoy son 3 de 5). No se puede aislar un efecto propio sobre el ranking; es consistencia hiperlocal, no una señal que por sí sola mueva el primer puesto.",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-07",
+      "nota_caducidad": "Avance parcial: comprobé hoy con grep que `vascular.html` ya menciona 'El Poblado' (4 veces, antes 0), así que esa parte parece hecha por otra sesión sin marcarlo. `insuficiencia-venosa.html` sigue en 0 menciones. Lleva 35 días en `propuesta` sin aprobarse ni cerrarse; caduca el plazo de repetirla, no la idea: solo falta `insuficiencia-venosa.html`, y dejo para que Laura confirme si `vascular.html` ya se puede marcar `hecha`."
     },
     {
       "id": "2026-W44-1",
