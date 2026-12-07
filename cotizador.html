@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261201-161620"; // VERSION-COTIZADOR
+  var V = "20261207-183337"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -789,6 +789,10 @@ const FISIO_ORTOPEDIA = 720000;      // 23-nov: paquete de 8 sesiones a domicili
 
 /* costo real de una sesión de aparatología (28-oct: 2 personas tiempo completo, 7 pacientes al día) */
 const COSTO_APARATOLOGIA = 39000;
+/* 7-dic Laura: en lipedema, de las 26 sesiones 20 son de aparatología (39.000) y 6 de fisioterapia (70.000). El drenaje se cobra PROPORCIONAL a las sesiones:
+   cada sesión vale (20 × 39.000 + 6 × 70.000) / 26 = 46.154. Con 26 sesiones el precio es el mismo; sin aparatología no se cobra drenaje. */
+const APA_LIPEDEMA = (20 * 39000 + 6 * 70000) / 26;
+let APA_VIEJO = false; // link de antes del 7-dic: aparatología a 30.000 + 6 drenajes fijos (conserva el precio que se mandó)
 
 /* Todos los servicios que se pueden incluir. u = costo por unidad (solo lo ves tú). interno = no sale en el PDF. */
 const CATALOGO = [
@@ -861,10 +865,10 @@ const PROGRAMAS = {
     nombre: "Lipedema", titulo: "Programa de manejo de lipedema", precio: 8952381 * 5120000 / 5470000, duracion: "3 meses",
     pagos: ["Cuenta de ahorros Bancolombia: 60900006450", "Cuenta de ahorros Davivienda: 0550031800056199", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, deportologia: 2, nutricionista: 2, interna: 2, general: 12,
-            tirzepatida: 5, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [26, 30000], drenaje: 6 },
+            tirzepatida: 5, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [26, APA_LIPEDEMA], drenaje: [6, 0] },
     /* 30-nov Laura: botón "Plan educativo" = 1 cita con cada especialista, 12 controles, 3 dosis, medias y 13 sesiones (mismo margen: 5.400.888) */
     educativo: { ecografia: 1, psicologia: 1, nutriologa: 1, deportologia: 1, nutricionista: 1, interna: 1, general: 12,
-            tirzepatida: 3, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [13, 30000], drenaje: 6 },
+            tirzepatida: 3, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [13, APA_LIPEDEMA], drenaje: [6, 0] },
             /* 28-nov: ampolla a 300.000 → precio 8.952.381 × 5.120.000 / 5.470.000 = 8.379.560 (mismo margen) */
             /* 24-nov Laura: lipedema = 26 sesiones de aparatología (antes 20). Mismo costo total (26 × 30.000 = 20 × 39.000) → mismo precio. Los links viejos (sin v) se pasan de 20 a 26 al abrir. */
   },
@@ -1300,6 +1304,7 @@ function cambiarPrograma(id){
 /* ---- paso 2: el tablero (cada servicio es una fila) ---- */
 function cargarPlantilla(plan0){
   const plan = plan0 || P().plan; // plan0 = el plan educativo (botón "Plan educativo")
+  APA_VIEJO = false;
   const grupos = GRUPOS.filter(g => P().solo ? [].concat(P().solo).includes(g.id) : !["hf", "vn", "me", "mi", "cr", "or"].includes(g.id));
   const permitidos = P().muestra || grupos.flatMap(g => g.ids);
   $("#tiles").innerHTML = ""; $("#incList").innerHTML = "";
@@ -1985,7 +1990,7 @@ $("#compartir-pdf").onclick = async () => {
 const TIRZ_HOY = 300000, TIRZ_ANTES = { obesidad: 400000, lipedema: 370000 };
 function empacar(){
   const d = {
-    v: 4, p: PROG, tu: (() => { const t = ITEMS().find(x => x.dataset.id === "tirzepatida"), u = t ? Number(t.dataset.u) : 0; return u && u !== TIRZ_HOY ? u : undefined; })(), i: ITEMS().map(x => [x.querySelector(".it-q").value, x.querySelector(".check").checked ? 1 : 0, x.classList.contains("bloqueado") ? 1 : 0, x.classList.contains("precio-libre") ? Number(x.dataset.u) || 0 : 0]),
+    v: 5, av: APA_VIEJO ? 1 : undefined, p: PROG, tu: (() => { const t = ITEMS().find(x => x.dataset.id === "tirzepatida"), u = t ? Number(t.dataset.u) : 0; return u && u !== TIRZ_HOY ? u : undefined; })(), i: ITEMS().map(x => [x.querySelector(".it-q").value, x.querySelector(".check").checked ? 1 : 0, x.classList.contains("bloqueado") ? 1 : 0, x.classList.contains("precio-libre") ? Number(x.dataset.u) || 0 : 0]),
     cu: CUOTAS, ini: INICIAL, pm: $("#manual-v").value, pmn: $("#manual-nota").value,
     n: $("#nombre").value, c: $("#contacto").value, t: $("#tipo-id").value, id: $("#num-id").value,
     e: $("#esp").value, es: $("#espec").value, du: $("#duracion").value, de: $("#descuento").value,
@@ -2003,6 +2008,9 @@ function cargar(d){
   /* 28-nov: las cotizaciones mandadas antes de bajar la ampolla conservan su precio (ampolla a 400.000 en obesidad, 370.000 en lipedema) */
   const tuViejo = d.tu || ((d.v || 0) < 3 ? TIRZ_ANTES[PROG] : 0), tzEl = items.find(x => x.dataset.id === "tirzepatida");
   if (tuViejo && tzEl) tzEl.dataset.u = tuViejo;
+  /* 7-dic: links de antes (v<5) cobran como se mandaron: aparatología a 30.000 + 6 drenajes a 70.000 */
+  APA_VIEJO = PROG === "lipedema" && ((d.v || 0) < 5 || !!d.av);
+  if (APA_VIEJO) items.forEach(x => { if (x.dataset.id === "aparatologia") x.dataset.u = 30000; if (x.dataset.id === "drenaje") x.dataset.u = 70000; });
   const apaN = (CATALOGO.find(c => c.id === "aparatologia") || {}).n;
   (d.i || []).forEach(([q, on, lock, pu], k) => { const x = items[k]; if (!x) return;
     if (!d.v && PROG === "lipedema" && x.dataset.n === apaN && /^\d+([.,]\d+)?$/.test(String(q).trim())) q = String(Math.round(mult(q) * 39000 / 30000 * 100) / 100); // link de antes del 24-nov: 20 sesiones a 39.000 = 26 a 30.000
