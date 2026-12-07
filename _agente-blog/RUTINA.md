@@ -42,6 +42,26 @@ La lista de páginas madre está en `_agente-blog/mapa-palabras.md`, sección 6.
 - Cuando publiques un artículo nuevo, actualiza su madre: añade `<li><a href="blog/<slug>">Título</a></li>` al final de la `<ul>` dentro de `<details class="faq-item" id="todos-los-articulos">` y sube en 1 el número del `<summary>`. Es lo ÚNICO que puedes tocar en una página raíz (no muevas ni cambies nada más: las claves de contenido.js son por posición). Añade el artículo a la tabla de la sección 6 de mapa-palabras.md.
 - Si en un día de mejora fusionas un artículo, quita su `<li>` de la madre y baja el número.
 
+## RECETA COPILOT (desde el 7-dic-2026, aprobada por Laura: "hagamos la b para todas las webs")
+**Lo que ya funciona y no se rompe:** Copilot (la IA de Bing, que también usa ChatGPT) citó 125 veces en 6 días los
+artículos que EXPLICAN con fuentes: manchas-tobillos-causas (21), eco-doppler-venoso-que-es (21),
+leer-informe-eco-doppler-venoso (11), ulceras-venosas-piernas (9), varices-vs-aranitas (8). Ver
+`registro-ia-mensual.md` (7-dic). Desde hoy:
+1. **Todo artículo nuevo (A) es un artículo que explica**: H1 con la pregunta que la gente escribe ("qué es", "causas de",
+   "cómo se lee", "diferencia entre", "qué pasa en cada etapa"); cada H2 también en pregunta; justo debajo del H1 un párrafo
+   de 2 o 3 líneas que responde completo, sin rodeos (es el que la IA copia); cada H2 empieza con la respuesta en una frase;
+   al menos una tabla o lista que ordene (tipos, causas, señales de alarma, comparación); sección Fuentes con 3 a 5 (no 2).
+2. **Los temas siguen saliendo de búsquedas reales de Colombia** (regla "LO PRIMERO" de `temas.md`: prohibido
+   inventar). La receta cambia la FORMA del artículo, no de dónde sale el tema. Lipedema ya tiene más de 30
+   artículos que explican y casi no aparecen en Copilot (los citados son de venas): ahí la ganancia está en
+   darles la forma Copilot (punto 3), no en escribir más.
+3. **Días de mejora (B): primero dale la forma Copilot a un artículo que explica y todavía no la tiene, empezando por lipedema y peso** (sin respuesta
+   directa arriba, H2 que no son preguntas o menos de 3 fuentes). NO toques los 5 artículos más citados de arriba salvo para
+   corregir un dato vencido con fuente nueva: ya funcionan.
+4. **Del explicar al vender:** cada artículo que explica enlaza en el primer tercio a su página madre y cierra con un párrafo
+   corto de cuándo conviene la valoración en Seravena. Sin prometer curas, sin "radiación" ni "doppler" en videos (en el
+   blog sí se puede escribir "eco doppler" como nombre del examen).
+
 ## TEMAS (nuevo)
 
 Solo búsquedas reales de Colombia (Search Console, `registro-seo-semanal.md`, `mapa-palabras.md`) o preguntas que la gente
