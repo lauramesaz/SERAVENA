@@ -141,3 +141,13 @@ Solo IA (WebSearch) y Brave. Brave bloqueó desde la red de la nube (error 429, 
 - **Fuentes más citadas:** Doctoralia (en casi todas), estudio de la U. de Antioquia y flymedi.com en lipedema, Centrolab en eco doppler, topdoctors.
 - **Competidores que se repiten:** Dr. Efrén Cantillo Orozco, Dr. Juan Carlos Arrieta Bechara, Dra. Diana Giraldo Méndez, Dra. Claudia Ordóñez, Dr. Heinz Hiller, Vasculab, Cirugía Vascular El Tesoro, Clínica Las Vegas.
 - **Preguntas "libres":** 1, 2 y 3 (lipedema: la IA no nombra a nadie local) y 8 (El Poblado). Son las más fáciles de ganar. Los cambios del 29-nov (bloques "En corto", aclaración Seravena ≠ Saravena) aún no se reflejan en la IA, que tarda en reindexar la web.
+
+## 7-dic-2026 · Copilot (Bing AI Performance)
+
+Fuente: Bing Webmaster Tools (cuenta lauramesazuluaga), revisado a mano el 7-dic-2026. La prueba mensual solo mide la IA con WebSearch; Copilot (Bing) se mide aquí. Bing es el índice que usa ChatGPT para buscar.
+
+- **Copilot SÍ cita la web: 125 citas del 30-nov al 5-dic (11 a 30 por día), unas 6 páginas citadas por día.** La prueba mensual no lo veía porque solo hace preguntas de compra.
+- Páginas más citadas: blog/manchas-tobillos-causas 21 · blog/eco-doppler-venoso-que-es 21 · blog/leer-informe-eco-doppler-venoso 11 · blog/ulceras-venosas-piernas 9 · blog/varices-vs-aranitas 8 · blog/aranitas-vasculares-piernas 7 · lipedema-colombia 7 · medias-de-compresion-guia 6 · alimentacion-salud-vascular 6.
+- Búsqueda de ejemplo: "que es un doppler venoso" (37,5 % de las citas de esa búsqueda).
+- Bing: 203 páginas indexadas, 7 enlaces externos, 4,1 mil apariciones en 6 meses.
+- **Lectura:** lo que la IA cita son explicaciones con fuente (qué es, cómo leer, causas). Cada artículo así debe llevar a su página que vende.
