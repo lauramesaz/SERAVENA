@@ -578,3 +578,30 @@ No se cambió ningún título ni descripción existente. Todo lo nuevo va al fin
 | pie de 128 páginas + plantilla | enlaces "Evidencia del lipedema" y "Lipedema y várices en cifras" |
 
 Pares parecidos que NO se fusionaron: `celulitis-o-lipedema` ↔ `piel-de-naranja-lipedema` (el título de la segunda está congelado hasta el 7-dic; revisar después), `medias-compresion-embarazo` ↔ `medias-compresion-posparto`, `eco-doppler-venoso-que-es` ↔ `leer-informe-eco-doppler-venoso`, `insuficiencia-venosa-sintomas` ↔ `trombosis-venosa-senales` (búsquedas distintas), `que-es-el-lipedema` ↔ `guia-completa-lipedema` (mismo tema de fondo; candidato para el robot cuando pase el 21-dic).
+
+---
+
+## Semana del 7-dic-2026
+
+### Cifras (8-nov al 5-dic, 28 días)
+
+- 99 clics · 13.633 impresiones · posición media 17,0 (semana pasada: 84 clics, 9.484 impresiones, 17,4).
+- Colombia: 44 clics, 3.763 impresiones (pos. 28,4). España: 23 clics, 3.817 impresiones (pos. 17,2). (Semana pasada: Colombia 2.423, España 2.956.) EE. UU. 688, México 1.028, Argentina 832.
+- Clics de la marca: "seravena" 13 y "seravena clinica" 6 (19 de 99). Sin marca: 80.
+- Top 10 páginas: portada 26 clics; flebitis-en-el-brazo 17 (3.162 apar.); piel-tensa-brillante-piernas 8 (722); cuidados-despues-escleroterapia 5 (1.317); precio-tratamiento-varices-colombia 5 (462); lipedema-y-sueno 3; sobre 3; contacto 3; precio-lipedema-medellin 3 (96); medias-compresion-colombia-comprar 2 (667).
+- Top 10 búsquedas: seravena 13, seravena clinica 6, flebitis en el brazo por suero 2 (134 apar.), flebitis en el brazo 1, hematomas despues de escleroterapia 1, porque brilla la piel de las piernas 1, porque me brilla la piel de las piernas 1, inyección de microespuma escleroterapia precio 1, vena safena mayor 1; sin clics: flebitis en brazo (239), flebitis brazo (160), medias de compresion (95), diferencia entre lipedema y celulitis (69, pos. 48,6).
+- `seguimiento-busquedas.py` todavía no existe: no hay tabla de las 15 búsquedas objetivo.
+- Indexación: 126 en el sitemap, 121 en Google, 5 no: tipos-de-lipedema-zonas y lipedema-y-trabajo (Google no reconoce la URL), medias-compresion-posparto, lipedema-cirugia-bariatrica y medias-compresion-para-volar (descubiertas, sin indexar).
+- Aviso: Google sigue listando `anticonceptivos-y-varices.html` y `manchas-tobillos-causas.html` (con .html).
+
+### Cambios de hoy (no tocar antes del 28-dic-2026)
+
+Páginas que venden: no se tocaron (todas cambiaron el 29-nov, el 30-nov o hoy por otras sesiones). Solo descripciones (meta, og, twitter y JSON-LD iguales), más dateModified y lastmod.
+
+| Página | Antes | Después |
+|---|---|---|
+| blog/manchas-tobillos-causas (500 apar., pos. 8,4, 1 clic) | Si la piel del tobillo se oscurece poco a poco, puede ser una señal de las venas (dermatitis ocre). Cómo reconocerla y cuándo pedir valoración en Medellín. | ¿Se te oscurece la piel del tobillo? Puede ser dermatitis ocre, una señal de las venas. Cómo reconocerla y cuándo pedir valoración en Medellín. |
+| blog/anticonceptivos-y-varices (480 apar., pos. 8,3, 1 clic) | No hay prueba firme de que los anticonceptivos y várices estén relacionados, pero sí sube el riesgo de trombosis: qué vigilar y cuándo consultar. | ¿Las pastillas anticonceptivas dan várices? No hay prueba firme, pero sí puede subir el riesgo de trombosis. Qué vigilar y cuándo consultar en Medellín. |
+| blog/varicectomia-que-es (180 apar., pos. 10,9, 1 clic) | La varicectomía agrupa técnicas distintas: de la microflebectomía en consultorio a la cirugía de la safena. En Medellín, así se decide cuál conviene en tu caso. | ¿Qué es la varicectomía? Diferencia entre microflebectomía y cirugía de la safena, cómo es la recuperación y cuál conviene. Valoración en Medellín. |
+
+Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
