@@ -137,3 +137,5 @@ Formato: fecha · agente · vicio · ejemplo corto.
 
 - 2026-12-02 · precio-tratamiento-varices-colombia: frase-puente "Hay algo que sí podemos decir con honestidad:" (familia "Es importante…") y primer bloque que repetía el mensaje del post-lead. Multa.
 - 2026-12-04 · drenaje-linfatico-medellin: familia "te contamos" ("ya te lo explicamos con calma", "lo contamos en") en 3 enlaces, h2 de plantilla "Cómo lo vemos en Seravena", puente de relleno antes de la lista y párrafo de transición vacío. Corregido (6/10 -> 8/10).
+
+- 2026-12-08 · Redactor (archivo viejo) · la muletilla "vale la pena" apareció dos veces (familia ya multada 2026-10-22 y 2026-11-17) · medico-vascular-o-cirujano-colombia.html.
