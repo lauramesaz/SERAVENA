@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261207-184348"; // VERSION-COTIZADOR
+  var V = "20261209-155415"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -717,7 +717,7 @@ body:not(.comercial) #abrir-ingreso{display:none!important}
     <p class="m-label">Fecha del abono</p>
     <input id="mi-fecha" type="date" class="campo-fecha">
     <p class="m-label">Medio de pago</p>
-    <select id="mi-medio"><option>Transferencia Bancolombia</option><option>Transferencia Davivienda</option><option>Link de pago</option><option>Datáfono</option><option>Efectivo</option><option>Otro</option></select>
+    <select id="mi-medio"><option>Transferencia Bancolombia</option><option>Llave Bre-B</option><option>Link de pago</option><option>Datáfono</option><option>Efectivo</option><option>Otro</option></select>
     <p class="m-label">Nota <small style="font-weight:400">(opcional)</small></p>
     <textarea id="mi-nota" rows="2" placeholder="Ej: paga el resto en 3 cuotas, empieza el lunes…"></textarea>
     <p class="mm-error oculto" id="mi-error">Escribe el valor y la fecha del abono.</p>
@@ -872,7 +872,7 @@ const PROGRAMAS = {
   lipedema: {
     foto: "assets/media/band-veins.webp", frase: "Manejo integral · 3 meses",
     nombre: "Lipedema", titulo: "Programa de manejo de lipedema", precio: 8952381 * 5120000 / 5470000, duracion: "3 meses",
-    pagos: ["Cuenta de ahorros Bancolombia: 60900006450", "Cuenta de ahorros Davivienda: 0550031800056199", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
+    pagos: ["Cuenta de ahorros Bancolombia: 862-000049-32", "Llave Bre-B: 0094037142", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, deportologia: 2, nutricionista: 2, interna: 2, general: 12,
             tirzepatida: 5, enfermeria: ["A demanda", 60000], medias: 1, aparatologia: [26, APA_LIPEDEMA], drenaje: [6, 0] },
     /* 30-nov Laura: botón "Plan educativo" = 1 cita con cada especialista, 12 controles, 3 dosis, medias y 13 sesiones (mismo margen: 5.400.888) */
@@ -884,7 +884,7 @@ const PROGRAMAS = {
   obesidad: {
     foto: "assets/media/silk-flowers.webp", frase: "Manejo médico del peso · 3 meses",
     nombre: "Obesidad", titulo: "Paquete de manejo de obesidad", precio: 7883333 * 3840000 / 4440000, /* 28-nov: antes 7.883.333 → 6.818.018; ampolla a 300.000 con el mismo margen exacto */ duracion: "3 meses",
-    pagos: ["Cuenta de ahorros Bancolombia: 25900002589", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
+    pagos: ["Cuenta de ahorros Bancolombia: 862-000049-32", "Llave Bre-B: 0094037142", "Link de pago: 5% adicional", "Datáfono: 5% adicional"],
     plan: { ecografia: 1, psicologia: 2, nutriologa: 2, nutricionista: 2, deportologia: 2, interna: 2, general: 12,
             tirzepatida: 6, enfermeria: 1 },
     /* 30-nov Laura: el mismo plan educativo de lipedema, sin aparatología (y sin medias, que son de lipedema) */
