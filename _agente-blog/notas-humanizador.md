@@ -139,3 +139,7 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - 2026-12-04 · drenaje-linfatico-medellin: familia "te contamos" ("ya te lo explicamos con calma", "lo contamos en") en 3 enlaces, h2 de plantilla "Cómo lo vemos en Seravena", puente de relleno antes de la lista y párrafo de transición vacío. Corregido (6/10 -> 8/10).
 
 - 2026-12-08 · Redactor (archivo viejo) · la muletilla "vale la pena" apareció dos veces (familia ya multada 2026-10-22 y 2026-11-17) · medico-vascular-o-cirujano-colombia.html.
+
+- 2026-12-09 · Redactor/Editor (día de mejora) · dieta-y-lipedema.html · frase nueva pegada al final del párrafo anterior que repetía su contenido en "¿Cuándo conviene consultar?"; el Policía las fusionó.
+- 2026-12-09 · Redactor · dieta-y-lipedema.html · pareja de rayas largas como inciso en una lista (familia ya multada); cambiada a paréntesis.
+- 2026-12-09 · Redactor (archivo viejo) · medias-compresion-colombia-comprar.html · blockquote que repetía el primer párrafo y "vale la pena" otra vez (multada el 2026-12-08); cambiado a "conviene".
