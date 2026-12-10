@@ -561,7 +561,9 @@
     form.querySelector('.wa-final').href = enlace;
     form.querySelector('.listo-titulo').textContent = `¡Listo, ${nombre.split(' ')[0]}!`;
 
-    const d = { content_name: 'Rodilla', content_category: 'Ortopedia', lead_score: lead.puntaje };
+    // 9-dic: Meta (salud) BORRA content_name, content_category y lead_score; solo deja pasar value/currency.
+    // Laura dictó 300.000 (lo que vale la valoración): A y B quieren cita → 300.000; C solo pide información → 0.
+    const d = { value: lead.puntaje === 'C' ? 0 : 300000, currency: 'COP', content_name: 'Rodilla', content_category: 'Ortopedia', lead_score: lead.puntaje };
     // 9-dic: Meta BLOQUEA en salud "Lead" y "FormularioEnviado" (lista de eventos bloqueados del píxel):
     // nunca llegan. "LeadCalificado" sí llega → ahora va en TODOS los formularios (A, B y C; lead_score
     // dice cuál) y es el evento con el que optimiza el conjunto Rodilla_Medellin_25+_LeadCalificado.
