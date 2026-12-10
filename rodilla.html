@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-CO">
+<html lang="es-CO" data-acento="c">
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18314027421"></script>
@@ -102,6 +102,7 @@
   .c-pasos li{display:flex;gap:12px;align-items:center;font-size:16px}
   .c-pasos li span{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--arena);color:var(--choco);font:600 13px var(--sans)}
   .test{background:#fff;border:1px solid var(--linea);border-radius:28px;padding:22px 18px;box-shadow:0 40px 80px -50px rgba(75,65,45,.55);scroll-margin-top:12px}
+  .t-intro{display:none;margin:0 0 14px;font-size:15px;font-weight:600;color:var(--choco)} .t-intro em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--camel);font-size:1.12em}
   .test-arriba{display:flex;align-items:center;gap:14px;margin-bottom:18px}
   .t-num{font-size:13px;color:var(--suave);font-variant-numeric:tabular-nums;white-space:nowrap} .t-num b{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--choco)}
   .test-barra{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
@@ -195,11 +196,39 @@
   .final .inmediata{justify-content:center}
   .pie{text-align:center;font-size:13px;color:var(--suave);padding:0 0 110px}
   .pie a{color:var(--suave)}
+  .pie .legal{max-width:720px;margin:14px auto 0;padding:0 20px;font-size:10.5px;line-height:1.5;text-align:left;color:var(--suave);opacity:.85}
+  .pie .legal b{font-weight:600}
 
   .aparece{opacity:0;transform:translateY(24px);transition:opacity .9s var(--lenta),transform .9s var(--lenta)} .aparece.visto{opacity:1;transform:none}
   .barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;transform:translateY(140%);transition:transform .4s var(--curva)}
   .barra.ver{transform:none} .barra .btn{width:100%}
 
+
+  /* ===== ACENTOS (9-dic, Laura: "más colores de acento para que atrapen la atención") — Laura eligió la C ===== */
+  html[data-acento]{--suave-ac:var(--arena)}
+  html[data-acento] .btn{background:var(--ac);color:var(--ac-txt);box-shadow:0 18px 36px -14px var(--ac-sombra)}
+  html[data-acento] h1 em,html[data-acento] .t2 em,html[data-acento] .cita em,html[data-acento] .t-intro em{color:var(--ac-em)}
+  html[data-acento] .heroe .ceja,html[data-acento] .consulta .ceja,html[data-acento] .dolores .ceja,html[data-acento] .pasos-sec .ceja,html[data-acento] .final .ceja,html[data-acento] .voz .ceja,html[data-acento] .sede .ceja,html[data-acento] .faq .ceja{color:var(--ac-ceja)}
+  html[data-acento] .sellos li{background:var(--ac2-fondo);border-color:transparent}
+  html[data-acento] .sellos svg{color:var(--ac2)}
+  html[data-acento] .test{border-color:var(--ac-borde);box-shadow:0 40px 80px -50px var(--ac-sombra)}
+  html[data-acento] .test-barra i.on{background:var(--ac2)}
+  html[data-acento] .t-num b{color:var(--ac-em)}
+  html[data-acento] .opc.on{background:var(--ac2-fondo);border-color:var(--ac2)}
+  html[data-acento] .opc:hover{border-color:var(--ac2)}
+  html[data-acento] .punto{color:var(--ac2);background:var(--ac2-fondo);border-color:transparent}
+  html[data-acento] .acepto input{accent-color:var(--ac)}
+  html[data-acento] .listo .sello{background:var(--ac2-fondo);color:var(--ac2)}
+  html[data-acento] .filas li b{color:var(--ac-oscuro)}
+  html[data-acento] .caminos .ceja{color:var(--ac-oscuro)}
+  html[data-acento] .pildoras li b{background:var(--ac2-fondo);color:var(--ac2)}
+  html[data-acento] .pasos .n{color:var(--ac-em)}
+  html[data-acento] .pasos .chip{background:var(--ac-fondo);color:var(--ac-fuerte)}
+  html[data-acento] .datos li span{background:var(--ac2-fondo);color:var(--ac2)}
+  html[data-acento] .datos a{color:var(--ac-fuerte)}
+  html[data-acento] .faq details[open] summary i{background:var(--ac-fondo)}
+  /* C · Dos acentos con sentido: terracota = actuar, salvia = alivio sin cirugía */
+  html[data-acento="c"]{--ac:#B85C38;--ac-txt:#fff;--ac-sombra:rgba(184,92,56,.55);--ac-em:#B85C38;--ac-ceja:#A4502F;--ac-fuerte:#9A4A2B;--ac-fondo:#F7E7DE;--ac-borde:rgba(94,122,90,.25);--ac-oscuro:#A9C2A0;--ac2:#56745A;--ac2-fondo:#E5EDE2}
   @media (min-width:900px){
     .heroe{padding:28px 0 var(--aire)}
     .h-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:72px}
@@ -217,6 +246,16 @@
     .faq .env{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px}
     .barra{display:none}
     .pie{padding-bottom:40px}
+  }
+  /* 9-dic · Clarity: en el celular 57 de cada 100 se iban al terminar la primera pantalla, justo donde
+     empezaba la foto grande; el test quedaba a 2 pantallas. En el celular el doctor ya sale en la
+     cabecera (.quien), así que la foto grande y la introducción se quitan (su frase pasa a la tarjeta del test) y el test asoma en la primera pantalla. */
+  @media (max-width:899px){
+    .heroe{padding-bottom:34px}
+    .heroe .foto,.consulta .c-grid > div:first-child{display:none}
+    .t-intro{display:block}
+    .test.aparece{opacity:1;transform:none}
+    .test:has(.listo:not([hidden])) .t-intro{display:none}
   }
   @media (max-width:899px) and (max-height:700px){ .lead{display:none} h1{margin-bottom:20px} .sellos{margin-top:16px} }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important} .aparece{opacity:1;transform:none} html{scroll-behavior:auto}}
@@ -264,6 +303,7 @@
       </div>
 
       <form class="test aparece" id="test" novalidate data-hoja="https://script.google.com/macros/s/AKfycbzpUbM9O3u9QYsNK8Q81fVFnjkyzuLcV1UNSdj3hHEFzuMp9sYsSXVnxivGfY9mUUi80g/exec" data-wa="573001923894">
+        <p class="t-intro">El Dr. Manuel lee tus respuestas <em>antes de verte.</em></p>
         <div class="test-arriba">
           <span class="t-num"><b>01</b> / 04</span>
           <div class="test-barra" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -317,7 +357,7 @@
           <p class="pista">Te contestamos por WhatsApp, sin llamadas de sorpresa.</p>
           <div class="campo"><label for="t-nombre">Tu nombre</label><input id="t-nombre" name="nombre" autocomplete="name" enterkeyhint="next" required></div>
           <div class="campo"><label for="t-wa">Tu WhatsApp</label><input id="t-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" enterkeyhint="send" required></div>
-          <label class="acepto"><input type="checkbox" name="acepto" required><span>Autorizo a Seravena a usar estos datos para contactarme sobre mi valoración. <a href="politica-privacidad" target="_blank" rel="noopener">Política de privacidad</a></span></label>
+          <label class="acepto"><input type="checkbox" name="acepto" required><span>Autorizo a Seravena a tratar mis datos y mis respuestas del test para contactarme, ofrecerme sus servicios con fines comerciales y medir su publicidad. <a href="#autorizacion-datos">Ver autorización</a> · <a href="politica-privacidad" target="_blank" rel="noopener">Política de privacidad</a></span></label>
           <p class="error-t" hidden></p>
           <button type="submit" class="btn boton">Enviar y abrir WhatsApp</button>
         </div>
@@ -429,6 +469,7 @@
 
 <footer class="pie env">
   Seravena · Medellín · <a href="/">clinicaseravena.com</a> · <a href="politica-privacidad">Política de privacidad</a>
+  <p class="legal" id="autorizacion-datos"><b>Autorización para el tratamiento de datos personales.</b> Al marcar la casilla y enviar el test, autorizas de manera libre, previa, expresa e informada a SERAVENA S.A.S. (NIT 902.033.506-9, Calle 2 Sur #46-159, oficina 1316, Medellín; info@clinicaseravena.com), como responsable, para tratar tu nombre, tu número de WhatsApp y tus respuestas del test, de acuerdo con la Ley 1581 de 2012 y el Decreto 1074 de 2015, con estas finalidades: (1) contactarte por WhatsApp, llamada o mensaje para agendar y hacer seguimiento a tu valoración; (2) fines comerciales: enviarte información, promociones y novedades de los servicios de Seravena; (3) medir y mejorar nuestra publicidad con herramientas de terceros como Meta (Facebook e Instagram), Google y Microsoft Clarity, que reciben datos de tu navegación en esta página (páginas vistas, clics y tipo de dispositivo). Tus respuestas sobre el dolor, desde cuándo lo tienes y si te dijeron cirugía son datos sensibles relacionados con tu salud: no estás obligado(a) a responderlas ni a autorizar su tratamiento, y la atención no depende de ello. Como titular puedes conocer, actualizar, rectificar y suprimir tus datos, pedir prueba de esta autorización o revocarla escribiendo a info@clinicaseravena.com. Más detalle en la <a href="politica-privacidad">Política de privacidad</a>.</p>
 </footer>
 
 <div class="barra"><a href="#test" class="btn" data-ir-test>Quiero mi valoración</a></div>
