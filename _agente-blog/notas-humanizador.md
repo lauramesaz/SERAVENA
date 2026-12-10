@@ -143,3 +143,4 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - 2026-12-09 · Redactor/Editor (día de mejora) · dieta-y-lipedema.html · frase nueva pegada al final del párrafo anterior que repetía su contenido en "¿Cuándo conviene consultar?"; el Policía las fusionó.
 - 2026-12-09 · Redactor · dieta-y-lipedema.html · pareja de rayas largas como inciso en una lista (familia ya multada); cambiada a paréntesis.
 - 2026-12-09 · Redactor (archivo viejo) · medias-compresion-colombia-comprar.html · blockquote que repetía el primer párrafo y "vale la pena" otra vez (multada el 2026-12-08); cambiado a "conviene".
+- multa 2026-12-10: Redactor, apertura 'nos ha tocado ver...' en lipedema-cirugia-bariatrica (experiencia clínica inventada; voz-real.md vacío).

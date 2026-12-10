@@ -103,7 +103,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [pendiente] blog/yoga-pilates-circulacion-piernas.html
 - [pendiente] blog/celulitis-o-lipedema.html
 - [pendiente] blog/dolor-espalda-piernas-pesadas.html
-- [pendiente] blog/lipedema-cirugia-bariatrica.html
+- [humanizado 2026-12-10 · 7/10 -> 9/10 · quitada apertura con experiencia clínica inventada; mejora forma Copilot el mismo día. Verificador: APROBADO CON CORRECCIONES] blog/lipedema-cirugia-bariatrica.html
 - [pendiente] blog/medias-compresion-posparto.html
 - [pendiente] blog/leer-informe-eco-doppler-venoso.html
 - [pendiente] blog/dudas-antes-eco-doppler-venoso.html
