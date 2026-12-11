@@ -3,6 +3,29 @@
 Cola de temas para el agente. Formato: `- [estado] Título orientativo — keyword principal — slug sugerido`
 Estados: `pendiente`, `publicado`, `descartado`, `fusionado`, `en reserva` (no se escribe solo; ver la Reserva).
 
+## Prioridad del plan (naziseo, desde el 11-dic-2026)
+
+Sale del plan de 6 meses del 10-dic-2026 (30 búsquedas reales desde Medellín, Google Trends de Antioquia). No reemplaza
+"LO PRIMERO" ni la ORDEN del 13-nov: dice qué va **antes** que el resto de la cola.
+Es la excepción al punto 3 de LO PRIMERO: estos temas los pone naziseo por el plan que Laura aprobó el 10-dic-2026
+(respaldo: Google Trends de Antioquia y el informe del plan), y la regla de mapa-palabras.md y la prueba del gemelo siguen igual. Hoy el blog tiene **0 artículos de
+peso y 0 de rodilla**, y la búsqueda "bajar de peso" tiene 5 veces el interés de "obesidad" en Antioquia.
+
+1. **Bajar de peso con médico** (página dueña: /obesidad-medellin; enlazar también /ortopedia-rodilla-medellin cuando aplique):
+   - [pendiente] Medicamentos para bajar de peso: lo que revisa el médico antes de formularlos — medicamentos para bajar de peso con médico — medicamentos-para-bajar-de-peso-que-revisa-el-medico.
+     REGLA FIJA (Res. 1896/2023): solo nombres genéricos (semaglutida, tirzepatida) dentro del texto clínico; **ninguna marca**
+     (Ozempic, Mounjaro, Wegovy) en título, H1, H2, botones ni descripción; sin precio del fármaco; el llamado es a la valoración.
+   - [pendiente] Péptidos y retatrutide para bajar de peso: lo que hoy se sabe y los riesgos — péptidos para bajar de peso — peptidos-para-bajar-de-peso-riesgos.
+     Búsqueda en aumento en Antioquia (Trends, 10-dic). Contenido de seguridad: productos sin aprobación del INVIMA, nada que suene a venta.
+   - [pendiente] Bajar de peso para el dolor de rodilla — bajar de peso dolor de rodilla — bajar-de-peso-para-el-dolor-de-rodilla.
+     Dato base: Messier 2005 (PMID 15986358). Enlaza /ortopedia-rodilla-medellin, /obesidad-medellin y el test /rodilla.
+2. **Rodilla: el blog NO escribe páginas de artrosis, PRP/ácido hialurónico, menisco ni ligamento cruzado.** Esas 3 páginas
+   las hace naziseo (tarea T04 desde el 14-dic) y un artículo del blog con esa búsqueda les robaría el puesto.
+3. **Lipedema:** en los días de mejora, prioridad a los artículos de lipedema que ya revisó el Dr. Puerta
+   (`revisados-medico.md`): agregar la firma "Revisado por el Dr. José David Puerta Rojas" con fecha **solo** en los que él revisó.
+   No escribir otra pieza para "clínica de lipedema Medellín" ni de precio del lipedema: son de /clinica-lipedema-medellin
+   y de la página que hará naziseo (T06).
+
 ## LO PRIMERO (desde el 7-nov-2026): la cola sale de búsquedas reales de Colombia
 
 Hasta octubre, cuando la cola se vaciaba el robot inventaba 10 temas generales. Esos artículos los leían

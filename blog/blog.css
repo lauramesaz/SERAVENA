@@ -396,3 +396,7 @@
   .blog-quick-item strong { font-size: .92rem; }
   .blog-quick-item span { font-size: .76rem; }
 }
+
+/* tablas de los artículos: no se salen en el celular */
+.post-table-wrap{overflow-x:auto;max-width:100%}
+.post-table{border-collapse:collapse;min-width:100%}
