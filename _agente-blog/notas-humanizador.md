@@ -146,3 +146,8 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - multa 2026-12-10: Redactor, apertura 'nos ha tocado ver...' en lipedema-cirugia-bariatrica (experiencia clínica inventada; voz-real.md vacío).
 - multa 2026-12-11: Redactor (archivo viejo) · piernas-viaje-tierra-caliente.html · primer párrafo del cuerpo repetía el post-lead (tardes de sol y salto a la costa) y "lo contamos en" (familia "te contamos"). Corregido (7/10 -> 8/10).
 - multa 2026-12-11: Redactor/Editor (día de mejora) · lipedema-vs-linfedema.html · párrafo nuevo con lista de 3 condiciones por costumbre que repetía lo ya dicho en el párrafo anterior de "¿Cuándo conviene pedir una valoración?"; y "vale la pena" otra vez (multada 2026-12-08, 12-09). Recortado a 2 condiciones y cambiado a "conviene".
+
+## Lecciones de naziseo (revisión del 11-dic-2026)
+- **Patrón de consulta inventado (2.ª vez):** "En la consulta de El Poblado la pregunta aparece casi cada semana" (lipedema-vs-linfedema, 11-dic) es la misma familia que "nos ha tocado ver…" (10-dic). Mientras `voz-real.md` esté vacío, ninguna frase dice qué pasa en la consulta, con qué frecuencia preguntan algo ni qué "vemos". Al editar un párrafo que la trae, se quita.
+- **Humanizar no es verificar:** piernas-viaje-tierra-caliente se humanizó el 11-dic con 0 fuentes en todo el artículo. Antes de humanizar un archivo viejo, mira si tiene sección Fuentes y `citation`; si no, ese día es de mejora completa (fuentes abiertas con WebFetch + Verificador), no de humanizado.
+- **Repetir el post-lead (2.ª vez):** el primer párrafo de una sección no puede volver a decir la frase del post-lead (lipedema-cirugia-bariatrica y lipedema-vs-linfedema, 10 y 11-dic).
