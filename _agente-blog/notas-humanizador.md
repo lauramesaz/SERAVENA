@@ -144,4 +144,5 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - 2026-12-09 · Redactor · dieta-y-lipedema.html · pareja de rayas largas como inciso en una lista (familia ya multada); cambiada a paréntesis.
 - 2026-12-09 · Redactor (archivo viejo) · medias-compresion-colombia-comprar.html · blockquote que repetía el primer párrafo y "vale la pena" otra vez (multada el 2026-12-08); cambiado a "conviene".
 - multa 2026-12-10: Redactor, apertura 'nos ha tocado ver...' en lipedema-cirugia-bariatrica (experiencia clínica inventada; voz-real.md vacío).
+- multa 2026-12-11: Redactor (archivo viejo) · piernas-viaje-tierra-caliente.html · primer párrafo del cuerpo repetía el post-lead (tardes de sol y salto a la costa) y "lo contamos en" (familia "te contamos"). Corregido (7/10 -> 8/10).
 - multa 2026-12-11: Redactor/Editor (día de mejora) · lipedema-vs-linfedema.html · párrafo nuevo con lista de 3 condiciones por costumbre que repetía lo ya dicho en el párrafo anterior de "¿Cuándo conviene pedir una valoración?"; y "vale la pena" otra vez (multada 2026-12-08, 12-09). Recortado a 2 condiciones y cambiado a "conviene".

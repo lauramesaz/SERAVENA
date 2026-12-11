@@ -82,7 +82,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [humanizado 2026-12-08 · antes ~8,5/10 (muletilla "vale la pena" x2, puente de relleno "Así como hay preguntas...", arranque plano) → después 9/10 (4 cambios mínimos de forma; fondo médico idéntico, comprobado por diff)] blog/medico-vascular-o-cirujano-colombia.html
 - [humanizado 2026-12-04 · antes 6/10 -> después 8/10 (familia "te contamos" en 3 enlaces, h2 de plantilla, puente de relleno, cierre con acción concreta; fondo médico idéntico; Verificador médico: APROBADO sin correcciones)] blog/drenaje-linfatico-medellin.html
 - [humanizado 2026-12-09 · antes ~7/10 (cierre con 3 párrafos de enlaces, blockquote repetido, "vale la pena", "en términos generales") → después 9/10 (6 cambios de forma; médico: fondo idéntico)] blog/medias-compresion-colombia-comprar.html
-- [pendiente] blog/piernas-viaje-tierra-caliente.html
+- [humanizado 2026-12-11 · antes 7/10 → después 8/10 (primer párrafo repetía el lead, "lo contamos en", "es decir" de manual, "Súmale que"; fondo médico idéntico, Verificador APROBADO con corrección: "puede sumarse") blog/piernas-viaje-tierra-caliente.html
 - [pendiente] blog/caminar-lomas-medellin-circulacion.html
 - [redirección 2026-11-30 · fusionado en preparar-valoracion-vascular · no tocar] blog/preguntas-primera-cita-piernas.html
 - [pendiente] blog/varices-y-menopausia.html
