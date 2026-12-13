@@ -8,7 +8,7 @@
    se recarga sola UNA vez saltándose la memoria del navegador. Así nunca hace falta cambiar el link.
    La versión la actualiza solo el gancho de git (.githooks/pre-commit) cada vez que se publica el cotizador. */
 (function(){
-  var V = "20261209-155415"; // VERSION-COTIZADOR
+  var V = "20261213-125857"; // VERSION-COTIZADOR
   var u = new URL(location.href), ya = u.searchParams.has("_");
   if (u.search){ u.searchParams.delete("_"); u.searchParams.delete("v"); history.replaceState(null, "", u.pathname + u.search + location.hash); }
   if (ya || !window.fetch) return;
@@ -777,7 +777,7 @@ const VIGENCIA_DIAS = 30;
 const ESPECIALISTA = "Jose David Puerta";
 const ESPECIALIDAD = "Médico Internista – Subespecialista en Medicina Vascular";
 const ESTETICA = { nombre: "Valeria Enciso", especialidad: "Médica estética" }; // quien hace celulitis (28-oct)
-const ORTOPEDIA = { nombre: "Dr. Manuel", especialidad: "Ortopedista · Subespecialista en cirugía de rodilla" }; // ortopedia de rodilla (23-nov)
+const ORTOPEDIA = { nombre: "Equipo médico de Seravena", especialidad: "Valoración y tratamiento de rodilla" }; // 13-dic: ya no se nombra al Dr. Manuel // ortopedia de rodilla (23-nov)
 const COMERCIAL = (new Date().toLocaleDateString("en-CA", { timeZone: "America/Bogota" }) === "2026-11-30")
   ? { nombre: "Laura", whatsapp: "573153811567", boton: "Enviar a tu amorcitoo" }      // SOLO 30-nov-2026 (pedido de Laura): el WhatsApp de la cotización le llega a ella; el 1-dic vuelve solo a Federico
   : { nombre: "Federico", whatsapp: "573006397083" };  // a quien le llega "Enviar al comercial"
@@ -938,7 +938,7 @@ PROGRAMAS.estetica = {
 };
 /* ORTOPEDIA: dos técnicas (ácido hialurónico o plasma); el total es la suma de los precios */
 PROGRAMAS.ortopedia = {
-  foto: "assets/media/rodilla-manuel-retrato.webp", frase: "Rodilla sin cirugía", familia: "ortopedia", solo: "or", sinCostos: true, esp: ORTOPEDIA, reparto: REPARTO_MANUEL,
+  foto: "assets/media/rodilla-7-puntos.webp", frase: "Rodilla sin cirugía", familia: "ortopedia", solo: "or", sinCostos: true, esp: ORTOPEDIA, reparto: REPARTO_MANUEL,
   nombre: "Ácido hialurónico", corto: "Ácido hialurónico", titulo: "Ortopedia · Ácido hialurónico en rodilla", precio: 0, duracion: "", pagos: null,
   plan: { or_deporte: 1, or_hialuronico: 1 }, muestra: ["or_deporte", "or_hialuronico", "or_fisio"],
 };
