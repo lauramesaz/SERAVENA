@@ -141,3 +141,7 @@ artículo), úsalo como criterio principal:
   Reescribe título y descripción, no el artículo.
 - **Cero impresiones a los 3 meses** = nadie busca eso o no estás compitiendo. Reenfoca a una
   keyword hermana con búsquedas reales.
+
+## Lecciones del plan SEO (revisión del 13-dic-2026)
+- **Agregar fuentes no es verificar el artículo viejo.** En escleroterapia-que-es (13-dic) se añadieron Cleveland Clinic y MedlinePlus y el registro dijo que "confirman punto por punto" el texto, pero el texto seguía con datos que esas fuentes no dicen o contradicen: sesión de "15 a 45 minutos" (la fuente dice 30 a 45), "no suele requerir anestesia… menos de un minuto", picazón como efecto frecuente, manchas que se van "en semanas" (son 3 a 6 meses), contraindicaciones y cuidados sin fuente, y una cita a "la Clínica Mayo" sin enlace. Regla: cuando pongas la sección Fuentes, lee cada frase de salud del artículo contra esas fuentes; lo que ninguna respalde, se corrige con la cifra de la fuente o se quita. Nunca escribas "confirman punto por punto" sin haberlo hecho frase por frase.
+- **Las preguntas frecuentes no copian el cuerpo.** La respuesta de cada FAQ (visible y JSON-LD, idénticas) se escribe con palabras propias y corta; no repite frases de 5 o más palabras del cuerpo ni del post-lead (lipedema-vs-linfedema, 12 y 13-dic).
