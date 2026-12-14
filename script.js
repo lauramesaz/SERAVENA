@@ -528,7 +528,7 @@ if (form) {
       } catch (err) {}
     }
 
-    const url = 'https://wa.me/' + numeroWhatsApp() + '?text=' + encodeURIComponent(texto);
+    const url = 'https://wa.me/' + numeroWhatsApp() + '?text=' + encodeURIComponent(texto + ' (ref. ' + svCodigo() + ')');
     const ventana = window.open(url, '_blank', 'noopener');
 
     /* Alternativa por correo: desde computador, WhatsApp abre su versión web y
@@ -673,6 +673,51 @@ if (!svPrivada) {
 }
 
 /* ============================================================
+   CÓDIGO DE PÁGINA EN WHATSAPP (14-dic-2026)
+   ------------------------------------------------------------
+   Cada mensaje a nuestro WhatsApp termina en "(ref. SR-XXX)" para saber qué página trajo
+   cada cita. El código depende de la página (o del tema del artículo en el blog). Se pone al
+   cargar y otra vez en el clic, DESPUÉS de los otros cambios de texto (contexto de la página,
+   saludo del anuncio, resultado del test), así que nunca se pierde. No cambia nada más del mensaje.
+   Para una página nueva: añádela a SV_CODIGOS (si no está, lleva SR-WEB).
+   ============================================================ */
+const SV_CODIGOS = {
+  'index': 'SR-WEB', 'politica-privacidad': 'SR-WEB',
+  'lipedema': 'SR-LIP', 'clinica-lipedema-medellin': 'SR-LIP-CLI', 'lipedema-colombia': 'SR-LIP-COL',
+  'test-lipedema': 'SR-LIP-TEST', 'precio-lipedema-medellin': 'SR-LIP-PRE', 'evidencia-lipedema': 'SR-LIP-EVI',
+  'vascular': 'SR-VAS', 'varices-medellin': 'SR-VAR', 'insuficiencia-venosa': 'SR-VAR-INS',
+  'escleroterapia-medellin': 'SR-VAR-ESC', 'eco-doppler-venoso-medellin': 'SR-VAR-ECO',
+  'lipedema-varices-cifras': 'SR-CIFRAS', 'obesidad-medellin': 'SR-OBE',
+  'ortopedia-rodilla-medellin': 'SR-ROD', 'rodilla': 'SR-ROD-TEST',
+  'precios': 'SR-PRE', 'proceso': 'SR-PROC', 'preguntas': 'SR-FAQ', 'sobre': 'SR-SOB',
+  'que-es-seravena': 'SR-QUE', 'dr-jose-david-puerta-rojas': 'SR-DRP', 'contacto': 'SR-CON',
+  'profesionales': 'SR-PRO', 'guia-lipedema-medicos': 'SR-PRO-GUIA',
+  'ig': 'SR-IG', 'doctoralia': 'SR-DOC', 'opinion-doctoralia': 'SR-DOC', 'aliados': 'SR-ALI'
+};
+// El código va también en el portal de aliados (citas de pacientes); no en el cotizador, la reseña, el equipo ni las alianzas entre clínicas.
+const svSinCodigo = /^(cotizador|resena|alianza-cali|alianza-cali-plan)$/.test(svArchivo) || /\/(equipo|admin)\//.test(location.pathname);
+function svCodigo() {
+  if (svEnBlog) {
+    if (!svArticulo) return 'SR-BLOG';
+    return { lipedema: 'SR-LIP-BLOG', venas: 'SR-VAR-BLOG', peso: 'SR-OBE-BLOG', medicos: 'SR-PRO-BLOG' }[svTema()] || 'SR-BLOG';
+  }
+  return SV_CODIGOS[svArchivo] || 'SR-WEB';
+}
+function svCodigoWa(a) {
+  if (svSinCodigo || !a || !/wa\.me\/\d/.test(a.getAttribute('href') || '')) return;
+  const actual = svTextoWa(a);
+  const base = actual.replace(/\s*\(ref\. [A-Z0-9-]+\)\s*$/, '');
+  const nuevo = (base || 'Hola Seravena') + ' (ref. ' + svCodigo() + ')';
+  if (nuevo !== actual) svPonTextoWa(a, nuevo);
+}
+function svCodigoEnTodos() { $$('a[href*="wa.me/"]').forEach(svCodigoWa); }
+if (!svSinCodigo) {
+  svCodigoEnTodos();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', svCodigoEnTodos);
+  window.addEventListener('load', svCodigoEnTodos);
+}
+
+/* ============================================================
    MICROSOFT CLARITY — mapas de calor y grabaciones (toda la web)
    ------------------------------------------------------------
    Proyecto "Seravena" en clarity.microsoft.com (gratis, sin límite).
@@ -766,6 +811,7 @@ if (CLARITY_ID && !ES_LOCAL) {
     if (href.indexOf('wa.me') > -1 || href.indexOf('api.whatsapp') > -1) {
       svContextoWa(a);                 // mensaje con la página o el artículo (si era el genérico)
       if (deAnuncio) saludoAnuncio(a);
+      svCodigoWa(a);                   // código de la página al final: (ref. SR-XXX)
       track('clic_whatsapp', { boton: label, pagina: location.pathname });
       track('generate_lead', { metodo: 'whatsapp', pagina: location.pathname });
       trackAdsConversion();
