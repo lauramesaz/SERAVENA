@@ -1,6 +1,32 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-14",
   "propuestas": [
+    {
+      "id": "2026-W51-1",
+      "fecha": "2026-12-14",
+      "titulo": "insuficiencia-venosa.html se quedó fuera del patrón que ya llegó a sus 4 páginas hermanas: nombrar al Dr. Puerta Rojas, añadir la pregunta 'dónde...Medellín' y arreglar su FAQ, que no coincide con el FAQPage",
+      "categoria": "Técnico",
+      "que": "En `insuficiencia-venosa.html`: (1) Añadir, en el cuerpo visible (por ejemplo junto al párrafo 'Plan a tu medida' o en una nueva frase de apertura), una mención con enlace al <a href=\"dr-jose-david-puerta-rojas\">Dr. José David Puerta Rojas</a>, igual a como ya aparece en `vascular.html` (línea 337), `varices-medellin.html` (línea 384), `escleroterapia-medellin.html` (línea 367) y `eco-doppler-venoso-medellin.html` (línea 366). (2) Añadir una pregunta frecuente nueva, igual en el `qa-card` visible (cerca de la línea 436) y en el JSON-LD `FAQPage` (cerca de la línea 83), del tipo '¿Dónde tratan la insuficiencia venosa en Medellín?', con la dirección completa (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316, El Poblado), el nombre del médico y el WhatsApp — el mismo patrón `_faq29` que ya tienen sus 4 páginas hermanas. (3) Corregir las 6 preguntas de las 10 que hoy NO coinciden palabra por palabra entre el `qa-card` visible (líneas 427-436) y el JSON-LD `FAQPage` (líneas 75-82): por ejemplo el `qa-card` dice '¿Necesito cirugía u hospitalización?' y el JSON-LD dice '¿El tratamiento requiere cirugía u hospitalización?'; o el `qa-card` dice '¿Es seguro?' y el JSON-LD dice '¿El tratamiento de várices es seguro?'. Hay que elegir una sola redacción por pregunta (y por respuesta, que también difiere en varios casos) y dejarla idéntica en los dos sitios, como exige el manual.",
+      "porque": "Comprobé hoy con grep, pregunta por pregunta, las 5 páginas vasculares: `vascular.html`, `varices-medellin.html`, `escleroterapia-medellin.html` y `eco-doppler-venoso-medellin.html` ya mencionan y enlazan al Dr. José David Puerta Rojas en el cuerpo visible (confirmado en las líneas citadas arriba) y las 4 tienen una pregunta frecuente '¿Dónde...Medellín?' con dirección completa, médico y WhatsApp (patrón `_faq29`, añadido en algún momento de las últimas semanas sin que quedara registrado en ninguna propuesta). `insuficiencia-venosa.html` —la página construida para 'insuficiencia venosa Medellín', una de las 5 búsquedas objetivo de la misión— tiene CERO menciones del médico y CERO preguntas con ese patrón: se quedó atrás cuando sus hermanas avanzaron. Además, comparando con un script sus 10 preguntas del JSON-LD `FAQPage` contra las 10 del `qa-card` visible, 6 no coinciden palabra por palabra ni en la pregunta ni, en varios casos, en la respuesta (ejemplos en el campo `que`); el manual (`_agente-blog/INSTRUCCIONES.md`, §3) exige que FAQ visible y `FAQPage` sean literalmente iguales 'palabra por palabra', justo lo que hace que Google muestre las preguntas desplegables bajo el resultado. Hoy esa página corre el riesgo de perder ese espacio en pantalla en el buscador, en la única de las 5 páginas donde ningún otro `qa-card` del sitio tiene este problema (comprobé las otras 4: coinciden).",
+      "esfuerzo": "bajo",
+      "impacto": "alto",
+      "quien": "Claude",
+      "como_se_mide": "Comprobación directa en el código: que `insuficiencia-venosa.html` mencione y enlace al Dr. Puerta Rojas (hoy, cero veces), que tenga la pregunta '¿Dónde...Medellín?' con el patrón `_faq29` (hoy no existe) y que sus 10 preguntas del `qa-card` coincidan palabra por palabra con las 10 del `FAQPage` (hoy, 6 no coinciden). El Google Rich Results Test debe reconocer el `FAQPage` sin errores. Si Search Console sigue conectado, revisar en 4-8 semanas si sube la posición o las impresiones de 'insuficiencia venosa Medellín'.",
+      "estado": "propuesta"
+    },
+    {
+      "id": "2026-W51-2",
+      "fecha": "2026-12-14",
+      "titulo": "Enlazar las opiniones de Doctoralia del Dr. Puerta Rojas desde las 4 páginas vasculares que ya lo mencionan, igual al enlace que Laura añadió ayer en lipedema.html",
+      "categoria": "Local",
+      "que": "En `vascular.html` (línea 337), `varices-medellin.html` (línea 384), `escleroterapia-medellin.html` (línea 367) y `eco-doppler-venoso-medellin.html` (línea 366) —el primer párrafo de cada página donde ya se menciona y enlaza al Dr. José David Puerta Rojas— añadir, justo después del enlace a su perfil (`dr-jose-david-puerta-rojas`), el mismo paréntesis que Laura agregó ayer (13-dic-2026) en `lipedema.html` (commit `922cfcd`): `(<a href=\"https://www.doctoralia.co/perfil/jose-david-puerta-rojas\" target=\"_blank\" rel=\"noopener\">ver su perfil y opiniones en Doctoralia</a>)`. No se toca nada más de esas páginas.",
+      "porque": "Laura hizo justo este cambio ayer en `lipedema.html` (verifiqué el commit `922cfcd` con `git show`), con un atajo nuevo (`opinion-doctoralia.html`) pensado para los mensajes de WhatsApp a pacientes que pide reseñas en Doctoralia. Confirmé con grep que ninguna de las otras 4 páginas vasculares tiene ese mismo enlace, aunque las 4 ya mencionan al médico. Las 5 búsquedas objetivo de la misión están dominadas por perfiles individuales de médicos en Doctoralia (confirmé de nuevo hoy: Bernardo León Upegui Osorio, David Rodríguez Ramos, Santiago Restrepo Giraldo, entre otros), y el propio registro semanal del agente relacionista (`_agente-blog/registro-relaciones.md`) anota, semana tras semana desde hace más de 8, que el perfil de Doctoralia del Dr. Puerta Rojas 'sigue sin ninguna reseña' ('Pronto se publicarán opiniones'). Su ficha dice literalmente que atiende 'várices e insuficiencia venosa' además de lipedema, así que las visitas a estas 4 páginas vasculares son tan buena oportunidad de pedir una reseña como las de lipedema. No es una propuesta de contenido nuevo: reutiliza, palabra por palabra, el enlace que la propia Laura ya decidió usar ayer.",
+      "esfuerzo": "bajo",
+      "impacto": "medio",
+      "quien": "Claude",
+      "como_se_mide": "Comprobación directa: que las 4 páginas enlacen a `doctoralia.co/perfil/jose-david-puerta-rojas` (hoy, cero). A las 4-8 semanas, si Laura revisa su ficha de Doctoralia, ver si el número de reseñas subió de 0 (dato del último registro del relacionista) a alguna.",
+      "estado": "propuesta"
+    },
     {
       "id": "2026-W50-1",
       "fecha": "2026-12-07",
@@ -116,7 +142,9 @@
       "impacto": "alto",
       "quien": "Claude",
       "como_se_mide": "A las 4-6 semanas, en Search Console (filtro Colombia), comprobar si `/escleroterapia-medellin` consolida posición para 'escleroterapia en Medellín' (mejora desde compartir la búsqueda con `/insuficiencia-venosa` en 5/32 y 68/69) y si `/insuficiencia-venosa` empieza a recibir impresiones por su propia búsqueda, 'insuficiencia venosa Medellín', en vez de por escleroterapia. Comprobación inmediata, sin esperar datos: que `insuficiencia-venosa.html` enlace a `escleroterapia-medellin.html` donde menciona escleroterapia (hoy, cero enlaces).",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-14",
+      "nota_caducidad": "Avance parcial: comprobé hoy que el paso 'Plan a tu medida' (línea 329) ya enlaza a `escleroterapia-medellin` al mencionar la escleroterapia —esa parte quedó hecha, sin que nadie la marcara—, pero la pregunta frecuente '¿Cuánto cuesta el tratamiento?' (línea 436 del `qa-card`, línea 82 del `FAQPage`) sigue dando precios de escleroterapia/espuma/endoláser sin ningún enlace, y la meta `keywords` (línea 20) sigue incluyendo 'escleroterapia' entre las 5 búsquedas objetivo. Lleva 35 días en `propuesta` sin aprobarse del todo; caduca el plazo de repetirla, no la idea: quedan esos dos puntos."
     },
     {
       "id": "2026-W46-2",
@@ -129,7 +157,9 @@
       "impacto": "medio",
       "quien": "Claude",
       "como_se_mide": "Que el JSON-LD de las páginas pase el Google Rich Results Test mostrando el campo `priceRange` (hoy el validador no muestra ninguno). No se puede aislar un efecto propio sobre el ranking: es la misma corrección de consistencia de datos estructurados que `geo` (W38-2) y `availableService` (W39-1), ya hechas en el sitio.",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-14",
+      "nota_caducidad": "Sin avance: confirmé hoy con grep en todo el repositorio que el campo `priceRange` sigue sin aparecer en ningún archivo `.html` del sitio. Lleva 35 días en `propuesta` sin aprobarse ni implementarse; caduca el plazo de repetirla, no la idea: sigue teniendo sentido tal cual está escrita."
     },
     {
       "id": "2026-W45-1",

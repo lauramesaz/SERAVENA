@@ -406,6 +406,39 @@ Las propuestas vivas están en `../admin/propuestas.json` y se leen en
   en la búsqueda de hoy para 'flebólogo Medellín' varios perfiles de la competencia en Doctoralia sí publican
   de qué universidad egresó el médico — de ahí salió W49-2, que deja claro que los datos reales los aporta
   Laura, sin inventar ninguno. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
+- **2026-12-14 · 2 propuestas nuevas (W51-1, W51-2) + 2 propuestas caducadas (W46-1, W46-2).** Repetí las 5
+  búsquedas objetivo en Google: Seravena sigue sin aparecer en ninguna; panorama igual a semanas anteriores
+  (Doctoralia domina las 5 con perfiles individuales de médicos en El Poblado o El Tesoro —hoy aparecieron,
+  entre otros, Bernardo León Upegui Osorio, David Rodríguez Ramos y Santiago Restrepo Giraldo, todos con
+  flebología/escleroterapia entre sus áreas—, y Centrolab para eco doppler venoso); no encontré un competidor
+  nuevo que no hubiera visto ya en semanas anteriores. Antes de proponer comprobé en el código el estado de
+  las 10 propuestas pendientes (W46-1 insuficiencia-venosa.html cediéndole posición a escleroterapia, W46-2
+  priceRange, W47-1 aggregateRating, W47-2 horario/openingHours, W48-1 pregunta 'flebólogo' en el FAQ, W48-2
+  'médico vascular Medellín', W49-1 Search Console/.html duplicado, W49-2 credenciales del Dr. Puerta Rojas,
+  W50-1 test-varices, W50-2 video eco doppler): ninguna completa, pero dos con hallazgos que anoto aquí sin
+  que cuenten como propuesta nueva. W48-2 (pedía juntar 'médico vascular' y 'Medellín' en la meta description
+  y en una pregunta existente de `vascular.html`): comprobé que apareció una pregunta frecuente NUEVA
+  ('¿Dónde hay un médico vascular en Medellín?', con la frase exacta) y un H2 nuevo ('¿Dónde consultar a un
+  médico vascular en Medellín?'), distintos de lo que pedía la propuesta pero que logran lo mismo; la meta
+  description, eso sí, sigue sin la frase. W46-1 avanzó a medias: el paso 'Plan a tu medida' de
+  `insuficiencia-venosa.html` ya enlaza a `escleroterapia-medellin` (antes no), pero la pregunta de precios y
+  la meta `keywords` siguen igual. W46-1 y W46-2 llevan 35 días en `propuesta` (más de un mes), así que las
+  marqué `caducada` con una nota cada una; ambas siguen teniendo sentido, solo caduca el plazo de repetirlas.
+  Buscando huecos nuevos, pregunta por pregunta con un script, encontré algo que no esperaba: desde hace
+  semanas (sin que quedara registrado en ninguna propuesta ni aviso), `vascular.html`, `varices-medellin.html`,
+  `escleroterapia-medellin.html` y `eco-doppler-venoso-medellin.html` ya mencionan y enlazan al Dr. José David
+  Puerta Rojas en el cuerpo y ya tienen una pregunta frecuente '¿Dónde...Medellín?' con dirección completa,
+  médico y WhatsApp (patrón `_faq29`) — pero `insuficiencia-venosa.html`, la página de una de las 5 búsquedas
+  objetivo, se quedó con CERO menciones del médico y CERO preguntas de ese patrón. Comparando además, pregunta
+  por pregunta, sus 10 FAQ visibles contra las 10 del JSON-LD `FAQPage`, 6 no coinciden palabra por palabra
+  (ni la pregunta ni, en varios casos, la respuesta) — comprobé que ninguna otra de las 5 páginas vasculares
+  tiene ese problema. De ahí salió W51-1, que junta los tres arreglos de esa sola página. Por separado,
+  revisando el commit de ayer (13-dic, `922cfcd`, de la propia Laura) vi que añadió a `lipedema.html` un
+  enlace a las opiniones de Doctoralia del Dr. Puerta Rojas junto a su nombre, con un atajo nuevo
+  (`opinion-doctoralia.html`) para pedirlas por WhatsApp; confirmé con grep que las otras 4 páginas vasculares,
+  que ya lo mencionan, no tienen ese mismo enlace, y que el registro del agente relacionista lleva más de 8
+  semanas anotando que su perfil de Doctoralia sigue sin ninguna reseña. De ahí salió W51-2, que solo replica
+  el enlace que Laura ya decidió usar. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
 - **2026-12-07 · 2 propuestas nuevas (W50-1, W50-2) + 2 propuestas caducadas (W45-1, W45-2).** Repetí las 5
   búsquedas objetivo en Google: Seravena sigue sin aparecer en ninguna; panorama igual a semanas anteriores
   (dominan Doctoralia y Centrolab, con perfiles individuales de cirujanos vasculares/flebólogos en Medellín
