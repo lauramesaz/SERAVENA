@@ -7,6 +7,7 @@ Qué hace en cada blog/<slug>.html que sea un artículo (los que solo redirigen 
   2. Inserta UN llamado a mitad del artículo (aside.post-cta), después de la segunda sección H2.
   3. Cambia el cierre (section.cta) por el que corresponde al tema. Lipedema lleva además
      "Ver precio del tratamiento" (/precio-lipedema-medellin) y venas "Ver precios de várices" (/precios).
+     Si el cierre lleva data-cierre="propio" (páginas de dinero con cierre hecho a mano), no se toca.
      Si aquí se cambian los botones de un tema, al volver a correrlo se actualizan en todos los artículos.
 Se puede correr las veces que haga falta: lo que ya está hecho no se repite.
 
@@ -157,7 +158,9 @@ def procesar(ruta):
         else:
             hecho.append('SIN-LUGAR-PARA-EL-LLAMADO')
 
-    c = re.search(r'<section class="cta">.*?</section>', html, re.S)
+    c = re.search(r'<section class="cta"[^>]*>.*?</section>', html, re.S)
+    if c and 'data-cierre="propio"' in c.group(0):
+        c = None                                      # cierre hecho a mano (páginas de dinero): no se toca
     if c:
         t = TEMAS[tema]
         sec = c.group(0)

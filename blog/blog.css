@@ -214,6 +214,7 @@
   color: var(--muted);
 }
 .post-meta strong { color: var(--chocolate); font-weight: 600; }
+.post-meta { flex-wrap: wrap; row-gap: .35rem; }   /* con «Actualizado el…» no se apretuja en el celular */
 
 .post-cover {
   width: 100%;
@@ -401,3 +402,28 @@
 /* tablas de los artículos: no se salen en el celular */
 .post-table-wrap{overflow-x:auto;max-width:100%}
 .post-table{border-collapse:collapse;min-width:100%}
+
+/* Llamado a la valoración arriba del artículo (páginas de dinero del blog, 15-dic-2026):
+   va justo después del post-lead para que se vea en la primera pantalla del celular. */
+.post-cta-arriba { margin: 1.4rem 0 0; }
+.post-cta-arriba p { margin: 0 0 .9rem; font-size: .98rem; line-height: 1.55; color: var(--pardo); }
+.post-cta-arriba p strong { color: var(--chocolate); }
+.post-cta-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.post-cta-acciones .btn { padding: 13px 24px; }
+.post-cta-link { font-weight: 600; font-size: .95rem; color: var(--chocolate); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px) {
+  .post-cta-acciones .btn { width: 100%; }
+  /* el lead un poco más compacto para que el botón quepa en la primera pantalla */
+  .post-head:has(.post-cta-arriba) .post-lead { font-size: 1.06rem; line-height: 1.55; }
+}
+
+/* Tabla que en el celular se vuelve tarjetas: cada fila es un bloque con su etiqueta (data-label) */
+@media (max-width: 640px) {
+  .post-table-tarjetas, .post-table-tarjetas caption, .post-table-tarjetas tbody,
+  .post-table-tarjetas tr, .post-table-tarjetas th, .post-table-tarjetas td { display: block; width: 100%; }
+  .post-table-tarjetas thead { display: none; }
+  .post-table-tarjetas tr { border: 1px solid var(--arena-deep); border-radius: var(--radius-md); overflow: hidden; margin-bottom: .85rem; }
+  .post-body .post-table.post-table-tarjetas th[scope="row"] { min-width: 0; border: 0; }
+  .post-body .post-table.post-table-tarjetas td { border: 0; border-top: 1px solid var(--arena-deep); }
+  .post-table-tarjetas td::before { content: attr(data-label); display: block; margin-bottom: .2rem; font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--camel-on-light); }
+}
