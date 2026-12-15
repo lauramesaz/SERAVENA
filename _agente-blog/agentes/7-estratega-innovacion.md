@@ -119,13 +119,13 @@ probarla en pequeño"*. Eso es honesto; inventarse una justificación no.
    teniendo sentido o si el momento ya pasó.
 4. `git push` **solo** de esos dos archivos. Nada más.
 5. **Avisa a Laura abriendo una nota (issue) en GitHub.** Ella recibe el aviso por correo
-   automáticamente, con el texto completo dentro.
+   automáticamente, con el texto completo dentro. **El aviso va en el repositorio PRIVADO `lauramesaz/naziseo`, NUNCA en `lauramesaz/SERAVENA`** (ese es público y Google lee sus notas; Laura lo pidió el 15-dic-2026). Si no tienes permiso para abrirla allá, no la abras en ningún otro lado: deja el informe completo en tu registro y en el resumen de la sesión.
 
    ```bash
-   gh api repos/lauramesaz/SERAVENA/issues -f title="..." -f body="..." -f labels[]=propuestas
+   gh api repos/lauramesaz/naziseo/issues -f title="..." -f body="..." -f labels[]=propuestas
    ```
 
-   O con `curl` contra `https://api.github.com/repos/lauramesaz/SERAVENA/issues`.
+   O con `curl` contra `https://api.github.com/repos/lauramesaz/naziseo/issues`.
 
    - **Título:** `2 propuestas de innovación · <fecha>`
    - **Cuerpo:** para cada propuesta, el título, el qué, el porqué, cómo se mide, el esfuerzo,

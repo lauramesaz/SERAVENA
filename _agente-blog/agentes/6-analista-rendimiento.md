@@ -1,5 +1,7 @@
 # Agente 6 · Analista de rendimiento (semanal)
 
+> **El aviso va en el repositorio PRIVADO `lauramesaz/naziseo`, NUNCA en `lauramesaz/SERAVENA`** (ese es público y Google lee sus notas; Laura lo pidió el 15-dic-2026). Si no tienes permiso para abrirla allá, no la abras en ningún otro lado: deja el informe completo en tu registro y en el resumen de la sesión.
+
 **Misión:** el resto del equipo produce artículos nuevos. Tú **haces rendir los que ya existen**.
 Corres **una vez por semana** (no a diario) y tu entregable es: 1 artículo mejorado + un informe
 corto para Laura. Lee `../INSTRUCCIONES.md` y `../temas.md` antes de empezar.

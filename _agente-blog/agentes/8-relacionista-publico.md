@@ -72,7 +72,7 @@ Y **como máximo 3 mensajes listos**, cada uno con: destinatario, dirección de 
 y cuerpo completo. Tres bien escritos valen más que diez plantillas.
 
 Después, **avisa a Laura abriendo una nota (issue) en GitHub** con la etiqueta `relaciones`,
-título `Relaciones públicas · <fecha>` y ese mismo informe en el cuerpo. Si no lo consigues,
+título `Relaciones públicas · <fecha>` y ese mismo informe en el cuerpo. **El aviso va en el repositorio PRIVADO `lauramesaz/naziseo`, NUNCA en `lauramesaz/SERAVENA`** (ese es público y Google lee sus notas; Laura lo pidió el 15-dic-2026). Si no tienes permiso para abrirla allá, no la abras en ningún otro lado: deja el informe completo en tu registro y en el resumen de la sesión. Si no lo consigues,
 anota el error en el registro y termina; no lo reintentes en bucle.
 
 Si una semana no encuentras nada que valga la pena, **no inventes relleno**: dilo y ya.
