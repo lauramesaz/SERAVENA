@@ -1,6 +1,6 @@
 # Seravena · versión completa para asistentes de IA
 
-> Seravena es una clínica en Medellín (Colombia) especializada en lipedema y salud vascular. Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt. Qué es Seravena, en una página: https://www.clinicaseravena.com/que-es-seravena
+> Seravena es una clínica de várices, lipedema y salud vascular en Medellín (Colombia). Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt. Qué es Seravena, en una página: https://www.clinicaseravena.com/que-es-seravena
 
 ## Datos de la entidad
 
@@ -87,9 +87,9 @@ En corto (¿Dónde tratan el lipedema en Medellín?): En Seravena, una clínica 
 ## Precio del tratamiento de lipedema en Medellín
 
 URL: https://www.clinicaseravena.com/precio-lipedema-medellin
-Resumen: El programa de lipedema de Seravena, en Medellín, cuesta alrededor de $9.000.000 por 3 meses y se paga por partes. Qué incluye y cómo se paga.
+Resumen: El programa de lipedema de Seravena, en Medellín, cuesta desde $7.000.000 por 3 meses y se paga por partes. Qué incluye y cómo se paga.
 
-- ¿Cuánto cuesta el tratamiento de lipedema en Medellín? En Seravena, el programa de manejo de lipedema dura 3 meses y cuesta alrededor de $9.000.000. Incluye medicina interna vascular, eco doppler, nutrición, deporte, psicología, seguimiento semanal, aparatología, drenaje linfático y medias de compresión. El valor exacto lo define el médico en tu valoración.
+- ¿Cuánto cuesta el tratamiento de lipedema en Medellín? En Seravena, el programa de manejo de lipedema dura 3 meses y cuesta desde $7.000.000. Incluye medicina interna vascular, eco doppler, nutrición, deporte, psicología, seguimiento semanal, aparatología, drenaje linfático y medias de compresión. El valor exacto lo define el médico en tu valoración.
 - ¿Por qué no me dan el precio exacto por WhatsApp? Porque cada caso es distinto: el plan depende de lo que el médico encuentre en tu valoración. Por eso aquí te damos precios de referencia y, después de valorarte, te entregamos el plan por escrito con su costo exacto.
 - ¿Puedo empezar con la prima de diciembre? Sí. Empiezas con el valor inicial, por lo general la mitad, y pagas el resto en los meses siguientes, sin pasar de 3 meses. Por transferencia no hay recargo.
 - ¿Cuánto cuesta la valoración? Te contamos el valor por WhatsApp antes de agendar, y la cita se aparta con un abono. Después de valorarte, el médico te entrega el plan por escrito con su costo exacto.
@@ -112,7 +112,7 @@ URL: https://www.clinicaseravena.com/lipedema-colombia
 Resumen: Dónde tratan el lipedema en Colombia, cuánto cuesta el manejo médico, EPS o particular, y las comunidades y guías serias para orientarte. Enlaces verificados.
 
 - ¿Dónde tratan el lipedema en Colombia? No existe un listado oficial. En las ciudades grandes hay profesionales que lo conocen: médicos y cirujanos vasculares para el diagnóstico y el manejo médico, y cirujanos plásticos cuando se habla de cirugía. La comunidad Lipedema Colombia tiene un directorio por ciudad. Antes de agendar, revisa al profesional en ReTHUS y a la sede en el REPS, como explicamos más arriba. En Medellín, en Seravena hacemos manejo médico del lipedema, sin cirugía: mira cómo es nuestra clínica de lipedema.
-- ¿Cuánto cuesta tratar el lipedema? No hay una tarifa única en el país: cambia según la ciudad, el profesional y si el plan es médico o quirúrgico. Para que tengas una referencia real, en Seravena el programa de manejo de 3 meses cuesta alrededor de $9.000.000 y se paga por partes. El detalle está en precio del tratamiento de lipedema en Medellín.
+- ¿Cuánto cuesta tratar el lipedema? No hay una tarifa única en el país: cambia según la ciudad, el profesional y si el plan es médico o quirúrgico. Para que tengas una referencia real, en Seravena el programa de manejo de 3 meses cuesta desde $7.000.000 y se paga por partes. El detalle está en precio del tratamiento de lipedema en Medellín.
 - ¿Puedo ir a Seravena si no vivo en Medellín? Sí. La valoración es presencial, en El Poblado, porque el lipedema se diagnostica examinando las piernas. Escríbenos antes por WhatsApp, cuéntanos desde qué ciudad vienes y cuadramos la cita con tiempo.
 - ¿La EPS cubre el tratamiento del lipedema? Depende de tu EPS, de tu plan y de tu caso, así que lo mejor es preguntarlo directamente. En Seravena atendemos solo de forma particular: no trabajamos con EPS ni con medicina prepagada, y no necesitas remisión.
 
@@ -131,10 +131,24 @@ En corto (¿Dónde consultar a un médico vascular en Medellín?): En Seravena, 
 - ¿Necesito un cirujano vascular o un médico vascular? Para saber qué pasa en tus venas, el primer paso es el mismo: una valoración con eco doppler. En Seravena la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, que se dedica al diagnóstico y al manejo de las enfermedades de las venas. Si tu caso necesita una cirugía, te lo decimos con claridad. Conoce al Dr. Puerta.
 - ¿Dónde hay un médico vascular en Medellín? En Seravena, en El Poblado, atiende el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Se dedica al diagnóstico y al manejo de las enfermedades de las venas y del lipedema, y apoya cada valoración en el eco doppler venoso. Consulta en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316. Agendas por WhatsApp, sin remisión.
 
+## Clínica de várices en Medellín
+
+URL: https://www.clinicaseravena.com/clinica-varices-medellin
+Resumen: ¿Dónde tratar las várices en Medellín? En Seravena, El Poblado, te valora un médico vascular, mira tus venas por dentro con ecografía y te explica cada opción.
+En corto (¿Dónde tratar las várices en Medellín?): En Seravena, una clínica de várices y salud vascular en El Poblado, Medellín (Torre Médica Salud Vegas, consultorio 1316). Te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Antes de proponerte algo, mira tus venas por dentro con ecografía; con eso elige contigo el tratamiento, que es ambulatorio: escleroterapia, espuma o láser por dentro de la vena. Atención particular, sin remisión.
+
+- ¿Dónde tratan las várices en Medellín? En Seravena, una clínica de várices y salud vascular en El Poblado: Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316. Te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, que mira tus venas por dentro con ecografía antes de decidir. Atención particular, sin remisión. Agendas por WhatsApp al +57 305 208 8204.
+- ¿Qué clínica de várices me recomiendan en Medellín? No hay un ranking oficial de clínicas de várices. Más que un nombre, revisa cómo trabaja: que te examine un médico, que mire tus venas por dentro con ecografía antes de proponerte algo, que te explique todas las opciones con sus riesgos, que no te prometa que las várices no volverán, que te dé los costos por escrito y que haga seguimiento. Seravena, en El Poblado, trabaja así.
+- ¿Qué médico trata las várices en Seravena? El Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. Hace la valoración, mira tus venas con ecografía y define contigo el plan.
+- ¿Qué tratamientos de várices hay en Seravena? Escleroterapia para arañitas y várices pequeñas, escleroterapia con espuma y láser endovenoso para venas más grandes, y medias de compresión cuando hacen falta. Todos son ambulatorios. Cuál te corresponde se decide después de mirar tus venas por dentro con ecografía.
+- ¿Cuánto cuesta la valoración de várices en Seravena? La valoración con el médico vascular cuesta $300.000 e incluye la ecografía de tus venas. Ese valor se abona a tu tratamiento si decides hacerlo con nosotros. Los precios de referencia de cada tratamiento están en la página de precios.
+- ¿Necesito remisión o EPS para consultar por várices? No necesitas remisión. Seravena atiende de forma particular, sin convenio con EPS ni prepagada: escribes por WhatsApp y te damos la cita. Si ya tienes estudios de tus venas, tráelos.
+- ¿Las várices pueden volver después del tratamiento? Pueden salir várices nuevas después del tratamiento, y a veces hace falta más de una sesión. Por eso en la valoración te explicamos qué es razonable esperar en tu caso y hacemos seguimiento.
+
 ## Tratamiento de várices en Medellín
 
 URL: https://www.clinicaseravena.com/varices-medellin
-Resumen: Tratamiento de várices en Medellín sin cirugía: escleroterapia y procedimientos ambulatorios, con eco doppler venoso en cada valoración. Estamos en El Poblado.
+Resumen: Várices en Medellín sin cirugía. Tu valoración cuesta $300.000 con el eco doppler incluido y se abona a tu tratamiento. Escleroterapia desde $300.000 por sesión. El Poblado.
 En corto (¿Dónde tratan las várices sin cirugía en Medellín?): En Seravena, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). Primero te valora el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, con eco doppler venoso. Con ese resultado se elige el tratamiento, mínimamente invasivo y ambulatorio: escleroterapia, espuma o endoláser. Atención particular, sin remisión.
 
 - ¿Cuántas sesiones necesito para tratar mis várices? Depende de cuántas venas haya y de su tamaño. En la escleroterapia es habitual necesitar más de una sesión, y el resultado se nota de forma progresiva en las semanas siguientes. Los procedimientos endovenosos suelen tratar la vena principal en una sola sesión. El número se define en la valoración, después del eco doppler.
@@ -152,7 +166,7 @@ En corto (¿Dónde tratan las várices sin cirugía en Medellín?): En Seravena,
 ## Escleroterapia en Medellín
 
 URL: https://www.clinicaseravena.com/escleroterapia-medellin
-Resumen: Escleroterapia en Medellín desde $300.000 por sesión, para arañitas y várices pequeñas. Cómo es, cuidados, cuándo no sirve y valoración con eco doppler.
+Resumen: Escleroterapia en Medellín desde $300.000 por sesión. Antes, una valoración con eco doppler incluido de $300.000 que se abona a tu tratamiento. Cómo es, cuidados y cuándo no sirve.
 En corto (¿Dónde me hago la escleroterapia en Medellín?): En Seravena, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). La escleroterapia es un tratamiento ambulatorio para arañitas y várices pequeñas o medianas. Antes, el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, te valora con eco doppler venoso para confirmar que es la opción indicada. Cuesta desde $300.000 por sesión.
 
 - ¿Qué es la escleroterapia y cómo funciona? Consiste en aplicar, con una aguja muy fina, una solución dentro de la vena que ya no funciona bien. Esa solución irrita su pared interna y hace que se cierre; con el paso de las semanas el cuerpo la reabsorbe y la sangre se redirige hacia venas sanas cercanas. No es un procedimiento nuevo ni experimental: se usa desde hace décadas.
@@ -170,7 +184,7 @@ En corto (¿Dónde me hago la escleroterapia en Medellín?): En Seravena, en El 
 ## Eco doppler venoso en Medellín
 
 URL: https://www.clinicaseravena.com/eco-doppler-venoso-medellin
-Resumen: Eco doppler venoso (ecografía doppler de las venas de las piernas) en El Poblado, Medellín. No duele y no pide ayuno ni remisión. Agenda por WhatsApp.
+Resumen: Eco doppler venoso en El Poblado, Medellín, incluido en tu valoración vascular de $300.000, que se abona a tu tratamiento. No duele y no pide ayuno ni remisión.
 En corto (¿Dónde me hago un eco doppler venoso en Medellín?): En Seravena, en El Poblado, Medellín (Calle 2 Sur #46-159, Torre Médica Salud Vegas, consultorio 1316). Es el examen indoloro y sin radiación con el que empieza toda valoración vascular: muestra cómo circula la sangre en tus piernas. La valoración con eco doppler la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular. No necesitas orden médica ni ir en ayunas.
 
 - ¿Qué es un eco doppler venoso? Junta dos técnicas: la ecografía forma una imagen de tus venas con ondas de sonido, y el doppler mide cómo se mueve la sangre dentro de ellas, en qué dirección va y a qué velocidad. En una sola imagen se ve la vena y cómo circula la sangre por dentro.
@@ -178,7 +192,7 @@ En corto (¿Dónde me hago un eco doppler venoso en Medellín?): En Seravena, en
 - ¿Tengo que ir en ayunas o prepararme de alguna forma? No. No necesitas ayuno ni suspender tus medicamentos. Solo conviene llevar ropa cómoda que permita descubrir la pierna con facilidad y traer los exámenes previos relacionados con tus venas, si los tienes.
 - ¿El eco doppler venoso trata las várices? No. Es un estudio diagnóstico, no un tratamiento: no cura las várices ni la insuficiencia venosa. Lo que hace es mostrar qué está pasando dentro de la vena para que el tratamiento, si hace falta, se decida con datos objetivos y no con suposiciones.
 - ¿Me dan los resultados del eco doppler al instante? No siempre. El profesional puede comentarte algunos hallazgos generales al terminar, pero el informe final suele revisarlo el especialista con calma, así que muchas veces los resultados definitivos se conversan contigo en una consulta de seguimiento.
-- ¿Cuánto cuesta el eco doppler venoso en Medellín? Te decimos el valor por WhatsApp antes de agendar, para que llegues sabiendo cuánto es. En Seravena el eco doppler venoso hace parte de la valoración vascular: siempre que es posible, en la misma visita conversamos sobre tus síntomas, te examinamos y hacemos el examen.
+- ¿Cuánto cuesta el eco doppler venoso en Medellín? En Seravena el eco doppler va incluido en la valoración vascular, que cuesta $300.000 y se abona a tu tratamiento. En Seravena el eco doppler venoso hace parte de la valoración vascular: siempre que es posible, en la misma visita conversamos sobre tus síntomas, te examinamos y hacemos el examen.
 - ¿Necesito orden médica para hacerme el eco doppler venoso? No. Atendemos de forma particular y agendas directamente, sin remisión. Si ya tienes una orden que dice "ecografía doppler de vasos venosos de miembros inferiores", es este mismo examen: tráela junto con tus estudios anteriores.
 - ¿Cuánto dura el eco doppler venoso? Depende de cuántos tramos de la vena haya que revisar. Como referencia general, suele tomar entre 30 y 60 minutos. Al terminar sigues tu día normal: no hay reposo.
 - ¿Dónde me hago un eco doppler venoso en Medellín? En Seravena, en la Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. La valoración con eco doppler la hace el Dr. José David Puerta Rojas, médico internista con subespecialidad en medicina vascular, y siempre que es posible integra en la misma visita tus síntomas, el examen físico y el examen. No necesitas orden médica ni ayuno: agendas por WhatsApp al +57 305 208 8204.
@@ -205,11 +219,12 @@ Resumen: Así es tu proceso en Seravena, en Medellín: primera valoración, diag
 ## Precios de referencia
 
 URL: https://www.clinicaseravena.com/precios
-Resumen: Precios de referencia en Seravena, Medellín: programa de lipedema, tratamiento de várices y programa para bajar de peso. Pagas por partes en máximo 3 meses.
+Resumen: Precios de referencia en Seravena, Medellín: valoración con eco doppler incluido $300.000 (se abona al tratamiento), lipedema, várices y programa para bajar de peso. Pagas por partes en máximo 3 meses.
 
-- ¿Cuánto cuesta el tratamiento de lipedema en Seravena? El programa de manejo de lipedema dura 3 meses y cuesta alrededor de 9 millones de pesos. Incluye medicina interna vascular, nutrición, deporte, psicología, seguimiento y lo que el médico indique en tu caso. El valor exacto se define en la valoración.
+- ¿Cuánto cuesta la valoración? La valoración de venas o lipedema cuesta $300.000 e incluye el eco doppler venoso. Ese valor se abona a tu tratamiento. Con lo que encuentre el médico, te entrega el plan por escrito con su costo exacto.
+- ¿Cuánto cuesta el tratamiento de lipedema en Seravena? El programa de manejo de lipedema dura 3 meses y cuesta desde 7 millones de pesos. Incluye medicina interna vascular, nutrición, deporte, psicología, seguimiento y lo que el médico indique en tu caso. El valor exacto se define en la valoración.
 - ¿Cuánto cuesta tratar las várices? Depende de lo que muestre el eco doppler. Como referencia: escleroterapia desde $300.000 por sesión, espuma desde $1.500.000 por pierna y endoláser desde $6.500.000 una pierna. En espuma y endoláser las medias de compresión van incluidas.
-- ¿Cuánto cuesta el programa para bajar de peso? El programa médico de obesidad dura 3 meses y cuesta alrededor de 7,9 millones de pesos, con medicina interna, nutrición, deporte, psicología y 12 semanas de seguimiento.
+- ¿Cuánto cuesta el programa para bajar de peso? El programa médico de obesidad dura 3 meses y cuesta desde 5 millones de pesos, con medicina interna, nutrición, deporte, psicología y 12 semanas de seguimiento.
 - ¿Se puede pagar por partes? Sí. Empiezas con un valor inicial, por lo general la mitad, y el resto lo pagas en pagos mensuales, máximo en 3 meses. Por transferencia no hay recargo; con link de pago o datáfono hay un 5 % adicional.
 - ¿El tratamiento lo cubre la EPS? No. Seravena atiende de forma particular, sin convenio con EPS ni prepagada. A cambio, no necesitas remisión y agendas directamente por WhatsApp.
 - ¿Por qué no me dan el precio exacto por WhatsApp? Porque cada caso es distinto: el plan depende de lo que el médico encuentre en tu valoración. Por eso aquí te damos precios de referencia y, después de valorarte, te entregamos el plan por escrito con su costo exacto.
@@ -224,7 +239,7 @@ En corto (¿Por qué el peso vuelve después de cada dieta?): Porque la obesidad
 - ¿Me van a formular medicamentos para bajar de peso? Solo si el médico lo considera indicado en tu caso, después de valorarte y revisar tus exámenes. Cuando se usan, van con control médico durante el programa. Nunca se formulan por WhatsApp ni sin consulta.
 - ¿Cuántos kilos voy a bajar? No prometemos kilos ni tallas, porque cada cuerpo responde distinto. Lo que sí te damos es un plan claro, medido semana a semana y ajustado por el equipo según cómo vas.
 - ¿El programa lo cubre la EPS? No. Seravena atiende de forma particular, sin convenio con EPS ni prepagada. A cambio, no necesitas remisión: agendas tu valoración directamente por WhatsApp.
-- ¿Se puede pagar por partes? Sí. El programa cuesta alrededor de $7.900.000 y se paga con un valor inicial y el resto en pagos mensuales, máximo en 3 meses. En la valoración te entregamos el plan por escrito con su costo para que decidas con calma.
+- ¿Se puede pagar por partes? Sí. El programa cuesta desde $5.000.000 y se paga con un valor inicial y el resto en pagos mensuales, máximo en 3 meses. En la valoración te entregamos el plan por escrito con su costo para que decidas con calma.
 - ¿Qué pasa cuando terminan los 3 meses? Revisamos contigo cómo te fue y definimos cómo seguir. Muchas pacientes continúan con un plan de mantenimiento para cuidar lo que lograron.
 
 ## Preguntas frecuentes
@@ -232,6 +247,7 @@ En corto (¿Por qué el peso vuelve después de cada dieta?): Porque la obesidad
 URL: https://www.clinicaseravena.com/preguntas
 Resumen: Dudas frecuentes sobre lipedema, várices, eco doppler y tratamientos sin cirugía, resueltas por el equipo médico de Seravena en Medellín.
 
+- ¿Cuánto cuesta la valoración? La valoración de venas o lipedema cuesta $300.000 e incluye el eco doppler venoso. Ese valor se abona a tu tratamiento. Con lo que encuentre el médico, te entrega el plan por escrito con su costo exacto.
 - ¿Cómo sé si tengo lipedema y no solo sobrepeso? El lipedema tiene señales propias: desproporción entre extremidades y torso, dolor al tacto, moretones fáciles y pesadez que no cede con dieta o ejercicio. La valoración clínica especializada lo confirma.
 - ¿El tratamiento siempre es quirúrgico? No. Muchos casos se manejan con terapia conservadora: compresión, manejo del dolor y hábitos. La cirugía se considera solo cuando está indicada y siempre dentro de un plan integral.
 - ¿Qué estudios necesito para la consulta vascular? En la mayoría de casos realizamos un eco doppler venoso. Si ya tienes estudios previos, tráelos: nos ayudan a tener el panorama completo.
@@ -300,7 +316,7 @@ Resumen: Las cifras clave del lipedema y las várices en 2026, cada una con su f
 
 ## Artículos del blog (revisados por el equipo médico de Seravena)
 
-- [Varicectomía: qué es y cómo es la recuperación](https://www.clinicaseravena.com/blog/varicectomia-que-es): La varicectomía agrupa técnicas distintas: de la microflebectomía en consultorio a la cirugía de la safena. En Medellín, así se decide cuál conviene en tu caso.
+- [Varicectomía: qué es y cómo es la recuperación](https://www.clinicaseravena.com/blog/varicectomia-que-es): ¿Qué es la varicectomía? Diferencia entre microflebectomía y cirugía de la safena, cómo es la recuperación y cuál conviene. Valoración en Medellín.
 - [Flebitis en el brazo: por qué aparece y cuándo consultar](https://www.clinicaseravena.com/blog/flebitis-en-el-brazo): Una vena del brazo se pone roja, dura y duele después de un suero: así se nota la flebitis en el brazo. Qué la causa y cuándo consultar, desde Medellín.
 - [¿Venas o várices? Cómo saber si es un problema](https://www.clinicaseravena.com/blog/venas-marcadas-o-varices): ¿Venas o várices? El tamaño, el color y si cambia con el día marcan la diferencia. Guía para distinguirlas en Medellín y saber cuándo consultar.
 - [Exámenes para la circulación de las piernas: cuál pedir](https://www.clinicaseravena.com/blog/examenes-circulacion-piernas): Pesadez, pies fríos o un coágulo: no todos los exámenes para la circulación de las piernas miden lo mismo. Qué pide el médico y cuál se hace en Medellín.
@@ -330,11 +346,11 @@ Resumen: Las cifras clave del lipedema y las várices en 2026, cada una con su f
 - [Cirugía de várices o sin cirugía: cómo decidir](https://www.clinicaseravena.com/blog/varices-cirugia-o-sin-cirugia): Cirugía de várices o sin cirugía: qué mira un especialista vascular en Medellín para decidir, según el tipo de vena y los síntomas. Agenda tu valoración.
 - [Várices y menopausia: qué cambia en esta etapa](https://www.clinicaseravena.com/blog/varices-y-menopausia): En la menopausia, las várices que ya tenías pueden notarse más o aparecer las primeras. Qué dice la evidencia y cómo valorarte en Medellín, Colombia.
 - [Caminar y circulación en las lomas de Medellín](https://www.clinicaseravena.com/blog/caminar-lomas-medellin-circulacion): Caminar y circulación van de la mano al subir las lomas de Medellín, pero bajarlas exige más a tus articulaciones: qué cambia con várices o lipedema.
-- [Piernas hinchadas por calor: alivio en Medellín y de viaje](https://www.clinicaseravena.com/blog/piernas-viaje-tierra-caliente): El calor dilata las venas y el líquido baja a los tobillos. Cómo aliviarlo en Medellín, qué hacer antes y durante un viaje a tierra caliente y cuándo consultar.
+- [Piernas hinchadas por calor: qué hacer en viajes](https://www.clinicaseravena.com/blog/piernas-viaje-tierra-caliente): El calor dilata las venas y el líquido baja a los tobillos. Cómo aliviarlo en Medellín, qué hacer antes y durante un viaje a tierra caliente y cuándo consultar.
 - [Medias de compresión en Colombia: cómo elegirlas](https://www.clinicaseravena.com/blog/medias-compresion-colombia-comprar): Comprar medias de compresión al ojo rara vez funciona. Cómo elegir talla y grado correctos en Colombia, y cuándo confirmarlos en una valoración en Medellín.
 - [Drenaje linfático en Medellín: ¿cuándo sí sirve?](https://www.clinicaseravena.com/blog/drenaje-linfatico-medellin): El drenaje linfático en Medellín ayuda cuando el lipedema tiene componente de líquido, no como servicio suelto de estética. Qué preguntar antes de agendarlo.
 - [Médico vascular o cirujano vascular en Colombia](https://www.clinicaseravena.com/blog/medico-vascular-o-cirujano-colombia): Médico vascular, cirujano vascular, angiólogo o flebólogo: en Colombia casi siempre nombran lo mismo. Qué preguntar antes de tu cita por várices.
-- [Cuánto cuesta tratar várices en Colombia (2026)](https://www.clinicaseravena.com/blog/precio-tratamiento-varices-colombia): Escleroterapia desde $300.000 por sesión, espuma desde $1.500.000 y endoláser desde $6.500.000: precios de referencia y qué mueve el valor final de tu caso.
+- [Cuánto cuesta tratar várices en Colombia (2026)](https://www.clinicaseravena.com/blog/precio-tratamiento-varices-colombia): En Medellín: escleroterapia desde $300.000 por sesión, espuma desde $1.500.000 y endoláser desde $6.500.000. Valoración con eco doppler $300.000, se abona.
 - [Valoración particular de lipedema en Colombia](https://www.clinicaseravena.com/blog/lipedema-valoracion-particular): En Colombia el lipedema tarda años en diagnosticarse porque pocos médicos lo reconocen. En Medellín, Seravena ofrece valoración particular de lipedema.
 - [Várices: ¿por EPS o particular? Lo que cambia](https://www.clinicaseravena.com/blog/varices-eps-o-particular): ¿La cita por EPS para tus várices tarda? Qué cubre la EPS, qué cambia al ir particular y cómo agendar en Medellín sin remisión, con eco doppler si hace falta.
 - [Cómo hablar en familia sobre el lipedema](https://www.clinicaseravena.com/blog/hablar-en-familia-lipedema): Hablar en familia sobre el lipedema es más fácil cuando entienden que no es solo cuestión de peso. Ideas prácticas para esa charla, pensadas desde Medellín.
@@ -350,7 +366,7 @@ Resumen: Las cifras clave del lipedema y las várices en 2026, cada una con su f
 - [Lipedema y embarazo: ¿qué pasa con tus piernas?](https://www.clinicaseravena.com/blog/lipedema-y-embarazo): La mayoría de embarazos con lipedema van bien. Compresión con aval de tu médico, movimiento suave y cero dietas: lo que sí ayuda, con apoyo en Medellín.
 - [Ropa para lipedema en Medellín: qué sí ayuda](https://www.clinicaseravena.com/blog/ropa-comoda-lipedema): Telas que no rozan, cinturas que no aprietan y trucos para el calor de Medellín. Guía práctica del equipo de Seravena para vestir con lipedema sin dolor.
 - [Várices hereditarias: qué papel juega la genética](https://www.clinicaseravena.com/blog/varices-hereditarias-genetica): Si tu mamá o tu papá tuvieron várices, tu riesgo sube, pero no es un destino. Qué pesa la herencia y cuándo hacerte un eco doppler en Medellín.
-- [¿Las pastillas anticonceptivas dan várices?](https://www.clinicaseravena.com/blog/anticonceptivos-y-varices): No hay prueba firme de que los anticonceptivos y várices estén relacionados, pero sí sube el riesgo de trombosis: qué vigilar y cuándo consultar.
+- [¿Las pastillas anticonceptivas dan várices?](https://www.clinicaseravena.com/blog/anticonceptivos-y-varices): ¿Las pastillas anticonceptivas dan várices? No hay prueba firme, pero sí puede subir el riesgo de trombosis. Qué vigilar y cuándo consultar en Medellín.
 - [Flebitis superficial: síntomas y qué hacer](https://www.clinicaseravena.com/blog/flebitis-superficial-sintomas): Una vena dura, roja y dolorosa puede ser flebitis superficial. Sus síntomas, cómo diferenciarla de una trombosis y cuándo consultar pronto en Medellín.
 - [Úlceras venosas en las piernas: causas y cuidados](https://www.clinicaseravena.com/blog/ulceras-venosas-piernas): Una herida sobre el tobillo que no cierra en semanas puede ser una úlcera venosa. Cómo diferenciarla de la arterial o diabética y dónde valorarla en Medellín.
 - [¿El lipedema se cura? Lo que sí puedes hacer desde hoy](https://www.clinicaseravena.com/blog/lipedema-tiene-cura): El lipedema hoy no tiene cura, pero sí manejo: compresión, movimiento, drenaje linfático y, en algunos casos, liposucción. Lo explica un equipo de Medellín.
@@ -376,16 +392,16 @@ Resumen: Las cifras clave del lipedema y las várices en 2026, cada una con su f
 - [Alimentación y circulación de las piernas](https://www.clinicaseravena.com/blog/alimentacion-salud-vascular): La fibra, menos sal y un peso saludable ayudan a tus venas, aunque ningún alimento borra una várice. Qué poner en el plato, explicado desde Medellín.
 - [7 hábitos para mejorar la circulación de piernas](https://www.clinicaseravena.com/blog/habitos-mejorar-circulacion): Costumbres del día, no una rutina de ejercicios: caminar seguido, elevar las piernas, cuidar el calor y la ropa. 7 hábitos para tu circulación en Medellín.
 - [Automasaje para piernas pesadas en casa](https://www.clinicaseravena.com/blog/automasaje-piernas-pesadas): Un automasaje para piernas pesadas, bien hecho, puede ayudarte a sentirlas más livianas en Medellín. Mira la técnica segura y cuándo evitarla.
-- [Lipedema en la menopausia: por qué empeora y qué hacer](https://www.clinicaseravena.com/blog/lipedema-y-menopausia): Con la caída de estrógenos, el lipedema puede notarse más o avanzar. Cómo diferenciarlo de subir de peso en la menopausia y cuándo valorarte en Medellín.
+- [Lipedema en la menopausia: ¿por qué empeora?](https://www.clinicaseravena.com/blog/lipedema-y-menopausia): Con la caída de estrógenos, el lipedema puede notarse más o avanzar. Cómo diferenciarlo de subir de peso en la menopausia y cuándo valorarte en Medellín.
 - [Diagnóstico de lipedema: qué revisa el médico en consulta](https://www.clinicaseravena.com/blog/diagnostico-lipedema): No hay un examen de sangre que confirme el lipedema: el médico lo diagnostica con tu historia y el examen físico, como el signo de Stemmer. Así es la consulta.
 - [Lipedema y ejercicio: qué te sirve y qué te puede doler](https://www.clinicaseravena.com/blog/ejercicio-lipedema): Nadar, aquagym y caminar en plano suelen sentarle mejor al lipedema que correr o saltar. Cómo arrancar sin dolor y a tu ritmo, con guía desde Medellín.
-- [Lipedema vs linfedema: diferencias claras](https://www.clinicaseravena.com/blog/lipedema-vs-linfedema): El lipedema respeta los pies y suele dar Stemmer negativo; el linfedema hincha los dedos y a menudo es asimétrico. Así se distinguen en consulta en Medellín.
+- [Lipedema vs linfedema: diferencias claras](https://www.clinicaseravena.com/blog/lipedema-vs-linfedema): El lipedema respeta los pies y suele dar Stemmer negativo; el linfedema hincha los dedos y puede ser de un solo lado. Así se distinguen en consulta en Medellín.
 - [Dolor por lipedema: causas y manejo conservador](https://www.clinicaseravena.com/blog/dolor-lipedema-manejo): El lipedema duele al tacto y empeora con el calor, las horas de pie y la menstruación. Cómo aliviarlo con compresión y movimiento suave, desde Medellín.
 - [Dieta y lipedema: por qué no basta sola](https://www.clinicaseravena.com/blog/dieta-y-lipedema): Con lipedema, la dieta ayuda con el peso y la inflamación, pero el tejido de piernas y brazos casi no cambia. Qué sí funciona, explicado desde Medellín.
 - [Lipedema o retención de líquidos: señales clave](https://www.clinicaseravena.com/blog/lipedema-o-retencion-liquidos): Si al presionar queda marca, suele ser líquido; si duele al tacto, salen moretones y los pies no se hinchan, puede ser lipedema. Cómo distinguirlos en Medellín.
 - [Etapas del lipedema: cómo evoluciona](https://www.clinicaseravena.com/blog/etapas-del-lipedema): ¿En qué etapa está tu lipedema? De la piel lisa con nódulos a los pliegues firmes: cómo reconocer cada etapa y cuándo pedir valoración en Medellín.
 - [Qué es el lipedema y por qué no es solo obesidad](https://www.clinicaseravena.com/blog/que-es-el-lipedema): El lipedema duele al tacto, respeta manos y pies y casi no cambia con dieta. Así se diferencia de la obesidad y así lo valoramos en Seravena, Medellín.
-- [Manchas oscuras en los tobillos: qué significan](https://www.clinicaseravena.com/blog/manchas-tobillos-causas): Si la piel del tobillo se oscurece poco a poco, puede ser una señal de las venas (dermatitis ocre). Cómo reconocerla y cuándo pedir valoración en Medellín.
+- [Manchas oscuras en los tobillos: qué significan](https://www.clinicaseravena.com/blog/manchas-tobillos-causas): ¿Se te oscurece la piel del tobillo? Puede ser dermatitis ocre, una señal de las venas. Cómo reconocerla y cuándo pedir valoración en Medellín.
 - [Picor en las piernas: cuándo es por circulación](https://www.clinicaseravena.com/blog/picor-piernas-circulacion): Si el picor se concentra cerca del tobillo y empeora al final del día, puede ser de las venas. Cómo distinguirlo de la piel seca y cuándo consultar en Medellín.
 - [¿Duele la escleroterapia? Cómo funciona](https://www.clinicaseravena.com/blog/escleroterapia-que-es): La escleroterapia se siente como un pinchazo breve y cada sesión dura de 15 a 45 minutos. Cómo funciona, cuántas sesiones y qué esperar, desde Medellín.
 - [Trombosis venosa: síntomas y señales de alarma](https://www.clinicaseravena.com/blog/trombosis-venosa-senales): Hinchazón, dolor y calor en una sola pierna pueden ser trombosis: ve a urgencias. Síntomas, factores de riesgo y el eco doppler que la confirma en Medellín.
@@ -407,4 +423,4 @@ Resumen: Las cifras clave del lipedema y las várices en 2026, cada una con su f
 
 - El contenido médico es informativo y no reemplaza una valoración. Seravena no promete curas: hoy el lipedema no tiene cura, se maneja.
 - Los precios son de referencia y el valor final se define en la valoración.
-- Generado el 2026-11-30 a partir de las páginas publicadas.
+- Generado el 2026-12-15 a partir de las páginas publicadas.

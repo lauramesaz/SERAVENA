@@ -33,6 +33,7 @@ PAGES = [
  ('Test de lipedema', 'test-lipedema'),
  ('Lipedema en Colombia', 'lipedema-colombia'),
  ('Salud vascular en Medellín', 'vascular'),
+ ('Clínica de várices en Medellín', 'clinica-varices-medellin'),
  ('Tratamiento de várices en Medellín', 'varices-medellin'),
  ('Escleroterapia en Medellín', 'escleroterapia-medellin'),
  ('Eco doppler venoso en Medellín', 'eco-doppler-venoso-medellin'),
@@ -45,7 +46,7 @@ PAGES = [
 L = []
 L.append('# Seravena · versión completa para asistentes de IA')
 L.append('')
-L.append('> Seravena es una clínica en Medellín (Colombia) especializada en lipedema y salud vascular. Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt. Qué es Seravena, en una página: https://www.clinicaseravena.com/que-es-seravena')
+L.append('> Seravena es una clínica de várices, lipedema y salud vascular en Medellín (Colombia). Todo lo que sigue está copiado de las páginas públicas de https://www.clinicaseravena.com; la ficha corta está en https://www.clinicaseravena.com/llms.txt. Qué es Seravena, en una página: https://www.clinicaseravena.com/que-es-seravena')
 L.append('')
 L.append('## Datos de la entidad')
 L.append('')
