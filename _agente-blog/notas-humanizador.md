@@ -151,3 +151,9 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - **Patrón de consulta inventado (2.ª vez):** "En la consulta de El Poblado la pregunta aparece casi cada semana" (lipedema-vs-linfedema, 11-dic) es la misma familia que "nos ha tocado ver…" (10-dic). Mientras `voz-real.md` esté vacío, ninguna frase dice qué pasa en la consulta, con qué frecuencia preguntan algo ni qué "vemos". Al editar un párrafo que la trae, se quita.
 - **Humanizar no es verificar:** piernas-viaje-tierra-caliente se humanizó el 11-dic con 0 fuentes en todo el artículo. Antes de humanizar un archivo viejo, mira si tiene sección Fuentes y `citation`; si no, ese día es de mejora completa (fuentes abiertas con WebFetch + Verificador), no de humanizado.
 - **Repetir el post-lead (2.ª vez):** el primer párrafo de una sección no puede volver a decir la frase del post-lead (lipedema-cirugia-bariatrica y lipedema-vs-linfedema, 10 y 11-dic).
+
+## Lecciones del plan SEO (revisión del 15-dic-2026)
+- **Humanizar un artículo sin fuentes (2.ª vez):** ejercicio-para-varices se humanizó el 15-dic y llevaba meses en vivo con 0 fuentes (igual que piernas-viaje-tierra-caliente el 11-dic). Desde hoy es una regla, no un consejo: si el archivo no tiene `post-sources` y `citation`, ese día NO se humaniza; se le ponen fuentes abiertas con WebFetch (y se quita o suaviza cada frase que ninguna fuente diga) y se registra como mejora.
+- **Tablas comparativas:** en lipedema-o-retencion-liquidos la columna «retención de líquidos» copió lo que la fuente decía del **linfedema**. Antes de poner una celda, busca en la fuente la columna exacta de la que sale; si la fuente no tiene esa columna, la tabla no se puede armar con ella.
+- **Nada de «hay solución»** en títulos o cierres (regla de salud: sin curas ni garantías). Usar «tiene explicación y un manejo posible».
+- **Mejora + humanización en 26 segundos** no deja tiempo al Verificador: haz una pieza, verifícala y solo después la otra.

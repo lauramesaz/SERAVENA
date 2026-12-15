@@ -572,6 +572,7 @@ if (!reduceMotion) updateParallax(window.scrollY);
    ============================================================ */
 const SV_PAGINAS = {
   'index': 'su página web',
+  'artrosis-rodilla-medellin': 'la página de artrosis de rodilla',
   'lipedema': 'la página de lipedema',
   'clinica-lipedema-medellin': 'la página de la clínica de lipedema',
   'lipedema-colombia': 'la página de lipedema en Colombia',
@@ -688,7 +689,7 @@ const SV_CODIGOS = {
   'vascular': 'SR-VAS', 'varices-medellin': 'SR-VAR', 'insuficiencia-venosa': 'SR-VAR-INS',
   'escleroterapia-medellin': 'SR-VAR-ESC', 'eco-doppler-venoso-medellin': 'SR-VAR-ECO',
   'lipedema-varices-cifras': 'SR-CIFRAS', 'obesidad-medellin': 'SR-OBE',
-  'ortopedia-rodilla-medellin': 'SR-ROD', 'rodilla': 'SR-ROD-TEST',
+  'ortopedia-rodilla-medellin': 'SR-ROD', 'artrosis-rodilla-medellin': 'SR-ROD-ART', 'rodilla': 'SR-ROD-TEST',
   'precios': 'SR-PRE', 'proceso': 'SR-PROC', 'preguntas': 'SR-FAQ', 'sobre': 'SR-SOB',
   'que-es-seravena': 'SR-QUE', 'dr-jose-david-puerta-rojas': 'SR-DRP', 'contacto': 'SR-CON',
   'profesionales': 'SR-PRO', 'guia-lipedema-medicos': 'SR-PRO-GUIA',
