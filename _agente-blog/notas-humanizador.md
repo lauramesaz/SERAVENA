@@ -162,3 +162,7 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - 2026-12-16 · Redactor/Editor · flebitis-en-el-brazo · post-lead como definición de enciclopedia; "mucha gente no sabe" sin fuente; "si quieres ver el panorama completo… empieza por" (relleno de enlace).
 - 2026-12-16 · Redactor/Editor · varices-cirugia-o-sin-cirugia · "la hemos visto funcionar mejor": experiencia clínica inventada con voz-real.md vacío; párrafo de una línea que repite el blockquote.
 - 2026-12-16 · Redactor · caminar-lomas-medellin-circulacion (saltado, 0 fuentes) · "vale la pena" ×3 y molde "Ahí es donde X se cruzan sin que casi nadie lo note". Pendiente: darle fuentes antes de humanizar.
+
+## Lecciones del plan SEO (revisión del 16-dic-2026)
+- **Mejora + humanización en segundos (2.ª vez):** el 16-dic la humanización de varices-cirugia-o-sin-cirugia salió 56 s después de la mejora de flebitis, y el registro dijo «fondo idéntico» aunque una frase cambió el fondo («el control importa tanto como la técnica», que ninguna fuente dice). Desde hoy: una pieza por vez; el registro anota cuántas fuentes abrió el Verificador en CADA pieza; si cambias el sentido de una frase de salud, no es «fondo idéntico» y pasa por el Verificador.
+- **Al humanizar, lee también las frases que no tocas:** en esa misma pieza seguía en vivo «el embarazo descarta cualquier intervención» sin fuente. Si al humanizar ves una afirmación de salud absoluta sin respaldo en las fuentes del artículo, se corrige o se quita ese día.
