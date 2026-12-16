@@ -83,10 +83,10 @@ artículo: todos ya estaban publicados en el sitio.
 - [humanizado 2026-12-04 · antes 6/10 -> después 8/10 (familia "te contamos" en 3 enlaces, h2 de plantilla, puente de relleno, cierre con acción concreta; fondo médico idéntico; Verificador médico: APROBADO sin correcciones)] blog/drenaje-linfatico-medellin.html
 - [humanizado 2026-12-09 · antes ~7/10 (cierre con 3 párrafos de enlaces, blockquote repetido, "vale la pena", "en términos generales") → después 9/10 (6 cambios de forma; médico: fondo idéntico)] blog/medias-compresion-colombia-comprar.html
 - [humanizado 2026-12-11 · antes 7/10 → después 8/10 (primer párrafo repetía el lead, "lo contamos en", "es decir" de manual, "Súmale que"; fondo médico idéntico, Verificador APROBADO con corrección: "puede sumarse") blog/piernas-viaje-tierra-caliente.html
-- [pendiente] blog/caminar-lomas-medellin-circulacion.html
+- [pendiente · saltado 2026-12-16: 0 fuentes, regla del 15-dic: primero mejora con fuentes] blog/caminar-lomas-medellin-circulacion.html
 - [redirección 2026-11-30 · fusionado en preparar-valoracion-vascular · no tocar] blog/preguntas-primera-cita-piernas.html
 - [pendiente] blog/varices-y-menopausia.html
-- [pendiente] blog/varices-cirugia-o-sin-cirugia.html
+- [humanizado 2026-12-16 · antes 6/10 (experiencia clínica inventada, primer párrafo largo, relleno) → después 8/10 (5 cambios de forma; médico APROBADO: fondo idéntico)] blog/varices-cirugia-o-sin-cirugia.html
 - [pendiente] blog/lipedema-en-los-brazos.html
 - [pendiente] blog/lipedema-en-adolescentes.html
 - [pendiente] blog/cuidados-despues-escleroterapia.html

@@ -157,3 +157,8 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - **Tablas comparativas:** en lipedema-o-retencion-liquidos la columna «retención de líquidos» copió lo que la fuente decía del **linfedema**. Antes de poner una celda, busca en la fuente la columna exacta de la que sale; si la fuente no tiene esa columna, la tabla no se puede armar con ella.
 - **Nada de «hay solución»** en títulos o cierres (regla de salud: sin curas ni garantías). Usar «tiene explicación y un manejo posible».
 - **Mejora + humanización en 26 segundos** no deja tiempo al Verificador: haz una pieza, verifícala y solo después la otra.
+
+## Multas del 16-dic-2026
+- 2026-12-16 · Redactor/Editor · flebitis-en-el-brazo · post-lead como definición de enciclopedia; "mucha gente no sabe" sin fuente; "si quieres ver el panorama completo… empieza por" (relleno de enlace).
+- 2026-12-16 · Redactor/Editor · varices-cirugia-o-sin-cirugia · "la hemos visto funcionar mejor": experiencia clínica inventada con voz-real.md vacío; párrafo de una línea que repite el blockquote.
+- 2026-12-16 · Redactor · caminar-lomas-medellin-circulacion (saltado, 0 fuentes) · "vale la pena" ×3 y molde "Ahí es donde X se cruzan sin que casi nadie lo note". Pendiente: darle fuentes antes de humanizar.

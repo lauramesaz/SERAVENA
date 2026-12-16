@@ -1941,3 +1941,6 @@ Semana del 13-sep-2026
 - Búsquedas web: 3 (incidencia de flebitis por catéter periférico; escala VIP; flebitis en brazo por catéter periférico).
 - Verificador médico: APROBADO CON CORRECCIÓN (aplicada: año Cleveland Clinic 2026). Abrió 4 de 4 fuentes. Policía: 8,5/10 (antes 7). Búsqueda de Colombia: "flebitis en el brazo por suero".
 - Multas (Policía): definición de enciclopedia en el post-lead; relleno "mucha gente no sabe"; frase de enlace "si quieres ver el panorama completo".
+
+## 2026-12-16 · humanizado: varices-cirugia-o-sin-cirugia · 6→8/10 · 5 cambios de forma (médico: fondo idéntico, APROBADO) · dateModified y lastmod 2026-12-16
+- Se saltó caminar-lomas-medellin-circulacion (primer pendiente) por no tener fuentes (regla del 15-dic); queda para una mejora con fuentes.
