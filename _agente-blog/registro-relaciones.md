@@ -1508,3 +1508,101 @@ incoherencias, el perfil de Doctoralia del médico lleva 8 semanas igual (sin en
 reseñas) y el dominio viejo sigue aparcado, venciendo el 19-feb-2027. No hay nada nuevo que requiera
 tu atención esta semana; lo de siempre sigue en pie cuando tengas tiempo: enviar o descartar los 11
 mensajes, y si quieres, completar el perfil de Doctoralia del médico.
+
+---
+
+## Semana del 2026-12-16
+
+· Sitios/fuentes revisados: 8 (las 3 búsquedas objetivo en Google — "várices Medellín", "flebólogo
+Medellín", "eco doppler venoso Medellín" —, búsqueda general de "Seravena" Medellín lipedema várices
+excluyendo el propio dominio, perfil de Doctoralia del médico vía lectura directa dos veces por dos
+URLs distintas, dominio viejo `seravena.com.co` vía lectura directa, Instagram @seravena_clinica por
+búsqueda, prensa local — El Colombiano, Vivir en El Poblado — buscando cobertura de lipedema/várices
+en 2026) + confirmación en git de que no hubo ningún commit nuevo a `kit-backlinks.md` ni a esta
+bitácora desde el 9-dic + revisión de `admin/propuestas.json` + verificación con `grep` de la
+dirección (31 páginas) y el teléfono (739 coincidencias en 3 formatos) en todo el sitio `.html`
+· Seravena aparece en: 1 (Doctoralia, perfil del médico — **con cambios** frente al 9-dic, ver abajo)
+
+### Novedad real esta semana: el perfil de Doctoralia del médico ya no está vacío
+
+Después de 8 semanas exactamente igual, el perfil de Doctoralia del Dr. José David Puerta Rojas
+(doctoralia.co/perfil/jose-david-puerta-rojas) cambió:
+
+- **Ya tiene servicios con precio:** consulta de medicina vascular ($300.000) y escleroterapia (desde
+  $300.000), además de ecografía Doppler, evaluación de edemas y manejo integral de obesidad sin
+  precio visible. Antes decía "Sin información sobre servicios y precios".
+- **Ya tiene su primera reseña:** una opinión de 5 de 5 estrellas, de una paciente llamada Lina, con
+  verificación de número de teléfono, fechada el 14-dic-2026 (hace 2 días). El texto cuenta que
+  llegó por dolor e hinchazón en las piernas, recibió diagnóstico y tratamiento. Antes decía "Pronto
+  se publicarán opiniones".
+- **Sigue sin cambiar lo demás:** sigue sin ningún enlace a clinicaseravena.com (los únicos enlaces
+  externos van a Google Maps y a otros perfiles/dominios de Doctoralia) y sigue sin teléfono visible
+  en la ficha (solo indica contactar por WhatsApp buscando "Seravena Medellín"). Da la dirección
+  correcta y menciona a Seravena como nombre del consultorio ("Salud Vegas, Seravena consultorio
+  1316").
+
+Esto cuadra con lo que ya está en `admin/propuestas.json`: el estratega registró que Laura cambió
+`lipedema.html` para pedir reseñas en Doctoralia por WhatsApp a las pacientes (con el atajo
+`opinion-doctoralia.html`), y el propio estratega propone extender ese mismo enlace a las 4 páginas
+vasculares. No es una gestión mía ni una propuesta nueva de relaciones externas: es la prueba de que
+esa gestión de Laura ya está dando resultado. No hace falta ninguna acción de mi parte aquí.
+
+### Nombre/dirección/teléfono: sin incoherencias externas; un detalle interno para los agentes de la web
+
+Revisé con `grep` las 31 páginas del sitio que mencionan "Calle 2 Sur": todas usan
+**Calle 2 Sur #46-159**, y las que dan la dirección completa dicen **Torre Médica Salud Vegas,
+consultorio 1316** — la dirección confirmada contra la ficha del edificio en Google. El teléfono
+aparece en 3 formatos (con espacios, sin espacios, sin el "+"), que es el mismo número, no una
+incoherencia. Ninguna de las dos cosas es asunto mío para corregir (no toco la web), pero dejo
+constancia de un detalle menor para quien sí la toca: `politica-privacidad.html` dice "Calle 2 Sur
+#46-159, **Oficina** 1316, Medellín, Antioquia, Colombia" en vez de "**consultorio** 1316, Torre
+Médica Salud Vegas"; es la misma dirección y el mismo número de local, solo cambia la palabra, pero
+como el punto de partida de esta tarea es precisamente que una dirección escrita de dos formas
+distintas genera dudas, vale la pena que el agente que mantiene esa página lo homologue.
+
+### Vigilancia de lo que ya existe (punto 6 del manual)
+
+- **Doctoralia, perfil del médico** — ver arriba: primer cambio real en 9 semanas.
+- **Dominio viejo `seravena.com.co`** — leí la página directamente hoy. Sigue igual: dominio
+  aparcado en Hostinger, con publicidad del propio proveedor (hosting, WordPress, creador de sitios
+  con IA, VPS, correo empresarial) y sin ningún contenido de la clínica ni redirección a
+  clinicaseravena.com. Vence el 19-feb-2027 — quedan poco más de 2 meses.
+- **Instagram @seravena_clinica** — sigue sin aparecer por búsqueda desde este entorno. Limitación de
+  búsqueda ya conocida (el buscador no indexa bien Instagram), no confirmación de que la cuenta no
+  exista.
+- **Google Maps y Bing Places** — no reintenté la lectura directa esta semana: ya está confirmado en
+  semanas anteriores que ambos se renderizan con JavaScript y no dan contenido legible para este
+  agente. Sigue siendo la revisión de dos minutos que solo Laura puede hacer abriendo Google Maps y
+  Bing de verdad (cuántas fichas salen al buscar "Seravena Medellín", número de reseñas y nota).
+
+### Dónde debería estar Seravena y sigue sin estar
+
+Repetí las 3 búsquedas objetivo: dominan los mismos de siempre (perfiles individuales de Doctoralia
+— Bernardo León Upegui Osorio, David Rodríguez Ramos, Santiago Restrepo Giraldo, Diana Patricia
+Giraldo Méndez, Efrén Cantillo Orozco, Carolina Guzmán, Juan Carlos Arrieta Bechara—, Centrolab y
+estudios académicos de la Universidad de Antioquia), sin ningún nombre nuevo frente a lo ya
+registrado en semanas anteriores. No encontré ninguna nota de prensa nueva de 2026 sobre lipedema o
+várices escrita desde Medellín en El Colombiano ni Vivir en El Poblado (lo que apareció fue
+investigación académica general y cobertura internacional sin relación con Medellín ni con
+Seravena).
+
+### Esta semana no encontré ninguna oportunidad nueva de enlace ni ninguna mención sin enlace
+
+Décima semana seguida sin nada nuevo en el terreno de descubrimiento de enlaces (desde el 21-oct). No
+redacto mensajes nuevos: sigue habiendo 11 mensajes acumulados en `kit-backlinks.md` que, según la
+regla del manual (7-nov), piden vigilar en vez de redactar, y esta semana tampoco apareció una
+oportunidad que justificara romper esa regla.
+
+· Mensajes listos para enviar: 0 esta semana (11 mensajes de semanas anteriores siguen pendientes de
+envío — ver semanas anteriores y `kit-backlinks.md`)
+
+### Para Laura, en una línea
+
+Lo único nuevo esta semana, y es una buena noticia: el perfil de Doctoralia del médico por fin se
+movió después de 9 semanas quieto — ya tiene precios cargados y su primera reseña (5 estrellas, hace
+2 días), probablemente gracias al enlace que pusiste en `lipedema.html` para pedir reseñas por
+WhatsApp. Sigue sin enlazar a la web y sin teléfono visible, así que si algún día entras con la
+cuenta del médico, esos dos son los que faltan. Aparte de eso: los 11 mensajes siguen listos y sin
+enviar, el dominio viejo sigue aparcado (vence el 19-feb-2027, en 2 meses), y encontré un detalle
+menor de redacción en `politica-privacidad.html` ("Oficina 1316" en vez de "consultorio 1316") para
+que lo homologue quien mantiene esa página.
