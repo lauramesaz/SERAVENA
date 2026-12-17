@@ -13,20 +13,20 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Programa para bajar de peso en Medellín | Seravena</title>
-<meta name="description" content="Programa médico de 3 meses para bajar de peso en Medellín: médico internista, nutrición, deporte y psicología, con seguimiento cada semana. Sin dietas de moda.">
+<title>Programa médico para bajar de peso en Medellín | Seravena</title>
+<meta name="description" content="Programa médico de 3 meses para bajar de peso en El Poblado, Medellín: médico internista, nutrición, deporte, psicología y control semanal. Desde $5.000.000.">
 <link rel="canonical" href="https://www.clinicaseravena.com/obesidad-medellin">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Seravena">
-<meta property="og:title" content="Programa para bajar de peso en Medellín | Seravena">
-<meta property="og:description" content="Programa médico de 3 meses para bajar de peso en Medellín: médico internista, nutrición, deporte y psicología, con seguimiento cada semana. Sin dietas de moda.">
+<meta property="og:title" content="Programa médico para bajar de peso en Medellín | Seravena">
+<meta property="og:description" content="Programa médico de 3 meses para bajar de peso en El Poblado, Medellín: médico internista, nutrición, deporte, psicología y control semanal. Desde $5.000.000.">
 <meta property="og:url" content="https://www.clinicaseravena.com/obesidad-medellin">
 <meta property="og:image" content="https://www.clinicaseravena.com/assets/media/sede-consultorio.webp">
 <meta property="og:image:alt" content="Consultorio de Seravena en la Torre Médica Salud Vegas, Medellín">
 <meta property="og:locale" content="es_CO">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Programa para bajar de peso en Medellín | Seravena">
-<meta name="twitter:description" content="Programa médico de 3 meses para bajar de peso en Medellín: médico internista, nutrición, deporte y psicología, con seguimiento cada semana. Sin dietas de moda.">
+<meta name="twitter:title" content="Programa médico para bajar de peso en Medellín | Seravena">
+<meta name="twitter:description" content="Programa médico de 3 meses para bajar de peso en El Poblado, Medellín: médico internista, nutrición, deporte, psicología y control semanal. Desde $5.000.000.">
 <meta name="twitter:image" content="https://www.clinicaseravena.com/assets/media/sede-consultorio.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,17 +77,48 @@
 /* Cómo se paga */
 .pago { max-width: 760px; margin: 0 auto; text-align: center; }
 .pago p { color: var(--muted); }
+/* Tabla de las guías: en celular cada fila se vuelve una tarjeta (igual que la página de artrosis) */
+.ar-tabla a, .ar-caja .fuente a, .ar-postura a { color: var(--camel-on-light); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ar-tabla-wrap { max-width: 980px; margin: 0 auto; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.ar-tabla { width: 100%; max-width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--arena-deep); border-radius: var(--radius-lg); overflow: hidden; font-size: .93rem; line-height: 1.5; }
+.ar-tabla caption { caption-side: bottom; text-align: left; padding-top: 12px; font-size: .8rem; color: var(--muted); }
+.ar-tabla th, .ar-tabla td { padding: 16px 18px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--arena-deep); }
+.ar-tabla thead th { background: var(--arena); color: var(--chocolate); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; }
+.ar-tabla tbody th { color: var(--chocolate); font-weight: 600; width: 18%; }
+.ar-tabla td { color: var(--pardo); }
+.ar-tabla .duda { color: var(--camel-on-light); font-weight: 600; }
+@media (max-width: 680px) {
+  .ar-tabla, .ar-tabla tbody, .ar-tabla tr, .ar-tabla th, .ar-tabla td { display: block; width: 100%; }
+  .ar-tabla { border: none; background: transparent; }
+  .ar-tabla thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ar-tabla tr { background: var(--white); border: 1px solid var(--arena-deep); border-radius: var(--radius-md); margin-bottom: 14px; overflow: hidden; }
+  .ar-tabla tbody th { width: 100%; background: var(--arena); }
+  .ar-tabla td { border-bottom: 1px solid var(--arena-deep); padding: 12px 18px; }
+  .ar-tabla td:last-child { border-bottom: none; }
+  .ar-tabla td::before { content: attr(data-label); display: block; font-size: .66rem; letter-spacing: .18em; text-transform: uppercase; color: var(--camel-on-light); margin-bottom: 4px; font-weight: 600; }
+}
+/* Para quién no es */
+.ar-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 980px; margin: 0 auto; }
+.ar-caja { background: var(--white); border: 1px solid var(--arena-deep); border-radius: var(--radius-lg); padding: 30px 28px; }
+.ar-caja .n { display: block; font-size: .72rem; letter-spacing: .24em; color: var(--camel-on-light); font-weight: 600; margin-bottom: 12px; }
+.ar-caja h3 { font-size: clamp(1.1rem, 1.6vw, 1.3rem); color: var(--chocolate); font-weight: 500; margin-bottom: 10px; }
+.ar-caja p { font-size: .97rem; line-height: 1.6; margin-bottom: 12px; }
+.ar-caja .fuente { display: block; font-size: .78rem; color: var(--muted); }
+.ar-postura { max-width: 860px; margin: 28px auto 0; text-align: center; font-size: 1.02rem; }
+@media (max-width: 760px) { .ar-dos { grid-template-columns: 1fr; } .ar-caja { padding: 26px 22px; } }
+/* Foto del médico en la tarjeta */
+.medico-foto { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; }
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MedicalWebPage",
-  "name": "Programa para bajar de peso en Medellín",
-  "description": "Programa médico de 3 meses para bajar de peso en Medellín: médico internista, nutrición, deporte y psicología, con seguimiento cada semana. Sin dietas de moda.",
+  "name": "Programa médico para bajar de peso en Medellín",
+  "description": "Programa médico de 3 meses para bajar de peso en El Poblado, Medellín: médico internista, nutrición, deporte, psicología y control semanal. Desde $5.000.000.",
   "url": "https://www.clinicaseravena.com/obesidad-medellin",
   "inLanguage": "es-CO",
   "datePublished": "2026-11-03",
-  "dateModified": "2026-12-07",
+  "dateModified": "2026-12-17",
   "isPartOf": {
     "@id": "https://www.clinicaseravena.com/#clinica"
   },
@@ -100,9 +131,18 @@
       "@id": "https://www.clinicaseravena.com/#clinica"
     }
   ],
-  "reviewedBy": {
-    "@id": "https://www.clinicaseravena.com/dr-jose-david-puerta-rojas#medico"
+  "author": {
+    "@type": "Organization",
+    "name": "Equipo médico de Seravena",
+    "url": "https://www.clinicaseravena.com"
   },
+  "citation": [
+    "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions",
+    "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/tratamiento",
+    "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/factores-afectan",
+    "https://www.nice.org.uk/guidance/ng246",
+    "https://www.nhs.uk/pregnancy/keeping-well/overweight/"
+  ],
   "audience": {
     "@type": "PeopleAudience",
     "geographicArea": {
@@ -126,7 +166,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Programa para bajar de peso en Medellín",
+      "name": "Programa médico para bajar de peso en Medellín",
       "item": "https://www.clinicaseravena.com/obesidad-medellin"
     }
   ]
@@ -182,7 +222,23 @@
       "name": "¿Qué pasa cuando terminan los 3 meses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Revisamos contigo cómo te fue y definimos cómo seguir. Muchas pacientes continúan con un plan de mantenimiento para cuidar lo que lograron."
+        "text": "Revisamos contigo cómo te fue y definimos cómo seguir, por ejemplo con un plan de mantenimiento para cuidar lo que lograste."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto dura el programa y cada cuánto tengo cita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dura 3 meses. Tienes 2 citas con el médico internista, 2 con la nutrióloga, 2 con la nutricionista, 2 con deportología y 2 con psicología, y además un control médico cada semana durante las 12 semanas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde queda el programa para bajar de peso en Medellín?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Seravena, Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. Vienen pacientes de todo el área metropolitana; pides la cita por WhatsApp y no necesitas remisión."
       }
     }
   ]
@@ -226,9 +282,9 @@
   <div class="page-hero-media"><img src="assets/media/sede-consultorio.webp" srcset="assets/media/sede-consultorio-800c.webp 800w, assets/media/sede-consultorio.webp 1672w" sizes="(max-width: 430px) 200px, 1672px" fetchpriority="high" alt="" data-parallax-bg></div>
   <div class="page-hero-overlay"></div>
   <div class="container page-hero-inner">
-    <p class="breadcrumb"><a href="./">Inicio</a> / Programa para bajar de peso</p>
-    <h1>Bajar de peso con <em>médicos</em>, no con fuerza de voluntad</h1>
-    <p class="page-hero-sub">Un programa de 3 meses en El Poblado con medicina interna, nutrición, deporte y psicología, y alguien pendiente de ti cada semana.</p>
+    <p class="breadcrumb"><a href="./">Inicio</a> / Programa médico para bajar de peso</p>
+    <h1>Programa médico para <em>bajar de peso</em> en Medellín</h1>
+    <p class="page-hero-sub">¿Bajaste con la última dieta y el peso volvió? Aquí son tres meses en El Poblado con el Dr. José David Puerta Rojas, médico internista, más nutrición, deporte y psicología, y un control cada semana. Desde $5.000.000, que pagas por partes.</p>
     <div class="page-hero-actions">
       <a href="https://wa.me/573052088204?text=Hola%20Seravena%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n%20del%20programa%20para%20bajar%20de%20peso" target="_blank" rel="noopener" class="btn btn-wa">Quiero mi valoración</a>
       <a href="#incluye" class="btn btn-ghost">Qué incluye</a>
@@ -240,18 +296,22 @@
 <nav class="dotnav" id="dotnav" aria-label="Secciones de la página">
   <a href="#respuesta" aria-label="Ir a En corto"><span class="dot"></span><span class="lbl">En corto</span></a>
   <a href="#incluye" aria-label="Ir a Qué incluye"><span class="dot"></span><span class="lbl">Qué incluye</span></a>
+  <a href="#guias" aria-label="Ir a Lo que dicen las guías"><span class="dot"></span><span class="lbl">Las guías</span></a>
   <a href="#como-funciona" aria-label="Ir a Cómo funciona"><span class="dot"></span><span class="lbl">Cómo funciona</span></a>
   <a href="#quien-te-atiende" aria-label="Ir a Quién te atiende"><span class="dot"></span><span class="lbl">Quién te atiende</span></a>
+  <a href="#para-quien-no" aria-label="Ir a Para quién no es"><span class="dot"></span><span class="lbl">Para quién no es</span></a>
   <a href="#opiniones" aria-label="Ir a Opiniones"><span class="dot"></span><span class="lbl">Opiniones</span></a>
   <a href="#preguntas" aria-label="Ir a Preguntas"><span class="dot"></span><span class="lbl">Preguntas</span></a>
+  <a href="#fuentes" aria-label="Ir a Fuentes"><span class="dot"></span><span class="lbl">Fuentes</span></a>
 </nav>
 
 <!-- La respuesta corta -->
 <section class="section" id="respuesta">
   <div class="container respuesta">
     <p class="eyebrow center reveal">En corto</p>
-    <h2 class="reveal">¿Por qué el peso vuelve después de cada dieta?</h2>
-    <p class="respuesta-texto reveal">Porque la obesidad <strong>no es falta de voluntad</strong>: es una condición médica en la que pesan las hormonas, el sueño, el estrés, algunos medicamentos y la historia de cada persona. Por eso una dieta sola rara vez alcanza. En <strong>Seravena</strong> la tratamos como lo que es: te valora el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista, y un equipo te acompaña cada semana durante 3 meses.</p>
+    <h2 class="reveal">¿Cómo es el programa médico para bajar de peso en Seravena?</h2>
+    <p class="respuesta-texto reveal">¿Has hecho dieta tras dieta y el peso siempre vuelve? El <strong>programa médico para bajar de peso</strong> de Seravena son <strong>3 meses de tratamiento</strong> en El Poblado, Medellín. Te valora el <a href="dr-jose-david-puerta-rojas">Dr. José David Puerta Rojas</a>, médico internista, y durante 12 semanas te acompañan nutrición, deportología y psicología, con un control médico cada semana. <strong>Cuesta desde $5.000.000</strong> y lo pagas por partes. Es atención particular: no necesitas remisión.</p>
+    <p class="reveal" style="margin-top:18px">No es una dieta más. En el peso influyen también cuánto duermes, algunos medicamentos, otros problemas de salud y la historia familiar, y todo eso se revisa en la valoración. <span style="font-size:.8rem;color:var(--muted)">Fuente: <a href="https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/factores-afectan" target="_blank" rel="noopener">NIDDK, factores que afectan el peso</a></span></p>
   </div>
 </section>
 
@@ -275,6 +335,62 @@
   </div>
 </section>
 
+<!-- Lo que recomiendan las guías -->
+<section class="section" id="guias">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow center reveal">Con fuentes</p>
+      <h2 class="reveal">¿Qué debe tener un programa médico para bajar de peso?</h2>
+      <p class="reveal" style="max-width:760px;margin:14px auto 0">Pusimos el programa al lado de lo que piden tres fuentes oficiales: el grupo de prevención de EE. UU. (USPSTF, 2018), el Instituto Nacional de Diabetes y Enfermedades Digestivas y Renales de EE. UU. (NIDDK) y la guía inglesa NICE sobre sobrepeso y obesidad (NG246, publicada en 2025). Donde nos quedamos cortos, lo decimos.</p>
+    </div>
+    <div class="ar-tabla-wrap reveal">
+      <table class="ar-tabla">
+        <thead>
+          <tr><th scope="col">Tema</th><th scope="col">Qué recomiendan las guías</th><th scope="col">Cómo lo aplica el programa</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Tipo de tratamiento</th>
+            <td data-label="Qué recomiendan las guías">Para adultos con un índice de masa corporal (IMC) de 30 o más, la USPSTF recomienda ofrecer (o remitir a) un programa intensivo de cambio de hábitos con varios componentes; la guía lo llama intervención conductual. Muchas de las intervenciones eficaces combinaban cambios en la alimentación y más actividad física.</td>
+            <td data-label="Cómo lo aplica el programa">Medicina interna, nutrición, deportología y psicología trabajan sobre el mismo plan, no como citas sueltas.</td>
+          </tr>
+          <tr>
+            <th scope="row">Meta</th>
+            <td data-label="Qué recomiendan las guías">El NIDDK propone fijar la meta con un profesional; por ejemplo, perder el 5 % del peso en 6 meses puede ser una buena meta inicial. NICE pide acordar metas de salud realistas y personales.</td>
+            <td data-label="Cómo lo aplica el programa">La meta se acuerda contigo en la valoración, con tus exámenes y tu historia. No prometemos kilos ni tallas.</td>
+          </tr>
+          <tr>
+            <th scope="row">Acompañamiento</th>
+            <td data-label="Qué recomiendan las guías">Según el NIDDK, los programas seguros y eficaces suelen tener 14 o más sesiones en 6 meses, control semanal del peso y apoyo regular de los especialistas. En la revisión de la USPSTF, la mayoría de los programas duraron de 1 a 2 años, con 12 o más sesiones el primer año.</td>
+            <td data-label="Cómo lo aplica el programa">Control médico cada semana durante 12 semanas, más 2 citas con cada área. <span class="duda">El programa dura 3 meses, menos que lo estudiado:</span> por eso al terminar revisamos contigo cómo seguir.</td>
+          </tr>
+          <tr>
+            <th scope="row">Alimentación</th>
+            <td data-label="Qué recomiendan las guías">NICE aconseja no usar dietas restrictivas y desequilibradas, porque no funcionan a largo plazo y pueden hacer daño. El NIDDK habla de un plan basado en las calorías y nutrientes que tu cuerpo necesita.</td>
+            <td data-label="Cómo lo aplica el programa">Nutrióloga y nutricionista arman contigo un plan que puedas sostener, sin dietas de moda.</td>
+          </tr>
+          <tr>
+            <th scope="row">Actividad física</th>
+            <td data-label="Qué recomiendan las guías">El NIDDK menciona al menos 150 minutos a la semana de actividad aeróbica moderada, como caminar a paso ligero o montar en bicicleta.</td>
+            <td data-label="Cómo lo aplica el programa">Deportología ajusta el movimiento a tu cuerpo, tus articulaciones y tu tiempo.</td>
+          </tr>
+          <tr>
+            <th scope="row">Barreras y ánimo</th>
+            <td data-label="Qué recomiendan las guías">Los programas revisados por la USPSTF trabajaban la solución de problemas para encontrar barreras, el registro del propio peso y la prevención de recaídas. NICE pide atender, cuando sea posible, lo que hay detrás del peso, como la salud mental y el estigma.</td>
+            <td data-label="Cómo lo aplica el programa">Psicología trabaja la ansiedad, la relación con la comida y la motivación, en 2 citas.</td>
+          </tr>
+          <tr>
+            <th scope="row">Medicamentos</th>
+            <td data-label="Qué recomiendan las guías">El NIDDK explica que, cuando los cambios en el estilo de vida no son suficientes, el profesional puede formular medicamentos, y que mientras se toman hay que seguir con el plan de alimentación y la actividad física. La USPSTF anima a los médicos a que las intervenciones conductuales sean el foco principal.</td>
+            <td data-label="Cómo lo aplica el programa">Medicamentos solo si el médico los ve indicados en tu caso, con control médico y junto con todo lo demás.</td>
+          </tr>
+        </tbody>
+        <caption>Fuentes: <a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions" target="_blank" rel="noopener">USPSTF 2018</a> · <a href="https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/tratamiento" target="_blank" rel="noopener">NIDDK, tratamiento del sobrepeso y la obesidad</a> · <a href="https://www.nice.org.uk/guidance/ng246/chapter/Discussing-results-and-referral" target="_blank" rel="noopener">NICE NG246 (1.11.3 y 1.11.4)</a> · <a href="https://www.nice.org.uk/guidance/ng246/chapter/Physical-activity-and-diet" target="_blank" rel="noopener">NICE NG246 (1.16.7)</a>. Consultadas el 17 de diciembre de 2026.</caption>
+      </table>
+    </div>
+  </div>
+</section>
+
 <!-- Cómo funciona -->
 <section class="section" id="como-funciona">
   <div class="container">
@@ -294,13 +410,13 @@
 <section class="section editorial" id="quien-te-atiende">
   <div class="container editorial-grid">
     <div class="editorial-media">
-      <div class="media-frame reveal-media"><img loading="lazy" decoding="async" src="assets/media/sede-cabina.webp" alt="Cabina de atención de Seravena en Medellín"></div>
+      <div class="media-frame reveal-media"><img loading="lazy" decoding="async" src="assets/media/sede-cabina.webp" width="1672" height="941" alt="Cabina de atención de Seravena en El Poblado, Medellín"></div>
     </div>
     <div class="editorial-text">
       <p class="eyebrow reveal">Quién te atiende</p>
       <h2 class="reveal">Un médico internista y un equipo alrededor de ti</h2>
       <a class="medico reveal" href="dr-jose-david-puerta-rojas">
-        <span class="medico-ini" aria-hidden="true">JP</span>
+        <img class="medico-foto" src="assets/media/dr-jose-puerta-240.webp" width="84" height="84" loading="lazy" decoding="async" alt="Dr. José David Puerta Rojas, médico internista de Seravena">
         <span>
           <h3>Dr. José David Puerta Rojas</h3>
           <p class="medico-esp">Médico internista · Subespecialista en medicina vascular</p>
@@ -326,10 +442,48 @@
     <ul class="check-list reveal" style="text-align:left;max-width:560px;margin:30px auto">
       <li>Has hecho dietas y el peso siempre vuelve.</li>
       <li>Quieres hacerlo con médicos, no sola ni con recetas de internet.</li>
-      <li>Tu peso ya te está afectando la salud, el ánimo o las rodillas.</li>
+      <li>Tu peso ya te está afectando la salud, el ánimo o las rodillas (si es artrosis, mira <a href="artrosis-rodilla-medellin">qué dicen las guías sobre la rodilla</a>).</li>
       <li>Necesitas que alguien te acompañe y te mida, semana a semana.</li>
     </ul>
     <p class="reveal"><strong>Cuánto cuesta:</strong> el programa de 3 meses cuesta desde $5.000.000. Se paga por partes: un valor inicial y el resto en pagos mensuales, máximo en 3 meses. En la valoración te entregamos el plan por escrito con su costo exacto. <a href="precios">Ver todos los precios</a>.</p>
+  </div>
+</section>
+
+<!-- Para quién no es -->
+<section class="section" id="para-quien-no">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow center reveal">Sin rodeos</p>
+      <h2 class="reveal">¿Para quién no es este programa?</h2>
+      <p class="reveal" style="max-width:760px;margin:14px auto 0">Preferimos decírtelo antes de que pagues. En estos casos el programa no es lo primero, y en la valoración te orientamos hacia lo que sí te sirve.</p>
+    </div>
+    <div class="ar-dos">
+      <article class="ar-caja reveal">
+        <span class="n">01</span>
+        <h3>Si buscas una dieta rápida</h3>
+        <p>Si lo que quieres es bajar muchos kilos en pocas semanas con una dieta muy estricta, no somos el lugar. La guía NICE aconseja no usar dietas restrictivas y desequilibradas: no funcionan a largo plazo y pueden hacer daño.</p>
+        <span class="fuente">Fuente: <a href="https://www.nice.org.uk/guidance/ng246/chapter/Physical-activity-and-diet" target="_blank" rel="noopener">NICE NG246, recomendación 1.16.7</a></span>
+      </article>
+      <article class="ar-caja reveal">
+        <span class="n">02</span>
+        <h3>Si estás embarazada</h3>
+        <p>El servicio de salud inglés (NHS) indica no intentar bajar de peso durante el embarazo, aunque haya obesidad: no reduce las complicaciones y puede no ser seguro. Lo que toca es ir a todos los controles prenatales. El programa se puede conversar después.</p>
+        <span class="fuente">Fuente: <a href="https://www.nhs.uk/pregnancy/keeping-well/overweight/" target="_blank" rel="noopener">NHS, sobrepeso y embarazo</a></span>
+      </article>
+      <article class="ar-caja reveal">
+        <span class="n">03</span>
+        <h3>Si hoy estás pasando por un trastorno de la alimentación</h3>
+        <p>El trastorno por atracón y la bulimia nerviosa también pueden causar aumento de peso. NICE pide remitir a un servicio especializado en trastornos alimentarios cuando hace falta. Si es tu caso, ese tratamiento va primero y te orientamos para buscarlo.</p>
+        <span class="fuente">Fuentes: <a href="https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/factores-afectan" target="_blank" rel="noopener">NIDDK</a> · <a href="https://www.nice.org.uk/guidance/ng246/chapter/Discussing-results-and-referral" target="_blank" rel="noopener">NICE NG246, recomendación 1.11.3</a></span>
+      </article>
+      <article class="ar-caja reveal">
+        <span class="n">04</span>
+        <h3>Si tu caso es para valorar cirugía bariátrica</h3>
+        <p>NICE recomienda ofrecer una valoración especializada para ver si la cirugía es adecuada en dos casos: adultos con un IMC de 40 o más, o con un IMC entre 35 y 39,9 y una enfermedad importante que mejoraría al bajar de peso. En los dos, la persona tiene que aceptar el seguimiento a largo plazo que exige la operación. En Seravena no operamos: si la valoración muestra que cumples esos criterios, te lo decimos y te orientamos.</p>
+        <span class="fuente">Fuentes: <a href="https://www.nice.org.uk/guidance/ng246/chapter/Medicines-and-surgery" target="_blank" rel="noopener">NICE NG246, recomendación 1.18.1</a> · <a href="https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/tratamiento" target="_blank" rel="noopener">NIDDK</a></span>
+      </article>
+    </div>
+    <p class="ar-postura reveal">¿Te preocupan más las piernas que el peso, porque engrosan y duelen? Haz el <a href="test-lipedema">test de lipedema</a> o mira cómo tratamos el <a href="lipedema">lipedema</a>; si ya te operaste de bariátrica, lee <a href="blog/lipedema-cirugia-bariatrica">lipedema y cirugía bariátrica</a>.</p>
   </div>
 </section>
 
@@ -399,7 +553,47 @@
       <div class="qa-card"><h3>¿Cuántos kilos voy a bajar?</h3><p>No prometemos kilos ni tallas, porque cada cuerpo responde distinto. Lo que sí te damos es un plan claro, medido semana a semana y ajustado por el equipo según cómo vas.</p></div>
       <div class="qa-card"><h3>¿El programa lo cubre la EPS?</h3><p>No. Seravena atiende de forma particular, sin convenio con EPS ni prepagada. A cambio, no necesitas remisión: agendas tu valoración directamente por WhatsApp.</p></div>
       <div class="qa-card"><h3>¿Se puede pagar por partes?</h3><p>Sí. El programa cuesta desde $5.000.000 y se paga con un valor inicial y el resto en pagos mensuales, máximo en 3 meses. En la valoración te entregamos el plan por escrito con su costo para que decidas con calma.</p></div>
-      <div class="qa-card"><h3>¿Qué pasa cuando terminan los 3 meses?</h3><p>Revisamos contigo cómo te fue y definimos cómo seguir. Muchas pacientes continúan con un plan de mantenimiento para cuidar lo que lograron.</p></div>
+      <div class="qa-card"><h3>¿Qué pasa cuando terminan los 3 meses?</h3><p>Revisamos contigo cómo te fue y definimos cómo seguir, por ejemplo con un plan de mantenimiento para cuidar lo que lograste.</p></div>
+      <div class="qa-card"><h3>¿Cuánto dura el programa y cada cuánto tengo cita?</h3><p>Dura 3 meses. Tienes 2 citas con el médico internista, 2 con la nutrióloga, 2 con la nutricionista, 2 con deportología y 2 con psicología, y además un control médico cada semana durante las 12 semanas.</p></div>
+      <div class="qa-card"><h3>¿Dónde queda el programa para bajar de peso en Medellín?</h3><p>En Seravena, Torre Médica Salud Vegas, Calle 2 Sur #46-159, consultorio 1316, en El Poblado. Vienen pacientes de todo el área metropolitana; pides la cita por WhatsApp y no necesitas remisión.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Fuentes -->
+<section class="section artlinks" id="fuentes">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Fuentes</p>
+      <h2 class="reveal">De dónde sale lo que dice esta página</h2>
+      <p class="lead reveal">Página informativa elaborada por el Equipo médico de Seravena. Fuentes consultadas el 17 de diciembre de 2026; no reemplaza una valoración individual.</p>
+    </div>
+    <div class="artlinks-grid reveal">
+      <a class="artlinks-item" href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions" target="_blank" rel="noopener">
+        <h3>USPSTF: bajar de peso en adultos (2018)</h3>
+        <p>Recomienda intervenciones conductuales intensivas y de varios componentes para adultos con IMC de 30 o más. Grupo de Servicios Preventivos de EE. UU., septiembre de 2018 (en actualización).</p>
+        <span class="artlinks-more">Ver la fuente</span>
+      </a>
+      <a class="artlinks-item" href="https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/tratamiento" target="_blank" rel="noopener">
+        <h3>Tratamiento del sobrepeso y la obesidad (NIDDK)</h3>
+        <p>Metas, qué suele tener un programa seguro y eficaz, medicamentos y cirugía. Institutos Nacionales de Salud de EE. UU., en español, revisado en mayo de 2023.</p>
+        <span class="artlinks-more">Ver la fuente</span>
+      </a>
+      <a class="artlinks-item" href="https://www.niddk.nih.gov/health-information/informacion-de-la-salud/control-de-peso/en-que-consisten-sobrepeso-obesidad-en-adultos/factores-afectan" target="_blank" rel="noopener">
+        <h3>Factores que afectan el peso (NIDDK)</h3>
+        <p>Sueño, medicamentos, problemas de salud, historia familiar y trastornos de la alimentación. En español, revisado en mayo de 2023.</p>
+        <span class="artlinks-more">Ver la fuente</span>
+      </a>
+      <a class="artlinks-item" href="https://www.nice.org.uk/guidance/ng246" target="_blank" rel="noopener">
+        <h3>Guía NICE NG246: sobrepeso y obesidad</h3>
+        <p>Metas realistas, dietas, remisión a servicios de trastornos alimentarios y criterios para valorar cirugía bariátrica. Reino Unido, recomendaciones de 2025.</p>
+        <span class="artlinks-more">Ver la fuente</span>
+      </a>
+      <a class="artlinks-item" href="https://www.nhs.uk/pregnancy/keeping-well/overweight/" target="_blank" rel="noopener">
+        <h3>Sobrepeso y embarazo (NHS)</h3>
+        <p>Por qué no se intenta bajar de peso durante el embarazo. Servicio Nacional de Salud del Reino Unido.</p>
+        <span class="artlinks-more">Ver la fuente</span>
+      </a>
     </div>
   </div>
 </section>
@@ -410,7 +604,7 @@
   <div class="container cta-inner">
     <p class="eyebrow reveal">Da el primer paso</p>
     <h2 class="reveal">Agenda tu valoración para el programa de peso</h2>
-    <p class="reveal">Escríbenos, cuéntanos qué has intentado y te damos una cita con el Dr. Puerta en El Poblado.</p>
+    <p class="reveal">Escríbenos, cuéntanos qué has intentado y te damos una cita con el Dr. Puerta en El Poblado. En la valoración sales con tu plan por escrito y su costo; el programa cuesta desde $5.000.000.</p>
     <div class="cta-actions reveal">
       <a href="https://wa.me/573052088204?text=Hola%20Seravena%2C%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20informaci%C3%B3n%20del%20programa%20para%20bajar%20de%20peso" target="_blank" rel="noopener" class="btn btn-primary">Escribir por WhatsApp</a>
       <a href="tel:+573052088204" class="btn btn-ghost">Llamar</a>
