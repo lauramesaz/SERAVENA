@@ -1944,3 +1944,11 @@ Semana del 13-sep-2026
 
 ## 2026-12-16 · humanizado: varices-cirugia-o-sin-cirugia · 6→8/10 · 5 cambios de forma (médico: fondo idéntico, APROBADO) · dateModified y lastmod 2026-12-16
 - Se saltó caminar-lomas-medellin-circulacion (primer pendiente) por no tener fuentes (regla del 15-dic); queda para una mejora con fuentes.
+
+## 2026-12-17 · mejora: que-es-el-lipedema
+- Día: jueves. Cola de Colombia sin pendientes y sección 4 de mapa-palabras vacía, así que día de mejora (B). Elegido: artículo central de lipedema, dateModified 2026-10-08, sin Fuentes ni tabla, sin "no tocar".
+- Qué se hizo: respuesta directa en el post-lead, enlace a la madre `/lipedema` en el primer párrafo, H2 en pregunta, tabla lipedema vs obesidad, cifra "1 de cada 9" con enlace a su ficha en /evidencia-lipedema, sección Fuentes con 4 y `citation` en el JSON-LD.
+- Dato propio: tabla lipedema vs obesidad (Lomeli et al., Cleveland Clinic J Med 2024, DOI 10.3949/ccjm.91a.23084; S2k 2024, DOI 10.1111/ddg.15513).
+- Búsquedas web: 3 (diferencias lipedema vs obesidad; Herbst 2021; guía S2k).
+- Verificador médico: APROBADO CON CORRECCIÓN (celdas de obesidad suavizadas; abrió 4 de 4 fuentes, Buck & Herbst solo por extractos). Policía: 8/10 (antes 7).
+- Multas: enlace metido como paréntesis que rompía la frase de la keyword.
