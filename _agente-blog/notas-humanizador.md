@@ -176,3 +176,8 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - Redactor · lipedema-en-adolescentes.html · puente de relleno "Hay que ser honestos en un punto:" y párrafo duplicado sobre hablar en familia. Quitados.
 - Redactor · lipedema-en-adolescentes.html · primer párrafo de sección que repetía el post-lead (4.ª vez de la familia). Eliminado.
 - Redactor · dolor-lipedema-manejo.html (ampliación) · frases largas pegadas con coma o punto y coma en los datos de estudios; muletilla "a tu medida" en el cierre. Partidas/cambiadas.
+
+## Lecciones del plan SEO (revisión del 18-dic-2026)
+- **«Por eso duele»: no inventar la causa (mejora de dolor-lipedema-manejo).** La fuente (Chakraborty 2022) midió nervios de la piel más sensibles y trata la inflamación de la grasa como hipótesis; la revisión PMC12081092 dice que no se ha identificado el mecanismo. Cuando la causa no está demostrada, se escribe «todavía no se sabe con exactitud» y se dice qué se ha estudiado. Tampoco se pone en boca de los autores lo que no escribieron («no se puede asegurar la causa»).
+- **Humanizar no es «fondo idéntico» si el fondo ya estaba mal (3.ª vez):** en lipedema-en-adolescentes seguían «reportes de caso» que ninguna fuente trae y «otros estudios ubican esa proporción más alta» sin fuente. Al humanizar, cada frase con dato se compara con su fuente; si no está, se cambia por lo que la fuente sí dice o se quita.
+- **«Sin dolor» está prohibido también en enlaces y títulos** (regla de salud). Ejercicio y lipedema se enlaza como «qué te sirve y qué te puede doler».
