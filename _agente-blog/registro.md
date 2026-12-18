@@ -1952,3 +1952,14 @@ Semana del 13-sep-2026
 - Búsquedas web: 3 (diferencias lipedema vs obesidad; Herbst 2021; guía S2k).
 - Verificador médico: APROBADO CON CORRECCIÓN (celdas de obesidad suavizadas; abrió 4 de 4 fuentes, Buck & Herbst solo por extractos). Policía: 8/10 (antes 7).
 - Multas: enlace metido como paréntesis que rompía la frase de la keyword.
+
+## 2026-12-18 · mejora: dolor-lipedema-manejo
+- Día: viernes (B + C). Elegido: artículo de lipedema sin Fuentes ni forma Copilot, dateModified 2026-10-12, sin "no tocar"; sin par canibalizado con la misma intención.
+- Qué se hizo: respuesta directa en el post-lead, enlace a la madre `/lipedema` en el primer párrafo, H2 en pregunta, tabla del dolor por etapa, sección Fuentes con 3 y `citation` en el JSON-LD, cierre con valoración.
+- Dato propio: Chakraborty A et al., Int J Mol Sci 2022, DOI 10.3390/ijms231810313 (27 pacientes y 23 controles; dolor típico de piernas 25,0 / 51,9 / 61,8 por etapa). Piloto Ricolfi et al., Life 2024, DOI 10.3390/life14070854 (con sus límites).
+- Búsquedas web: 3 (conservador y dolor; mecanismos del dolor; guía S2k).
+- Verificador médico: APROBADO CON CORRECCIONES (aplicadas: fila de n quitada por inconsistencia 37 vs 27, "entre quienes refirieron dolor", lead suavizado, afirmación sobre S2k quitada porque Wiley dio 403). Abrió 2 de 3 fuentes completas; la S2k solo por Crossref y la ficha interna. Policía: 9/10 (antes 8).
+- Búsqueda de Colombia: "dolor por lipedema" (tema de la sección de lipedema).
+
+## 2026-12-18 · humanizado: lipedema-en-adolescentes · 5→8/10 · 7 cambios de forma (médico: fondo idéntico, APROBADO) · dateModified y lastmod 2026-12-18
+- Se saltó varices-y-menopausia (0 fuentes, regla del 15-dic).

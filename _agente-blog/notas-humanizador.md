@@ -170,3 +170,9 @@ Formato: fecha · agente · vicio · ejemplo corto.
 
 ## Lecciones del plan SEO (revisión del 17-dic-2026)
 - **Tablas comparativas: cada columna con su fuente (3.ª vez con tablas).** En que-es-el-lipedema la columna «obesidad» no tenía fuente y dos filas contradecían la tabla 1 de la CCJM 2024 (simetría y «corte en el tobillo» también se dan en la obesidad; lo que las separa es la hinchazón de los pies). Si una celda no está en la fuente abierta, la fila no va. Y no se atribuye una tabla a una fuente que no pudiste leer completa (la guía S2k solo se leyó en resumen).
+
+## Multas del 2026-12-18
+- Redactor · lipedema-en-adolescentes.html · primer párrafo con patrón de consulta inventado ("Muchas mamás llegan a nuestro consultorio... con la misma historia"; "un cuadro que vemos seguido") con voz-real.md vacío (3.ª vez). Reescrito como pregunta directa a la lectora.
+- Redactor · lipedema-en-adolescentes.html · puente de relleno "Hay que ser honestos en un punto:" y párrafo duplicado sobre hablar en familia. Quitados.
+- Redactor · lipedema-en-adolescentes.html · primer párrafo de sección que repetía el post-lead (4.ª vez de la familia). Eliminado.
+- Redactor · dolor-lipedema-manejo.html (ampliación) · frases largas pegadas con coma o punto y coma en los datos de estudios; muletilla "a tu medida" en el cierre. Partidas/cambiadas.

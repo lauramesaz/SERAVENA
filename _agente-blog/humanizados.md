@@ -88,7 +88,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [pendiente] blog/varices-y-menopausia.html
 - [humanizado 2026-12-16 · antes 6/10 (experiencia clínica inventada, primer párrafo largo, relleno) → después 8/10 (5 cambios de forma; médico APROBADO: fondo idéntico)] blog/varices-cirugia-o-sin-cirugia.html
 - [pendiente] blog/lipedema-en-los-brazos.html
-- [pendiente] blog/lipedema-en-adolescentes.html
+- [humanizado 2026-12-18 · antes 5/10 (patrón de consulta inventado, relleno, ritmo parejo) → después 8/10 (7 cambios de forma; médico APROBADO: fondo idéntico)] blog/lipedema-en-adolescentes.html
 - [pendiente] blog/cuidados-despues-escleroterapia.html
 - [pendiente] blog/prevencion-del-lipedema.html
 - [pendiente] blog/automasaje-piernas-pesadas.html
