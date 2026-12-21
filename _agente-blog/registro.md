@@ -1983,3 +1983,10 @@ Semana del 13-sep-2026
 
 ## 2026-12-18 · humanizado: lipedema-en-adolescentes · 5→8/10 · 7 cambios de forma (médico: fondo idéntico, APROBADO) · dateModified y lastmod 2026-12-18
 - Se saltó varices-y-menopausia (0 fuentes, regla del 15-dic).
+
+## 2026-12-21 · mejora: diagnostico-lipedema
+- Día: lunes. Cola de Colombia sin pendientes y sección 4 de mapa-palabras vacía (los 3 temas de "Prioridad del plan" quedan fuera de la cola de Colombia), así que día de mejora (B). Se saltó lipedema-en-los-brazos por estar entre los 3 primeros pendientes de humanizar. Elegido: diagnostico-lipedema (dateModified 2026-10-20, sin Fuentes ni forma Copilot).
+- Qué se hizo: H2 en pregunta, nueva sección "¿Qué dicen los estudios sobre las pruebas que ayudan a diagnosticar?" con tabla, sección Fuentes con 3 y `citation`, retraso del diagnóstico con cifra y fuente, ecografía/resonancia/etapas suavizadas, enlace a ../lipedema (madre) y a /evidencia-lipedema.
+- Dato propio: Buso et al., Obesity Facts 2022 (DOI 10.1159/000527138; DXA AUC 0,90, sens. 0,95, esp. 0,73; 74 casos vs 148 controles) y registro Lipedema Foundation (17 años hasta buscar atención; edades 39,6 y 48,1).
+- Búsquedas web: 4 (afectación de brazos; criterios/pies y manos; guía S2k; retraso diagnóstico). Fuentes abiertas por el verificador: 3 de 3.
+- Verificador médico: APROBADO CON CORRECCIONES (12 señaladas, aplicadas). Policía: 7→8/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre). Sin multas nuevas.
