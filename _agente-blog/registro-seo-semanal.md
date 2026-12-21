@@ -605,3 +605,30 @@ Páginas que venden: no se tocaron (todas cambiaron el 29-nov, el 30-nov o hoy p
 | blog/varicectomia-que-es (180 apar., pos. 10,9, 1 clic) | La varicectomía agrupa técnicas distintas: de la microflebectomía en consultorio a la cirugía de la safena. En Medellín, así se decide cuál conviene en tu caso. | ¿Qué es la varicectomía? Diferencia entre microflebectomía y cirugía de la safena, cómo es la recuperación y cuál conviene. Valoración en Medellín. |
 
 Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
+
+---
+
+## Semana del 21-dic-2026
+
+### Cifras (22-nov al 19-dic, 28 días)
+
+- 130 clics · 17.607 impresiones · posición media 16,4 (semana pasada: 99 clics, 13.633 impresiones, 17,0).
+- Colombia: 59 clics, 4.980 impresiones (pos. 27,6). España: 32 clics, 4.772 impresiones (pos. 15,6). (Semana pasada: Colombia 3.763, España 3.817.) México 1.444, Argentina 1.056, EE. UU. 910.
+- Clics de la marca: "seravena" 12 y "seravena clinica" 6 (18 de 130). Sin marca: 112.
+- Top 10 páginas: portada 30 clics; flebitis-en-el-brazo 21 (4.108 apar.); piel-tensa-brillante-piernas 12 (983); precios 6 (718, pos. 41,8); precio-tratamiento-varices-colombia 6 (501); cuidados-despues-escleroterapia 5 (1.584); lipedema-colombia 5 (50); medias-compresion-colombia-comprar 4 (873); varicectomia-que-es 3 (273); lipedema-y-sueno 3.
+- Top 10 búsquedas: seravena 12, seravena clinica 6, flebitis en el brazo por suero 1 (138 apar.), flebitis en el brazo 1, varicectomia 1 (64), que es flebitis en el brazo 1, escleroterapia precio 1 (20, pos. 22,9), porque brilla la piel de las piernas 1, porque me brilla la piel de las piernas 1, inyección de microespuma escleroterapia precio 1; sin clics: flebitis en brazo (260), flebitis brazo (180).
+- `seguimiento-busquedas.py` todavía no existe: no hay tabla de las 15 búsquedas objetivo.
+- Indexación: el script no devolvió la tabla esta vez (la sección salió vacía); sin dato.
+- Aviso: Google sigue listando `anticonceptivos-y-varices.html` (con .html, 236 apar.).
+
+### Cambios de hoy (no tocar antes del 11-ene-2027)
+
+Páginas que venden: ninguna de las que cambiaron hace más de 3 semanas (lipedema, vascular, dr-jose-david) sale hoy en Google con datos; las demás cambiaron el 7 y el 18-dic. No se tocaron. Solo descripciones (meta, og, twitter y JSON-LD iguales), más dateModified y lastmod.
+
+| Página | Antes | Después |
+|---|---|---|
+| blog/piernas-hinchadas-menstruacion (355 apar., pos. 7,8, 0 clics) | Casi siempre es retención de líquidos por las hormonas y baja cuando llega el periodo. Lo que sí hay que revisar: una sola pierna, dolor, calor o piel roja. | ¿Se te hinchan las piernas antes de la regla? Casi siempre son las hormonas y la retención de líquidos. Qué es normal y qué señales piden consulta. |
+| blog/venas-marcadas-o-varices (240 apar., pos. 11,3, 1 clic) | ¿Venas o várices? El tamaño, el color y si cambia con el día marcan la diferencia. Guía para distinguirlas en Medellín y saber cuándo consultar. | ¿Tus venas se ven marcadas: son várices o venas normales? Cómo distinguirlas por tamaño, color y cambios del día, y cuándo consultar en Medellín. |
+| blog/tacones-y-varices (225 apar., pos. 7,6, 0 clics) | ¿Los tacones causan várices? No, pero influyen. Qué dice la evidencia sobre calzado y circulación, y qué señales piden consultar en Medellín. | ¿Los tacones causan várices? No las causan, pero influyen. Qué dice la evidencia sobre calzado y circulación y cuándo consultar en Medellín. |
+
+Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
