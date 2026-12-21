@@ -1,6 +1,19 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-21",
   "propuestas": [
+    {
+      "id": "2026-W52-1",
+      "fecha": "2026-12-21",
+      "titulo": "Enlazar clinica-varices-medellin.html desde sus 4 páginas hermanas del racimo vascular, que hoy no la mencionan ni una vez",
+      "categoria": "Técnico",
+      "que": "Añadir un enlace a `clinica-varices-medellin.html` en `vascular.html`, `escleroterapia-medellin.html`, `eco-doppler-venoso-medellin.html` e `insuficiencia-venosa.html`, con el mismo patrón de enlace y texto ya usado hoy en `varices-medellin.html` (línea 385): `<p class=\"reveal\" style=\"margin-top:14px\"><a href=\"clinica-varices-medellin\" class=\"link-arrow\">Cómo elegir una clínica de várices en Medellín <i>→</i></a></p>`, colocado cerca del cierre de cada página (junto a la dirección o el llamado a agendar), igual a como ya está en `varices-medellin.html` y en `dr-jose-david-puerta-rojas.html`. No hace falta crear contenido nuevo: solo replicar el enlace que ya existe, 4 veces.",
+      "porque": "Comprobé hoy con grep: `clinica-varices-medellin.html` —página nueva, creada el 15-dic-2026 (commit `c0d43e0`), titulada 'Clínica de várices en Medellín: cómo elegirla'— está enlazada hoy desde `varices-medellin.html` (1 vez), `dr-jose-david-puerta-rojas.html` (1 vez) e `index.html` (2 veces), pero tiene CERO enlaces desde `vascular.html`, `escleroterapia-medellin.html`, `eco-doppler-venoso-medellin.html` e `insuficiencia-venosa.html` — las 4 páginas hermanas de su propio racimo vascular. Comparé con el patrón ya probado en el racimo de lipedema: `clinica-lipedema-medellin.html` (la misma idea, 'cómo elegir dónde tratarte') SÍ está enlazada desde sus 3 páginas hermanas (`lipedema.html` 3 veces, `precio-lipedema-medellin.html` 2 veces, `lipedema-colombia.html` 2 veces); lo confirmé hoy con grep. El propio manual del equipo (`_agente-blog/INSTRUCCIONES.md`, §3) exige '2-3 enlaces a artículos hermanos del mismo racimo' y advierte que 'un artículo suelto, sin nada que lo enlace, no posiciona: Google mide qué tan conectado está' — la misma lógica que ya se aplicó, probada, al racimo de lipedema. Revisé que no haya canibalización: los títulos de las 3 páginas más cercanas son distintos en intención ('Clínica de várices en Medellín: cómo elegirla' vs. 'Várices en Medellín sin cirugía · valoración + examen $300.000' vs. 'Várices y salud vascular en Medellín'), así que no compiten por la misma búsqueda.",
+      "esfuerzo": "bajo",
+      "impacto": "medio",
+      "quien": "Claude",
+      "como_se_mide": "Comprobación directa en el código: que las 4 páginas enlacen a `clinica-varices-medellin` (hoy, 0 de 4). Si Search Console está conectado, revisar en 4-8 semanas si la página empieza a recibir impresiones propias para 'cómo elegir clínica de várices en Medellín' (tiene solo 6 días publicada, así que hoy es muy pronto para tener datos).",
+      "estado": "propuesta"
+    },
     {
       "id": "2026-W51-1",
       "fecha": "2026-12-14",
@@ -116,7 +129,9 @@
       "impacto": "medio",
       "quien": "ambos",
       "como_se_mide": "Que el JSON-LD de esas páginas pase el Google Rich Results Test mostrando `aggregateRating` sin errores (hoy el validador no muestra ninguno). No se puede aislar un efecto propio sobre el ranking: es la misma corrección de consistencia de datos estructurados que `geo` (W38-2), `availableService` (W39-1) y `priceRange` (W46-2, todavía pendiente), ya hechas o propuestas antes en el sitio.",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-21",
+      "nota_caducidad": "Sin avance: confirmé hoy con grep en todo el repositorio que el campo `aggregateRating` sigue sin aparecer en ningún archivo `.html` del sitio (0 coincidencias fuera de `admin/propuestas.json` y este propio registro). Lleva 35 días en `propuesta` sin que nadie la apruebe ni implemente; caduca el plazo de repetirla, no la idea: Laura solo tiene que confirmar el número de reseñas de su ficha de Google para que se pueda declarar el dato completo."
     },
     {
       "id": "2026-W47-2",
@@ -129,7 +144,9 @@
       "impacto": "medio",
       "quien": "ambos",
       "como_se_mide": "Que `contacto.html` muestre el horario de forma visible y que el Google Rich Results Test reconozca `openingHoursSpecification` en el `MedicalClinic` (hoy no existe ninguno). También, que el horario de la web coincida con el de la ficha de Google Empresa (coherencia de nombre-dirección-horario, una de las señales locales que cita el propio manual).",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-21",
+      "nota_caducidad": "Sin avance: confirmé hoy con grep que `contacto.html` sigue sin ningún texto de horario y que `openingHoursSpecification` no aparece en ningún archivo `.html` del sitio; el único método de contacto nuevo visible sigue siendo el botón `tel:`. Lleva 35 días en `propuesta` sin que nadie la apruebe ni implemente; caduca el plazo de repetirla, no la idea: sigue esperando que Laura confirme el horario real del consultorio."
     },
     {
       "id": "2026-W46-1",

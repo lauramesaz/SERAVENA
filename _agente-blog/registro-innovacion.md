@@ -465,3 +465,29 @@ Las propuestas vivas están en `../admin/propuestas.json` y se leen en
   página dueña), dejando explícito que no pude confirmar si los competidores de Doctoralia usan video en
   sus perfiles: es una hipótesis parcial sobre la ventaja frente a ellos, no una comparación confirmada; el
   hueco propio sí lo está. Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
+- **2026-12-21 · 1 propuesta nueva (W52-1) + 2 propuestas caducadas (W47-1, W47-2).** Repetí las 5 búsquedas
+  objetivo en Google: Seravena sigue sin aparecer en ninguna; panorama igual a semanas anteriores (Doctoralia
+  domina las 5 con perfiles individuales de médicos en El Poblado o El Tesoro —hoy aparecieron de nuevo
+  Bernardo León Upegui Osorio, David Rodríguez Ramos y Santiago Restrepo Giraldo, los mismos de hace dos
+  semanas— y Centrolab para eco doppler venoso); no encontré un competidor nuevo. Antes de proponer comprobé
+  en el código el estado de las 10 propuestas pendientes: confirmé con grep que W51-1 (insuficiencia-venosa.html:
+  Dr. Puerta Rojas, pregunta '¿Dónde...Medellín?' y FAQ coincidente) ya quedó implementada por completo por la
+  revisión SEO del 20-dic (commit `cd21dc4`), sin que nadie la marcara `hecha` — lo dejo anotado para que Laura
+  la cierre, no me corresponde marcarla yo. Repasé también, pregunta por pregunta con un script, que las otras
+  4 páginas vasculares (`vascular.html`, `varices-medellin.html`, `escleroterapia-medellin.html`,
+  `eco-doppler-venoso-medellin.html`) tienen su FAQ visible y su `FAQPage` idénticos palabra por palabra: nada
+  que proponer ahí. W47-1 (`aggregateRating`) y W47-2 (horario/`openingHours`) llevan 35 días en `propuesta` sin
+  ningún avance —confirmé hoy con grep que ninguno de los dos campos existe en ningún archivo del sitio—, así
+  que las marqué `caducada` con una nota cada una; ambas siguen teniendo sentido, solo caduca el plazo de
+  repetirlas. Las demás 8 pendientes (W48-1, W48-2, W49-1, W49-2, W50-1, W50-2, W51-1 ya resuelta, W51-2) llevan
+  menos de un mes: ninguna repetida. Buscando huecos nuevos evité la trampa de inventar relleno: encontré que
+  `clinica-varices-medellin.html` —página nueva creada el 15-dic-2026 (commit `c0d43e0`), con el mismo patrón
+  de 'cómo elegir dónde tratarte' que ya usa `clinica-lipedema-medellin.html`— está enlazada hoy solo desde
+  `varices-medellin.html`, `dr-jose-david-puerta-rojas.html` e `index.html`, pero tiene CERO enlaces desde sus
+  4 páginas hermanas del racimo vascular (`vascular.html`, `escleroterapia-medellin.html`,
+  `eco-doppler-venoso-medellin.html`, `insuficiencia-venosa.html`); comparé con grep que su página gemela del
+  racimo lipedema sí está enlazada desde sus 3 hermanas. De ahí salió W52-1, que solo replica 4 veces un enlace
+  que ya existe y ya funciona en el sitio. No encontré, verificable y sin inventar nada, una segunda propuesta
+  igual de concreta esta semana, así que, siguiendo el manual ('más que eso no se ejecuta y se convierte en
+  ruido'), dejé esta semana en 1 propuesta nueva en vez de forzar una segunda floja.
+  Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
