@@ -185,3 +185,6 @@ Formato: fecha · agente · vicio · ejemplo corto.
 ## Lecciones del plan SEO (revisión del 21-dic-2026)
 - **Cuando quitas una frase del cuerpo, quítala también de las FAQ (visible y JSON-LD).** En la mejora de diagnostico-lipedema se quitó del cuerpo «poco conocido en la formación médica», pero siguió en la FAQ; y se reescribió lo de ecografía y resonancia («se reserva para casos complejos») sin ninguna fuente que lo diga. Exámenes, imágenes y «se reserva para…» son afirmaciones de práctica médica: llevan fuente abierta o no van.
 - **Cola de mejoras: primero los artículos sin fuentes.** El 21-dic, 67 de 108 artículos del blog no tienen sección `post-sources`. Los días de mejora (martes, miércoles, viernes) se toma primero uno de esos, se le ponen fuentes abiertas con WebFetch y pasa por el Verificador; humanizar viene después.
+
+## Multas del 2026-12-22
+- 2026-12-22 · Redactor (archivo viejo, ya con fuentes) · caminar-lomas-medellin-circulacion.html · molde "Ahí es donde [keyword] se cruzan sin que casi nadie lo note" (ya anotado el 16-dic, seguía en vivo), "vale la pena" en el párrafo 2 y en el blockquote (familia multada 12-08, 12-09, 12-11; cambiado a "conviene"). La del post-note no se tocó por ser texto protegido. Párrafo de apertura partido en tres para dar respiro; ningún dato ni enlace tocado.

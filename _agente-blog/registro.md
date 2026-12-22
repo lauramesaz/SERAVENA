@@ -1990,3 +1990,11 @@ Semana del 13-sep-2026
 - Dato propio: Buso et al., Obesity Facts 2022 (DOI 10.1159/000527138; DXA AUC 0,90, sens. 0,95, esp. 0,73; 74 casos vs 148 controles) y registro Lipedema Foundation (17 años hasta buscar atención; edades 39,6 y 48,1).
 - Búsquedas web: 4 (afectación de brazos; criterios/pies y manos; guía S2k; retraso diagnóstico). Fuentes abiertas por el verificador: 3 de 3.
 - Verificador médico: APROBADO CON CORRECCIONES (12 señaladas, aplicadas). Policía: 7→8/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre). Sin multas nuevas.
+
+## 2026-12-22 · mejora: celulitis-o-lipedema
+- Día: martes (B + C). Elegido: artículo de lipedema sin Fuentes ni forma Copilot (dateModified 2026-10-26), sin "no tocar"; búsqueda de Colombia "diferencia entre lipedema y celulitis" (69 apar., pos. 48,6). Par con piel-de-naranja-lipedema (0,70) revisado: no se fusiona (ese está entre los pendientes de humanizar y trata la piel, no la comparación).
+- Qué se hizo: respuesta directa en el post-lead, H2 en pregunta, tabla celulitis vs lipedema, Fuentes (3) y `citation`, cierre con valoración; enlace a ../lipedema (madre) ya presente.
+- Dato propio: tabla con fuentes: Mortada et al., Arch Plast Surg 2025 (DOI 10.1055/a-2530-5875); Wright y Herbst, Am J Case Rep 2021 (DOI 10.12659/AJCR.930306, tabla 2); Friedmann et al., CCID 2017 (DOI 10.2147/CCID.S95830; 80-90 % tras la pubertad).
+- Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (afirmaciones sin respaldo suavizadas; abrió 3 de 3, dos por su texto en PMC). Policía: 7→8/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
+
+2026-12-22 · humanizado: caminar-lomas-medellin-circulacion · 6→8/10 · 5 cambios de forma (médico: fondo idéntico, APROBADO) · dateModified y lastmod 2026-12-22.
