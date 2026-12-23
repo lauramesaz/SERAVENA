@@ -188,3 +188,7 @@ Formato: fecha · agente · vicio · ejemplo corto.
 
 ## Multas del 2026-12-22
 - 2026-12-22 · Redactor (archivo viejo, ya con fuentes) · caminar-lomas-medellin-circulacion.html · molde "Ahí es donde [keyword] se cruzan sin que casi nadie lo note" (ya anotado el 16-dic, seguía en vivo), "vale la pena" en el párrafo 2 y en el blockquote (familia multada 12-08, 12-09, 12-11; cambiado a "conviene"). La del post-note no se tocó por ser texto protegido. Párrafo de apertura partido en tres para dar respiro; ningún dato ni enlace tocado.
+
+## Multas del 2026-12-23
+- 2026-12-23 · Redactor/Editor (archivo viejo) · cuidados-despues-escleroterapia.html · "Vale la pena ser honesta con lo que…" (familia "vale la pena" ya multada 12-08, 12-09, 12-11, 12-22) y cierre que se resume a sí mismo ("es el cuidado más simple y el que más diferencia hace"), un ranking médico sin fuente. Cambiados por "Un límite, dicho sin rodeos:" y una acción concreta.
+- 2026-12-23 · Redactor · cuidados-despues-escleroterapia.html · "casi siempre toma apenas un minuto resolverlo" en el blockquote: experiencia de consulta inventada con voz-real.md vacío. Quitado.

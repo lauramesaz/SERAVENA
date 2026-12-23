@@ -89,7 +89,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [humanizado 2026-12-16 · antes 6/10 (experiencia clínica inventada, primer párrafo largo, relleno) → después 8/10 (5 cambios de forma; médico APROBADO: fondo idéntico)] blog/varices-cirugia-o-sin-cirugia.html
 - [pendiente] blog/lipedema-en-los-brazos.html
 - [humanizado 2026-12-18 · antes 5/10 (patrón de consulta inventado, relleno, ritmo parejo) → después 8/10 (7 cambios de forma; médico APROBADO: fondo idéntico)] blog/lipedema-en-adolescentes.html
-- [pendiente] blog/cuidados-despues-escleroterapia.html
+- [humanizado 2026-12-23 · antes 6/10 (párrafos largos y parejos, "Vale la pena ser honesta", cierre que se resumía, experiencia de consulta inventada en el blockquote) → después 8,5/10 (cambios de forma; médico APROBADO CON CORRECCIONES: fondo idéntico, frase de flebectomía vuelta a condicional) blog/cuidados-despues-escleroterapia.html
 - [pendiente] blog/prevencion-del-lipedema.html
 - [pendiente] blog/automasaje-piernas-pesadas.html
 - [pendiente] blog/tacones-y-varices.html

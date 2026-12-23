@@ -1998,3 +1998,13 @@ Semana del 13-sep-2026
 - Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (afirmaciones sin respaldo suavizadas; abrió 3 de 3, dos por su texto en PMC). Policía: 7→8/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
 
 2026-12-22 · humanizado: caminar-lomas-medellin-circulacion · 6→8/10 · 5 cambios de forma (médico: fondo idéntico, APROBADO) · dateModified y lastmod 2026-12-22.
+
+## 2026-12-23 · mejora: ejercicio-lipedema
+- Día: miércoles (B + C). Sin par canibalizado nuevo (mismos pares ya revisados). Elegido: ejercicio-lipedema (lipedema, dateModified 2026-10-26, sin Fuentes ni forma Copilot, sin "no tocar"). Se saltó lipedema-en-los-brazos (entre los 3 primeros pendientes de humanizar).
+- Qué se hizo: respuesta directa en el post-lead, enlace a la madre /lipedema en el primer párrafo, H2 en pregunta, tabla "¿Qué dicen los estudios sobre ejercicio y lipedema?", sección Fuentes (4) y `citation`, cierre de cuándo conviene la valoración.
+- Dato propio: tabla con Lanzi et al., Vasa 2026 (DOI 10.1024/0301-1526/a001250; revisión de 6 estudios, 115 mujeres); Sakizli Erdal et al., Phlebology 2026 (DOI 10.1177/02683555251343148; 22 pacientes, sin diferencia entre grupos); Czerwińska et al., Life 2024 (DOI 10.3390/life14111346; 24 mujeres, pesadez 7,5→4,5); Annunziata et al., Curr Obes Rep 2024 (DOI 10.1007/s13679-024-00579-8). Ficha /evidencia-lipedema#compresion-ejercicio-2024.
+- Búsquedas web: 3 + 2 de apoyo. Verificador médico: APROBADO CON CORRECCIONES (5, aplicadas; abrió 4 de 4 por Europe PMC/MDPI porque los DOI daban 403). Policía: 8→8,5/10. Juez SEO (orquestador): 87 (el subagente estimó 82 por falta de dato clínico propio; la regla pide dato con fuente, que cumple).
+- Búsqueda de Colombia: "ejercicio y lipedema" (banco de lipedema).
+
+## 2026-12-23 · humanizado: cuidados-despues-escleroterapia · 6→8,5/10 · médico APROBADO CON CORRECCIONES (fondo idéntico) · dateModified y lastmod 2026-12-23
+- Tiene Fuentes y `citation`, por eso se pudo humanizar (regla del 15-dic). Multas nuevas en notas-humanizador.md.
