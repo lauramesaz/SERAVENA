@@ -2008,3 +2008,10 @@ Semana del 13-sep-2026
 
 ## 2026-12-23 · humanizado: cuidados-despues-escleroterapia · 6→8,5/10 · médico APROBADO CON CORRECCIONES (fondo idéntico) · dateModified y lastmod 2026-12-23
 - Tiene Fuentes y `citation`, por eso se pudo humanizar (regla del 15-dic). Multas nuevas en notas-humanizador.md.
+
+## 2026-12-24 · mejora: lipedema-tiene-cura
+- Día: jueves. Cola de Colombia sin pendientes (los 3 temas de "Prioridad del plan" quedan fuera de la cola, igual que el 21-dic), así que día de mejora (B). Elegido: lipedema-tiene-cura (lipedema, dateModified 2026-11-17, sin Fuentes ni forma Copilot, sin "no tocar").
+- Qué se hizo: respuesta directa en el post-lead, enlace a la madre /lipedema en el primer párrafo, H2 en pregunta, tabla de liposucción con límites, Fuentes (3) y `citation`; se quitó la cifra sin respaldo "más de la mitad siguen necesitando manejo conservador"; cierre de cuándo conviene la valoración.
+- Dato propio: Mortada et al., Arch Plast Surg 2024 (PMC11436335; 20 estudios, 1.785 pacientes, dolor -72 %) y consenso Delphi LWA, Nature Communications 2026 (PMC12796449; 19 países, 59 puntos, 89,7 % en cirugía que cuida linfáticos).
+- Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (abrió 3 de 3; separó el 89,7 % de la cirugía, quitó una frase sin fuente sobre drenaje). Policía: 8→9/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
+- Búsqueda de Colombia: "lipedema cura" (banco de lipedema).

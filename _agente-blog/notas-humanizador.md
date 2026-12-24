@@ -196,3 +196,6 @@ Formato: fecha · agente · vicio · ejemplo corto.
 ## Multas del 2026-12-23
 - 2026-12-23 · Redactor/Editor (archivo viejo) · cuidados-despues-escleroterapia.html · "Vale la pena ser honesta con lo que…" (familia "vale la pena" ya multada 12-08, 12-09, 12-11, 12-22) y cierre que se resume a sí mismo ("es el cuidado más simple y el que más diferencia hace"), un ranking médico sin fuente. Cambiados por "Un límite, dicho sin rodeos:" y una acción concreta.
 - 2026-12-23 · Redactor · cuidados-despues-escleroterapia.html · "casi siempre toma apenas un minuto resolverlo" en el blockquote: experiencia de consulta inventada con voz-real.md vacío. Quitado.
+
+## Multas del 2026-12-24
+- 2026-12-24 · Redactor/Editor (día de mejora) · lipedema-tiene-cura.html · apertura nueva "No es solo un control:" (molde "no solo…", §1.1) y enlace metido con relleno "Si quieres ver cómo lo acompañamos en consulta, está nuestra página de…" (familia ya multada 12-16 "si quieres ver… empieza por"). Cambiados. Además, en la tabla: «Cerca del 90 %» pegado a dos ideas distintas (la de la cirugía era 89,7 %; la del manejo conservador es un comentario de los autores, no un punto votado) y «el drenaje linfático suele seguir» sin fuente. Corregidos por el Verificador.
