@@ -2015,3 +2015,12 @@ Semana del 13-sep-2026
 - Dato propio: Mortada et al., Arch Plast Surg 2024 (PMC11436335; 20 estudios, 1.785 pacientes, dolor -72 %) y consenso Delphi LWA, Nature Communications 2026 (PMC12796449; 19 países, 59 puntos, 89,7 % en cirugía que cuida linfáticos).
 - Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (abrió 3 de 3; separó el 89,7 % de la cirugía, quitó una frase sin fuente sobre drenaje). Policía: 8→9/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
 - Búsqueda de Colombia: "lipedema cura" (banco de lipedema).
+
+## 2026-12-25 · mejora: drenaje-linfatico-lipedema
+- Día: viernes (B + C). Sin par canibalizado nuevo. Elegido: drenaje-linfatico-lipedema (lipedema, dateModified 2026-10-30, sin Fuentes ni forma Copilot, sin "no tocar"). Se saltó lipedema-en-los-brazos y prevencion-del-lipedema (entre los 3 primeros pendientes de humanizar).
+- Qué se hizo: respuesta directa en el post-lead, enlace a la madre /lipedema en el primer párrafo, H2 en pregunta, tabla de estudios con límites, Fuentes (3) y `citation`; el verificador quitó afirmaciones de beneficio sin fuente.
+- Dato propio: tabla con Szolnoky et al., Lymphology 2011 (PMID 22458119; 38 mujeres, dolor menor con terapia descongestiva 5 días), Czerwińska et al., IJERPH 2022 (DOI 10.3390/ijerph19127124; 10 trabajos, 2 aleatorizados) y Müller et al., Qual Life Res 2018 (DOI 10.1007/s11136-018-1796-5; 8 ensayos, efecto en calidad de vida "no está claro").
+- Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (3 correcciones; abrió 3 de 3, PubMed por Europe PMC). Policía: 8/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
+- Búsqueda de Colombia: "drenaje linfático lipedema" (banco de lipedema).
+
+2026-12-25 · humanizado: yoga-pilates-circulacion-piernas · 6→~7,5/10 · médico APROBADO CON CORRECCIONES (fondo idéntico; restauró 4 frases) · dateModified y lastmod 2026-12-25.

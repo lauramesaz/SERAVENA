@@ -100,7 +100,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [pendiente] blog/piernas-hinchadas-menstruacion.html
 - [pendiente] blog/lipedema-resistencia-insulina.html
 - [pendiente] blog/lipedema-cadera-gluteos.html
-- [pendiente] blog/yoga-pilates-circulacion-piernas.html
+- [humanizado 2026-12-25 · antes ~6/10 (apertura con escena de consulta no verificada, muletilla "razonable" ×5, primer párrafo que repetía el post-lead, párrafo largo de medias) → después ~7,5/10 (párrafos partidos, apertura como pregunta a la lectora con contexto de Medellín, muletilla variada; el verificador médico restauró 4 frases de fondo, por eso no llega a 8). Verificador médico: APROBADO CON CORRECCIONES, fondo idéntico. dateModified y sitemap 2026-12-25.] blog/yoga-pilates-circulacion-piernas.html
 - [pendiente] blog/celulitis-o-lipedema.html
 - [pendiente] blog/dolor-espalda-piernas-pesadas.html
 - [humanizado 2026-12-10 · 7/10 -> 9/10 · quitada apertura con experiencia clínica inventada; mejora forma Copilot el mismo día. Verificador: APROBADO CON CORRECCIONES] blog/lipedema-cirugia-bariatrica.html

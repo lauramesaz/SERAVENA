@@ -199,3 +199,8 @@ Formato: fecha · agente · vicio · ejemplo corto.
 
 ## Multas del 2026-12-24
 - 2026-12-24 · Redactor/Editor (día de mejora) · lipedema-tiene-cura.html · apertura nueva "No es solo un control:" (molde "no solo…", §1.1) y enlace metido con relleno "Si quieres ver cómo lo acompañamos en consulta, está nuestra página de…" (familia ya multada 12-16 "si quieres ver… empieza por"). Cambiados. Además, en la tabla: «Cerca del 90 %» pegado a dos ideas distintas (la de la cirugía era 89,7 %; la del manejo conservador es un comentario de los autores, no un punto votado) y «el drenaje linfático suele seguir» sin fuente. Corregidos por el Verificador.
+
+## Multas 2026-12-25
+- Redactor (archivo viejo) · yoga-pilates-circulacion-piernas · escena de consulta inventada en la apertura ("en varias llega alguien con várices...") con voz-real.md vacío; "esto lo vemos con más certeza" (autoridad clínica sin respaldo). Familia ya multada.
+- Redactor · yoga-pilates-circulacion-piernas · primer párrafo que repite el post-lead y muletilla "razonable" ×5.
+- Orquestador · drenaje-linfatico-lipedema · afirmaciones de beneficio ("alivia pesadez y tensión") sin fuente que las diga; el verificador las bajó a lo que dicen los estudios (menos dolor con terapia combinada).
