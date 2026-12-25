@@ -204,3 +204,6 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - Redactor (archivo viejo) · yoga-pilates-circulacion-piernas · escena de consulta inventada en la apertura ("en varias llega alguien con várices...") con voz-real.md vacío; "esto lo vemos con más certeza" (autoridad clínica sin respaldo). Familia ya multada.
 - Redactor · yoga-pilates-circulacion-piernas · primer párrafo que repite el post-lead y muletilla "razonable" ×5.
 - Orquestador · drenaje-linfatico-lipedema · afirmaciones de beneficio ("alivia pesadez y tensión") sin fuente que las diga; el verificador las bajó a lo que dicen los estudios (menos dolor con terapia combinada).
+
+## Lecciones del plan SEO (revisión del 25-dic-2026)
+- 2.ª vez (antes 21-dic, diagnostico-lipedema): al corregir una afirmación en el cuerpo, se corrige también en **todas sus copias**: meta description, og:description, twitter:description, "description" del JSON-LD, las respuestas de la FAQ (visible y FAQPage) y la línea de `llms-full.txt`. El 25-dic el cuerpo de drenaje-linfatico-lipedema ya decía que la evidencia sobre pesadez no es clara, pero las 4 descripciones y 2 FAQ seguían con «alivia pesadez y tensión». Antes de publicar: `grep` de la frase vieja en todo el repo.
