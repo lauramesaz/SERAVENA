@@ -207,3 +207,8 @@ Formato: fecha · agente · vicio · ejemplo corto.
 
 ## Lecciones del plan SEO (revisión del 25-dic-2026)
 - 2.ª vez (antes 21-dic, diagnostico-lipedema): al corregir una afirmación en el cuerpo, se corrige también en **todas sus copias**: meta description, og:description, twitter:description, "description" del JSON-LD, las respuestas de la FAQ (visible y FAQPage) y la línea de `llms-full.txt`. El 25-dic el cuerpo de drenaje-linfatico-lipedema ya decía que la evidencia sobre pesadez no es clara, pero las 4 descripciones y 2 FAQ seguían con «alivia pesadez y tensión». Antes de publicar: `grep` de la frase vieja en todo el repo.
+
+## Lecciones del plan SEO (revisión del 27-dic-2026)
+- **Plantilla:** `plantilla-post.html` ya trae `width="1600" height="800"` en la portada (`post-cover`; blog.css la recorta a 16:8, así que sirve para cualquier imagen) y `width`/`height` en los logos del menú. No los quites al armar un artículo. En archivos viejos que mejores, ponle a la portada esos mismos `width="1600" height="800"`.
+- **Frases de relleno prohibidas** (siguen apareciendo): «como veremos a continuación», «no eres la única en Medellín» / «no estás sola» como apertura, «¿Vale la pena…?» y toda la familia «vale la pena aclarar/decirlo/ser honesta». Di el dato directo.
+- **Mejoras del analista (27-dic, medias-compresion-embarazo):** «hasta un 28 %» cuando la fuente dice «aproximadamente 28 %»; venotónicos «se evitan sobre todo en el primer trimestre» sin ninguna fuente que lo diga; «lo que probaron los estudios» cuando el ensayo hizo otra cosa (medias desde antes de la semana 12 a todas). Una cifra o un «los estudios dicen» se copian **con el mismo matiz de la fuente**; si ninguna fuente citada lo dice, la frase sale.
