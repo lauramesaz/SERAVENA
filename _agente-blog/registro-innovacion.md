@@ -491,3 +491,29 @@ Las propuestas vivas están en `../admin/propuestas.json` y se leen en
   igual de concreta esta semana, así que, siguiendo el manual ('más que eso no se ejecuta y se convierte en
   ruido'), dejé esta semana en 1 propuesta nueva en vez de forzar una segunda floja.
   Aviso a Laura: nota en GitHub con etiqueta `propuestas`.
+- **2026-12-28 · 1 propuesta nueva (W53-1) + 2 propuestas caducadas (W48-1, W48-2).** Repetí las 5 búsquedas
+  objetivo en Google: Seravena sigue sin aparecer en ninguna; panorama igual a las semanas anteriores (Doctoralia
+  domina las 5 con perfiles individuales de cirujanos vasculares/flebólogos en El Poblado, El Tesoro y otras
+  zonas, varios con precio de consulta publicado; Centrolab para eco doppler venoso); no encontré un competidor
+  nuevo que no hubiera visto ya en semanas anteriores. Antes de proponer comprobé en el código el estado de las
+  10 propuestas pendientes (W48-1 pregunta 'flebólogo' en el FAQ, W48-2 'médico vascular Medellín', W49-1
+  Search Console/.html duplicado, W49-2 credenciales del Dr. Puerta Rojas, W50-1 test-várices, W50-2 video eco
+  doppler, W51-2 enlace a opiniones de Doctoralia, W52-1 enlaces a clinica-varices-medellin.html): ninguna
+  completa. W48-1 y W48-2 (23-nov) llevan 35 días en `propuesta` sin aprobarse, así que las marqué `caducada`
+  con una nota cada una: W48-1 sin ningún avance (confirmé con grep que 'flebólogo' sigue sin aparecer en
+  ninguna de las preguntas frecuentes de `vascular.html` ni `varices-medellin.html`); W48-2 con avance parcial
+  —apareció una pregunta frecuente y un H2 nuevos que logran lo mismo con otras palabras— pero la meta
+  description de `vascular.html` sigue sin la frase. Buscando huecos nuevos y verificables, comparé con grep y
+  con un script de conteo de palabras las 5 páginas del racimo vascular entre sí: `insuficiencia-venosa.html`
+  —una de las 5 búsquedas de la misión— tiene solo ~1.112 palabras frente a 2.300-2.500 de sus 4 páginas
+  hermanas, 0 coincidencias de `"citation"` y de la sección 'Lo que dice la evidencia' (sus 4 hermanas tienen
+  1 y 2 respectivamente), solo 1 enlace a `blog/` (sus hermanas tienen entre 15 y 40) y ningún desplegable
+  `#todos-los-articulos`. Confirmé en `registro-seo-semanal.md` que la 'Ronda 2 de SEO innovador' del
+  30-nov-2026 añadió justo esa sección y ese desplegable a 'lipedema, varices-medellin, escleroterapia-medellin,
+  eco-doppler-venoso-medellin, vascular' —cinco páginas, sin `insuficiencia-venosa`—, y que `mapa-palabras.md`
+  ya registra el síntoma: esa búsqueda solo trae 2 apariciones en 90 días, posición 68, 'por escleroterapia, no
+  por su búsqueda'. De paso encontré que `insuficiencia-venosa.html` es la única de las 6 páginas pilar con
+  `areaServed` como string plano en vez de array `City`/`State`. De ahí salió W53-1, que junta los tres
+  arreglos de esa sola página. No encontré, verificable y sin inventar nada, una segunda propuesta igual de
+  concreta esta semana, así que dejé esta semana en 1 propuesta nueva en vez de forzar una segunda floja.
+  Aviso a Laura: nota en GitHub con etiqueta `propuestas`.

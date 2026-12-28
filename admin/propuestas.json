@@ -1,6 +1,19 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-28",
   "propuestas": [
+    {
+      "id": "2026-W53-1",
+      "fecha": "2026-12-28",
+      "titulo": "Darle a insuficiencia-venosa.html la sección de Fuentes y el enlace a sus artículos que sus 4 páginas hermanas ya tienen desde el 30-nov",
+      "categoria": "Contenido",
+      "que": "En `insuficiencia-venosa.html`: (1) Añadir la sección `#fuentes` \"Lo que dice la evidencia\" con 2 a 5 referencias reales que el Verificador médico abra y confirme, igual al patrón que ya tienen `vascular.html`, `varices-medellin.html`, `escleroterapia-medellin.html` y `eco-doppler-venoso-medellin.html` desde la 'Ronda 2 de SEO innovador' del 30-nov-2026, y las mismas fuentes en el campo `citation` del JSON-LD `MedicalWebPage` (hoy no existe ninguno en el archivo). (2) Añadir el desplegable `<details class=\"faq-item\" id=\"todos-los-articulos\">` con la lista de artículos del blog sobre insuficiencia venosa y várices, igual al que ya tienen esas mismas 4 páginas hermanas. (3) De paso, corregir el campo `areaServed` del JSON-LD `MedicalClinic`: hoy es un string plano (`\"Medellín, Antioquia, Colombia\"`) en vez del array `[{\"@type\":\"City\",\"name\":\"Medellín\"},{\"@type\":\"State\",\"name\":\"Antioquia\"}]` que usan sus 4 páginas hermanas y la portada.",
+      "porque": "Comprobé hoy con grep en las 5 páginas del racimo vascular (`vascular`, `varices-medellin`, `escleroterapia-medellin`, `eco-doppler-venoso-medellin`, `insuficiencia-venosa`) más `lipedema`: las otras 5 tienen 1 bloque `\"citation\"` y la sección 'Lo que dice la evidencia' (2 coincidencias cada una); `insuficiencia-venosa.html` tiene 0 de las dos. El propio `registro-seo-semanal.md` (sección 'Ronda 2 de SEO innovador · 30-nov-2026') lista explícitamente qué páginas recibieron la sección `#fuentes`: 'lipedema, varices-medellin, escleroterapia-medellin, eco-doppler-venoso-medellin, vascular' — cinco páginas, sin `insuficiencia-venosa`, pese a ser una de las 5 páginas de la misión y una de las 6 páginas pilar del sitio. Confirmé también que tiene solo 1 enlace a `blog/` (sus 4 hermanas tienen entre 15 y 40) y que es la única sin el desplegable `#todos-los-articulos` que la misma Ronda 2 añadió al resto. Medido el texto visible con un script, `insuficiencia-venosa.html` tiene ~1.112 palabras frente a 2.300-2.500 de sus 4 hermanas: es, con diferencia, la página más delgada del racimo. El `mapa-palabras.md` (7-nov-2026) ya registra el síntoma: para 'insuficiencia venosa Medellín' la página solo tiene 2 apariciones en 90 días, posición 68, y aparece 'por escleroterapia, no por su búsqueda'. También confirmé que es la única página de las 6 con `areaServed` como string plano en vez de array `City`/`State`.",
+      "esfuerzo": "medio",
+      "impacto": "alto",
+      "quien": "ambos",
+      "como_se_mide": "Comprobación directa en el código: que `insuficiencia-venosa.html` tenga de 2 a 5 fuentes en `citation` (hoy 0) y el desplegable `#todos-los-articulos` (hoy ausente), dentro de 1 semana. Si Search Console sigue conectado, revisar en 4-8 semanas si 'insuficiencia venosa Medellín' empieza a traer apariciones por su propia página en vez de solo por 'escleroterapia' (hoy, `mapa-palabras.md`: 2 apariciones, posición 68, 'por escleroterapia, no por su búsqueda').",
+      "estado": "propuesta"
+    },
     {
       "id": "2026-W52-1",
       "fecha": "2026-12-21",
@@ -103,7 +116,9 @@
       "impacto": "medio",
       "quien": "Claude",
       "como_se_mide": "Comprobación directa en el código: que las dos páginas tengan una pregunta con la palabra 'flebólogo', igual en el `qa-card` visible y en el `FAQPage` (hoy, 0 de 16 preguntas combinadas la tienen). Si Search Console está conectado, vigilar en 4-6 semanas si alguna de las dos empieza a recibir impresiones para 'flebólogo Medellín' (hoy ninguna aparece, lo confirmé repitiendo la búsqueda esta semana).",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-28",
+      "nota_caducidad": "Sin ningún avance: confirmé hoy con grep que ni `vascular.html` ni `varices-medellin.html` tienen la palabra 'flebólogo' en ninguna de sus preguntas frecuentes. Lleva 35 días en `propuesta` sin aprobarse ni implementarse; caduca el plazo de repetirla, la idea sigue teniendo sentido."
     },
     {
       "id": "2026-W48-2",
@@ -116,7 +131,9 @@
       "impacto": "medio",
       "quien": "Claude",
       "como_se_mide": "Comprobación directa: que 'médico vascular' y 'Medellín' aparezcan juntos en la meta description y en la pregunta frecuente de `vascular.html` (hoy, en ningún punto). Si Search Console sigue conectado, revisar en 2-3 meses si la próxima aparición de 'médico vascular' en Colombia cae en `/vascular` en vez de en el artículo del blog.",
-      "estado": "propuesta"
+      "estado": "caducada",
+      "caducada_el": "2026-12-28",
+      "nota_caducidad": "Avance parcial, ya anotado el 14-dic: `vascular.html` ganó una pregunta frecuente nueva ('¿Dónde hay un médico vascular en Medellín?') y un H2 nuevo ('¿Dónde consultar a un médico vascular en Medellín?') que logran el mismo objetivo con otras palabras. Pero confirmé hoy con grep que la meta description de la página sigue igual, sin la frase 'médico vascular' (sigue en 139 caracteres, por debajo del mínimo de 140 del manual). Lleva 35 días en `propuesta`; caduca el plazo de repetirla completa, pero la meta description sigue siendo un pendiente real y pequeño."
     },
     {
       "id": "2026-W47-1",
