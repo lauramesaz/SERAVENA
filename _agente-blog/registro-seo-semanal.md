@@ -632,3 +632,30 @@ Páginas que venden: ninguna de las que cambiaron hace más de 3 semanas (lipede
 | blog/tacones-y-varices (225 apar., pos. 7,6, 0 clics) | ¿Los tacones causan várices? No, pero influyen. Qué dice la evidencia sobre calzado y circulación, y qué señales piden consultar en Medellín. | ¿Los tacones causan várices? No las causan, pero influyen. Qué dice la evidencia sobre calzado y circulación y cuándo consultar en Medellín. |
 
 Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo).
+
+---
+
+## Semana del 28-dic-2026
+
+### Cifras (29-nov al 26-dic, 28 días)
+
+- 142 clics · 20.257 impresiones · posición media 13,7 (semana pasada: 130 clics, 17.607 impresiones, 16,4).
+- Colombia: 69 clics, 4.659 impresiones (pos. 21,6). España: 34 clics, 5.481 impresiones (pos. 14,3). (Semana pasada: Colombia 4.980, España 4.772.) México 1.799, Argentina 1.515, Chile 711, EE. UU. 1.283.
+- Clics de la marca: "seravena" 11 y "seravena clinica" 7 (18 de 142). Sin marca: 124.
+- Top 10 páginas: portada 31 clics; flebitis-en-el-brazo 24 (4.638 apar.); piel-tensa-brillante-piernas 12 (1.134); precios 8 (722, pos. 36,4); precio-tratamiento-varices-colombia 7 (443); lipedema-colombia 7 (108); cuidados-despues-escleroterapia 6 (1.160); manchas-tobillos-causas 4 (2.727); medias-compresion-colombia-comprar 3 (732); varicectomia-que-es 3 (267).
+- Top 10 búsquedas: seravena 11, seravena clinica 7, flebitis en el brazo por suero 1 (108 apar.), flebitis en el brazo 1, que es flebitis en el brazo 1, varicectomia 1 (60), escleroterapia precio 1 (32, pos. 15), escleroterapia medellín precio 1 (28, pos. 21,4), eliminación várices precios medellín 1 (21, pos. 38,1), porque me brilla la piel de las piernas 1; sin clics: flebitis en brazo (262).
+- `seguimiento-busquedas.py` todavía no existe: no hay tabla de las 15 búsquedas objetivo.
+- Indexación: 129 en el sitemap, 126 en Google, 3 no: lipedema-cirugia-bariatrica y lipedema-y-trabajo (Google no reconoce la URL), medias-compresion-para-volar (descubierta, sin indexar).
+- Aviso: Google sigue listando `anticonceptivos-y-varices.html` (con .html, 120 apar.).
+
+### Cambios de hoy (no tocar antes del 18-ene-2027)
+
+Páginas que venden: solo varices-medellin (139 apar., pos. 7,6; última vez 7-dic). `precios` y `lipedema-colombia` ya salen con clics o fueron tocadas hace poco (lastmod 19-dic en precios). Solo descripciones (meta, og, twitter y JSON-LD iguales), más dateModified y lastmod.
+
+| Página | Antes | Después |
+|---|---|---|
+| varices-medellin (139 apar., pos. 7,6, 1 clic) | Várices en Medellín sin cirugía. Tu valoración cuesta $300.000 con el eco doppler incluido y se abona a tu tratamiento. Escleroterapia desde $300.000 por sesión. El Poblado. | ¿Quieres tratar tus várices sin cirugía? En Medellín, la valoración con eco doppler incluido cuesta $300.000 y se abona al tratamiento. Consulta en El Poblado. |
+| blog/dolor-espalda-piernas-pesadas (416 apar., pos. 19,4, 0 clics) | El dolor de espalda y piernas pesadas no siempre tienen la misma causa. Aprende a diferenciarlos y agenda tu valoración vascular en El Poblado, Medellín. | ¿Dolor de espalda y piernas pesadas a la vez? Puede ser la columna o las venas. Cómo distinguirlas y cuándo pedir una valoración vascular en Medellín. |
+| blog/ejercicios-circulacion-casa (213 apar., pos. 12,9, 0 clics) | Rutina corta sin equipo: piernas en alto 15 a 30 minutos, bombeo de tobillo y puntillas. Seis ejercicios para la casa u oficina y cuándo consultar en Medellín. | Seis ejercicios sin equipo para la circulación de tus piernas, en casa u oficina: piernas en alto, bombeo de tobillo y puntillas. Cuándo consultar en Medellín. |
+
+Búsquedas nuevas de Colombia sin dueña: ninguna (sin seguimiento no hay dato nuevo; "eliminación várices precios medellín" y "escleroterapia medellín precio" ya son de `/precios` y `/escleroterapia-medellin`).
