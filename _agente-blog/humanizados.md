@@ -85,7 +85,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [humanizado 2026-12-11 · antes 7/10 → después 8/10 (primer párrafo repetía el lead, "lo contamos en", "es decir" de manual, "Súmale que"; fondo médico idéntico, Verificador APROBADO con corrección: "puede sumarse") blog/piernas-viaje-tierra-caliente.html
 - [humanizado 2026-12-22 · antes 6/10 (molde "Ahí es donde X se cruzan", "vale la pena" x3, ritmo parejo) → después 8/10 (5 cambios de forma; médico APROBADO: fondo idéntico)] blog/caminar-lomas-medellin-circulacion.html
 - [redirección 2026-11-30 · fusionado en preparar-valoracion-vascular · no tocar] blog/preguntas-primera-cita-piernas.html
-- [pendiente] blog/varices-y-menopausia.html
+- [humanizado 2026-12-29 · antes 6/10 (molde "sí hay relación, pero no es la fórmula simple", "vale la pena" x2, primer párrafo largo, cierre sin acción) → después 8/10 (7 cambios de forma; médico APROBADO: fondo idéntico. Sigue sin sección Fuentes: candidato a mejora)] blog/varices-y-menopausia.html
 - [humanizado 2026-12-16 · antes 6/10 (experiencia clínica inventada, primer párrafo largo, relleno) → después 8/10 (5 cambios de forma; médico APROBADO: fondo idéntico)] blog/varices-cirugia-o-sin-cirugia.html
 - [pendiente] blog/lipedema-en-los-brazos.html
 - [humanizado 2026-12-18 · antes 5/10 (patrón de consulta inventado, relleno, ritmo parejo) → después 8/10 (7 cambios de forma; médico APROBADO: fondo idéntico)] blog/lipedema-en-adolescentes.html

@@ -2069,3 +2069,12 @@ Semana del 13-sep-2026
 - Dato propio: tabla comparativa de criterios clínicos: Kruppa et al., Dtsch Arztebl Int 2020 (PMC7465366), Herbst et al., Phlebology 2021 (PMC8652358) y Cleveland Clinic (2023). Ficha /evidencia-lipedema#consenso-eeuu-2021.
 - Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (5 aplicadas; abrió Herbst y Cleveland; Kruppa solo en parte por reCAPTCHA, pero el orquestador leyó su caja de criterios completa). Policía: 7→8/10. Juez SEO (orquestador): ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
 - Búsqueda de Colombia: "cómo saber si tengo lipedema" (artículo dueño).
+
+## 2026-12-29 · mejora: pies-frios-circulacion-arterial-venosa
+- Día: martes (B + C). Sin par canibalizado nuevo (los pares con 0,70 son de intención distinta o están en cola de humanizar). Elegido del banco: pies-frios-circulacion-arterial-venosa (dateModified 2026-11-06, sin Fuentes, sin "no tocar"). No se tocaron título, descripción ni H1.
+- Qué se hizo: enlace a la madre /vascular en el primer párrafo, H2 en pregunta, tabla del ITB (dato propio), Fuentes (3) y `citation`; se corrigieron los rangos del ITB (antes atribuidos a Mayo Clinic con 1,0-1,4 / 0,90-0,99 / <0,90; ahora ACC/AHA 2025: normal 1,00-1,40, límite 0,91-0,99, anormal ≤0,90, >1,40 no comprimible); se quitó una frase sin respaldo del blockquote.
+- Dato propio: tabla de rangos del ITB, ACC/AHA 2025 vía American Family Physician (aafp.org, nov 2025).
+- Búsquedas web: 3. Verificador médico: APROBADO CON CORRECCIONES (abrió AAFP y MedlinePlus venosa; Mayo dio 403 y se sustituyó por MedlinePlus arterial, que abrió el orquestador). Policía/Juez SEO: forma revisada por el orquestador, ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
+- Búsqueda de Colombia: sin consulta exacta (banco: 276 impresiones, pos. 19,4, 0 clics).
+
+2026-12-29 · humanizado: varices-y-menopausia · 6→8/10 · médico APROBADO (fondo idéntico) · dateModified y lastmod 2026-12-29.
