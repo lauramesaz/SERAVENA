@@ -2078,3 +2078,11 @@ Semana del 13-sep-2026
 - Búsqueda de Colombia: sin consulta exacta (banco: 276 impresiones, pos. 19,4, 0 clics).
 
 2026-12-29 · humanizado: varices-y-menopausia · 6→8/10 · médico APROBADO (fondo idéntico) · dateModified y lastmod 2026-12-29.
+
+## 2026-12-30 · mejora: guia-completa-lipedema
+- Día: miércoles (B + C). Sin par canibalizado nuevo; el banco no tenía candidato libre (dolor-espalda modificado el 28-dic; varices-cirugia espera otro artículo). Elegido por receta Copilot (lipedema, sin Fuentes, dateModified 24-oct, sin "no tocar"). Título, descripción y H1 sin cambios.
+- Qué se hizo: respuesta directa y enlace a la madre /lipedema en el primer párrafo, 7 H2 en pregunta, tabla lipedema vs linfedema, nota sobre los 3 estadios de la guía de consenso 2021 (la "etapa 4" = lipo-linfedema), sección Fuentes (3) y `citation`.
+- Dato propio: tabla lipedema vs linfedema (Lomeli et al., Cleveland Clinic J Med 2024, DOI 10.3949/ccjm.91a.23084).
+- Búsquedas web: 3. Fuentes abiertas con WebFetch por el orquestador: Herbst 2021 (PMC8652358), CCJM 2024 (ccjm.org) y Peled & Kappos 2016 (PMC4986968); NBK573066 dio captcha y no se citó. Verificador/Juez/Policía: revisión hecha por el orquestador sin subagentes (la fila de ITB de la tabla se limitó a lo que la fuente dice). Búsqueda de Colombia: sin consulta exacta; guía pilar de lipedema.
+
+2026-12-30 · humanizado: lipedema-en-los-brazos · 6→8/10 · fondo médico idéntico (solo forma) · dateModified y lastmod 2026-12-30.
