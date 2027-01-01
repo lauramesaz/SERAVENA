@@ -214,3 +214,6 @@ Formato: fecha · agente · vicio · ejemplo corto.
 - **Mejoras del analista (27-dic, medias-compresion-embarazo):** «hasta un 28 %» cuando la fuente dice «aproximadamente 28 %»; venotónicos «se evitan sobre todo en el primer trimestre» sin ninguna fuente que lo diga; «lo que probaron los estudios» cuando el ensayo hizo otra cosa (medias desde antes de la semana 12 a todas). Una cifra o un «los estudios dicen» se copian **con el mismo matiz de la fuente**; si ninguna fuente citada lo dice, la frase sale.
 
 - 2026-12-29 · Redactor (archivo viejo) · varices-y-menopausia.html · molde "sí hay relación, pero no es la fórmula simple" (familia "la relación entre [keyword]") y "vale la pena" x2 · el Policía los reescribió sin tocar datos.
+
+## Lecciones del plan SEO (revisión del 1-ene-2027)
+- **Humanizar sin fuentes (3.ª vez):** prevencion-del-lipedema se humanizó el 1-ene con 0 fuentes y con «alrededor de 6 de cada 10 … madre, hermana o tía» (Kruppa 2020: «hasta un 60 %», familiar de PRIMER grado: la tía no lo es). La regla del 15-dic sigue igual y es obligatoria: sin `post-sources`, ese día no se humaniza; primero fuentes abiertas con WebFetch y quitar lo que ninguna diga. «Hasta un X %» nunca se convierte en «alrededor de» ni en «X de cada 10». El papel de las hormonas en el lipedema es especulativo (Herbst 2021): no escribir «origen hormonal» como hecho.
