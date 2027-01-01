@@ -2086,3 +2086,12 @@ Semana del 13-sep-2026
 - Búsquedas web: 3. Fuentes abiertas con WebFetch por el orquestador: Herbst 2021 (PMC8652358), CCJM 2024 (ccjm.org) y Peled & Kappos 2016 (PMC4986968); NBK573066 dio captcha y no se citó. Verificador/Juez/Policía: revisión hecha por el orquestador sin subagentes (la fila de ITB de la tabla se limitó a lo que la fuente dice). Búsqueda de Colombia: sin consulta exacta; guía pilar de lipedema.
 
 2026-12-30 · humanizado: lipedema-en-los-brazos · 6→8/10 · fondo médico idéntico (solo forma) · dateModified y lastmod 2026-12-30.
+
+## 2027-01-01 · mejora: mitos-lipedema
+- Día: viernes 1-ene-2027 (B + C). Sin par canibalizado nuevo (celulitis-o-lipedema/piel-de-naranja-lipedema 0,70 se dejan, intención distinta). Elegido: mitos-lipedema (lipedema, dateModified 2026-11-07, sin Fuentes ni forma Copilot, sin "no tocar"). Título, descripción y H1 sin cambios.
+- Qué se hizo: respuesta directa en el post-lead, enlace a la madre /lipedema en el primer párrafo, 5 H2 de mito en pregunta, tabla "¿Qué dicen las fuentes sobre cada mito?", enlace a /evidencia-lipedema, sección Fuentes (3) y `citation`; se quitó la frase sin respaldo sobre "parte importante diagnosticada primero como obesidad" y se matizó hormonas ("todavía se investiga"), manos y pies ("suele respetar", 30 % según consenso EE. UU.) y linfedema.
+- Dato propio: tabla mito → lo que dicen Kruppa et al., Dtsch Arztebl Int 2020 (PMC7465366), Herbst et al., Phlebology 2021 (PMC8652358) y Lomeli et al., Cleveland Clinic J Med 2024 (ccjm.org/content/91/7/425): 60 % con familiar de primer grado, tejido resistente a dieta/ejercicio/cirugía bariátrica, manejo conservador 5-10 %, Stemmer negativo.
+- Búsquedas web: 3. Verificador médico (subagente): APROBADO CON CORRECCIONES (3 aplicadas; abrió 3 de 3). Policía/Juez SEO: revisión del orquestador, ≥85 (dato propio con fuente, forma Copilot, enlace a madre).
+- Búsqueda de Colombia: sin consulta exacta; guía de mitos de lipedema.
+
+2027-01-01 · humanizado: prevencion-del-lipedema · 6→8/10 · fondo médico idéntico (solo forma; revisión por diff del orquestador) · dateModified y lastmod 2027-01-01.

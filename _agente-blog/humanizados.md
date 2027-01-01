@@ -90,7 +90,7 @@ artículo: todos ya estaban publicados en el sitio.
 - [humanizado 2026-12-30 · antes 6/10 (experiencia de consulta inventada en el primer párrafo, "en la mayoría de los casos", H2 que no correspondía al contenido) → después 8/10 (4 cambios de forma; médico: fondo idéntico, revisión del orquestador)] blog/lipedema-en-los-brazos.html
 - [humanizado 2026-12-18 · antes 5/10 (patrón de consulta inventado, relleno, ritmo parejo) → después 8/10 (7 cambios de forma; médico APROBADO: fondo idéntico)] blog/lipedema-en-adolescentes.html
 - [humanizado 2026-12-23 · antes 6/10 (párrafos largos y parejos, "Vale la pena ser honesta", cierre que se resumía, experiencia de consulta inventada en el blockquote) → después 8,5/10 (cambios de forma; médico APROBADO CON CORRECCIONES: fondo idéntico, frase de flebectomía vuelta a condicional) blog/cuidados-despues-escleroterapia.html
-- [pendiente] blog/prevencion-del-lipedema.html
+- [humanizado 2027-01-01 · antes 6/10 (apertura "Vamos directo al punto... lo que mereces saber", "vale la pena" x2, cierre sin gancho) → después 8/10 (7 cambios de forma; fondo médico idéntico, revisado por diff por el orquestador). Sigue sin sección Fuentes: candidato a mejora] blog/prevencion-del-lipedema.html
 - [pendiente] blog/automasaje-piernas-pesadas.html
 - [pendiente] blog/tacones-y-varices.html
 - [pendiente] blog/piel-de-naranja-lipedema.html
